@@ -1,4 +1,4 @@
-This article is about Jorne Keyboard hardware. For the firmware see https://github.com/joric/qmk_firmware/wiki/jorne
+Also see https://github.com/joric/qmk_firmware/wiki/jorne
 
 ## Disclaimer
 
