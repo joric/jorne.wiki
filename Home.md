@@ -1,4 +1,4 @@
-Welcome to the Jorne keyboard wiki!
+Welcome to the Jorne Keyboard wiki!
 
 This is essentially [Corne](https://github.com/foostan/crkbd) keyboard but with an extra key for brackets and international layouts.
 
@@ -115,7 +115,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 
 ![](https://i.imgur.com/uKDKTnR.png)
 
-You can also buy T40/R40 trackpoint, it is much smaller than T60/T400 (though more expensive).
+You can also buy T40/R40 trackpoint, it is a little bit smaller than T60/T400, but more expensive.
 T40 trackpoint is about 26x37mm, T400 trackpoint is 30x30 mm.
 T60 might be even better because it can be cut in half to the size of Pro Micro.
 
