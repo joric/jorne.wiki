@@ -1,4 +1,4 @@
-This is essentially [Corne](https://github.com/foostan/crkbd) keyboard but with an extra key that allows international layouts.
+This is essentially [Corne](https://github.com/foostan/crkbd) keyboard but with an extra key for international layouts.
 
 ## Disclaimer
 
