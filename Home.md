@@ -104,7 +104,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
 
-### Where to buy
+### Trackpoint Modules
 
 * T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got that one
 * T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
@@ -118,15 +118,13 @@ You can buy T40/R40 trackpoint, it is a little bit smaller than T60/T400, but mo
 T40 trackpoint is about 26x37mm, T400 trackpoint is 30x30 mm.
 T60 might be even better because it can be cut in half to the size of Pro Micro.
 
-### Pinout
-
 ![](https://i.imgur.com/iw6b7HX.jpg)
 
 4.7K pull up resistors can be emulated in software. The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need less pins this way).
 
 ![](https://i.imgur.com/uKDKTnR.png)
 
-### Firmware
+### Trackpoint Firmware
 
 rules.mk:
 ```conf
