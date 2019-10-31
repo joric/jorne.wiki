@@ -6,8 +6,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Downloads
 
-* All the latest gerbers and design files are in the hardware repository: https://github.com/joric/jorne
-* QMK firmware article is in the QMK firmware wiki: https://github.com/joric/qmk_firmware/wiki/jorne
+* All the latest gerbers and design files are in the repository: https://github.com/joric/jorne
+* Firmware-related article is in the QMK wiki: https://github.com/joric/qmk_firmware/wiki/jorne
 
 ## Keymap
 
