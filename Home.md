@@ -19,8 +19,6 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
-Also see the QMK firmware article: https://github.com/joric/qmk_firmware/wiki/jorne
-
 ## Bill of Materials
 
 Use combined trackable shipping if it's the same seller, it is much faster and more reliable than economy shipping.
@@ -261,6 +259,7 @@ More pictures: https://imgur.com/a/T2GXaLw
 
 ## References
 
+* https://github.com/joric/qmk_firmware/wiki/jorne (Jorne QMK firmware article)
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
 * https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
