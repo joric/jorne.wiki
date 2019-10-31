@@ -6,7 +6,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Downloads
 
-All the latest gerbers and design files are in the hardware repository: https://github.com/joric/jorne
+* All the latest gerbers and design files are in the hardware repository: https://github.com/joric/jorne
+* QMK firmware article is in the QMK firmware wiki: https://github.com/joric/qmk_firmware/wiki/jorne
 
 ## Keymap
 
@@ -259,7 +260,6 @@ More pictures: https://imgur.com/a/T2GXaLw
 
 ## References
 
-* https://github.com/joric/qmk_firmware/wiki/jorne (QMK firmware article)
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
 * https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
