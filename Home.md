@@ -1,6 +1,6 @@
 Welcome to the Jorne Keyboard wiki!
 
-This is essentially [Corne](https://github.com/foostan/crkbd) keyboard but with an extra key for brackets and international layouts. Please refer to the QMK firmware wiki about layout: https://github.com/joric/qmk_firmware/wiki/jorne
+This is essentially [Corne](https://github.com/foostan/crkbd) keyboard but with an extra key for brackets and international layouts. For the layout please refer to the QMK firmware wiki: https://github.com/joric/qmk_firmware/wiki/jorne
 
 ## Disclaimer
 
