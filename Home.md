@@ -8,7 +8,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Firmware
 
-Please refer to QMK firmware wiki:
+Please refer to the QMK firmware wiki for this keyboard:
 
 * https://github.com/joric/qmk_firmware/wiki/jorne
 
