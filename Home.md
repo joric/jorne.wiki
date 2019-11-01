@@ -6,20 +6,17 @@ This is essentially [Corne](https://github.com/foostan/crkbd) keyboard but with 
 
 _Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](https://youtu.be/7ix1l3GHVdY?t=2116))
 
-## Downloads
+## Firmware
 
-All the latest gerbers and drawings are in the hardware repository: https://github.com/joric/jorne
+Please refer to QMK firmware wiki:
 
-## Keymap
+* https://github.com/joric/qmk_firmware/wiki/jorne
 
-Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off):
+## Hardware
 
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
+All the latest gerbers and drawings are in the hardware repository:
 
-![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?5)
-
-* Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
-(also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
+* https://github.com/joric/jorne
 
 ## Bill of Materials
 
