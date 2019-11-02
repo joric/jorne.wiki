@@ -1,4 +1,4 @@
-Welcome to the Jorne Keyboard wiki!
+Welcome to the Jorne Keyboard hardware wiki!
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) keyboard with an extra key for brackets and international layouts.
 
