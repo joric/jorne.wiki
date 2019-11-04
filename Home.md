@@ -117,7 +117,7 @@ T60 might be even better because it can be cut in half to the size of Pro Micro.
 
 ![t40](https://i.imgur.com/SlLxLln.jpg)
 
-### Trackpoint Firmware
+### Firmware changes
 
 rules.mk:
 ```conf
