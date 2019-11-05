@@ -17,7 +17,7 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 [top-bottom-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.ai)
 | [top-bottom-jorne.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.dxf)
 
-![top-bottom-jorne.png](images/top-bottom-jorne.png)
+![top-bottom-jorne.png]https://github.com/joric/crkbd/raw/jorne/images/top-bottom-jorne.png)
 
 * Tilting-tenting case:
 [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
@@ -29,7 +29,7 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 [top-bottom-jorne-plate.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.ai)
 | [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
 
-![top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
+![top-bottom-jorne-plate.png](https://github.com/joric/crkbd/raw/jorne/images/top-bottom-jorne-plate.png)
 
 ## JLCPCB Rant
 
