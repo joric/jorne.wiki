@@ -35,7 +35,9 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 
 Added two nRFMicro boards to the gerbers, NO other changes.
 
-To merge your boards, start pcbnew by itself without starting the entire KiCad application. Then open one of the .kicad_pcb files. Then, use the "File" - "Append Board" command to bring in another PCB layout, edit edge cuts and plot the gerbers ([picture](https://github.com/joric/crkbd/raw/jorne/images/jorne-cherry-nrfmicro-2.1.png)).
+To merge your boards, start pcbnew by itself without starting the entire KiCad application. Then open one of the .kicad_pcb files. Then, use the "File" - "Append Board" command to bring in another PCB layout, edit edge cuts and plot the gerbers.
+
+![picture](https://github.com/joric/crkbd/raw/jorne/images/jorne-cherry-nrfmicro-2.1.png)
 
 JLCPCB apparently treats those two as separate designs and asks for additional $24.
 
