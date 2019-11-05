@@ -9,6 +9,23 @@ Version 2.0 has been already assembled and checked, everything works fine.
 
 **WARNING** no mounting holes and ground zones in this revision (lost in conversion)! See 2.1 boards in the [hardware repository](https://github.com/joric/crkbd/tree/jorne).
 
+## Archived case files
+
+In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (and other) formats:
+
+* Simple case:
+[top-bottom-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.ai)
+| [top-bottom-jorne.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.dxf)
+| [top-bottom-jorne.png](images/top-bottom-jorne.png)
+* Tilting-tenting case:
+[tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
+| [tilting-tenting-jorne.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.dxf)
+| [tilting-tenting-jorne.png](https://github.com/joric/crkbd/raw/jorne/images/tilting-tenting-jorne.png)
+* Metal plate (14.00mm cutouts):
+[top-bottom-jorne-plate.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.ai)
+| [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
+| [top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
+
 ## JLCPCB Rant
 
 Added two nRFMicro boards to the gerbers, NO other changes.
@@ -53,19 +70,3 @@ They suggest then to use something sharp to cut a groove and break the daughter 
 
 **Upd:** Apparently that was not enough, I'm still getting "suspended". **DO NOT ORDER** combined "designs" on JLCPCB, you will lose your coupons on cancelled orders. ALLPCBs might be okay though, as they don't really mind different "designs" as long as it fits PCB's width and height.
 
-## Archived case files
-
-In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (and other) formats:
-
-* Simple case:
-[top-bottom-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.ai)
-| [top-bottom-jorne.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.dxf)
-| [top-bottom-jorne.png](images/top-bottom-jorne.png)
-* Tilting-tenting case:
-[tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
-| [tilting-tenting-jorne.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.dxf)
-| [tilting-tenting-jorne.png](https://github.com/joric/crkbd/raw/jorne/images/tilting-tenting-jorne.png)
-* Metal plate (14.00mm cutouts):
-[top-bottom-jorne-plate.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.ai)
-| [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
-| [top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
