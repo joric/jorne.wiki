@@ -1,0 +1,68 @@
+You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
+
+There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input only, for PS/2), so just define mouse keys in your layout.
+
+* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
+* T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
+* X60 geekhack thread: https://geekhack.org/index.php?topic=8971
+* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
+* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
+
+### Trackpoint Modules
+
+* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got that one
+* T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
+* X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
+* X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
+* T40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html * smaller size
+
+![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
+
+You can buy T40/R40 trackpoint, it is a little bit smaller than T60/T400, but more expensive.
+T40 trackpoint is about 26x37mm, T400 trackpoint is 30x30 mm.
+T60 might be even better because it can be cut in half to the size of Pro Micro.
+
+![t60](https://i.imgur.com/iw6b7HX.jpg)
+
+4.7K pull up resistors can be emulated in software. The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need less pins this way).
+
+![t40](https://i.imgur.com/SlLxLln.jpg)
+
+### Firmware changes
+
+rules.mk:
+```conf
+PS2_MOUSE_ENABLE = yes
+PS2_USE_BUSYWAIT = yes
+```
+
+config.h:
+```cpp
+//#define SSD1306OLED // no display (in favor of trackpoint)
+
+#ifdef PS2_USE_BUSYWAIT
+#   define PS2_CLOCK_PORT  PORTD
+#   define PS2_CLOCK_PIN   PIND
+#   define PS2_CLOCK_DDR   DDRD
+#   define PS2_CLOCK_BIT   0
+#   define PS2_DATA_PORT   PORTD
+#   define PS2_DATA_PIN    PIND
+#   define PS2_DATA_DDR    DDRD
+#   define PS2_DATA_BIT    1
+#endif
+
+#define PS2_MOUSE_INVERT_Y
+#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
+```
+
+ps2_mouse.c:
+```cpp
+static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report) {
+...
+#ifdef PS2_MOUSE_SWAP_XY
+    uint8_t tmp = mouse_report->x;
+    mouse_report->x = mouse_report->y;
+    mouse_report->y = tmp;
+#endif
+}
+```
