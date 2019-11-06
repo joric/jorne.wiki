@@ -68,3 +68,10 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 ```
 
 ![](https://i.imgur.com/O1XTOhJ.jpg)
+
+## References
+
+* https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
+* https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
+* https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
+* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
