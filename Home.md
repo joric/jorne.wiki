@@ -105,6 +105,8 @@ There is also experimental [joric-crkbd](https://github.com/joric/qmk_firmware/t
 
 ![](https://i.imgur.com/82Dx6WD.jpg)
 
+![](https://i.imgur.com/MofjJuP.jpg)
+
 More pictures: https://imgur.com/a/T2GXaLw
 
 ## TODO
