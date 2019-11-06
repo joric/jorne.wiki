@@ -66,3 +66,5 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 #endif
 }
 ```
+
+![](https://i.imgur.com/O1XTOhJ.jpg)
