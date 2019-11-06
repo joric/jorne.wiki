@@ -33,6 +33,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) (3mm legs), also [clear ones](https://www.aliexpress.com/item/32680543746.html)
 * [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
+* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (10mm height), if you're not using tilting/tenting but want to cover the holes.
 
 ## PCB Manufacturers and laser cutting services
 
