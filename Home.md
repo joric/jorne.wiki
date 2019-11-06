@@ -122,9 +122,5 @@ More pictures: https://imgur.com/a/T2GXaLw
 ## References
 
 * https://github.com/joric/qmk_firmware/wiki/jorne (Jorne QMK firmware article)
-* https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
-* https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
-* https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
-* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 * https://github.com/joric/qmk_firmware/wiki/crkbd_ble (nRFMicro firmware in progress)
 
