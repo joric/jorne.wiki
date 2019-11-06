@@ -18,11 +18,11 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 Use combined trackable shipping if it's the same seller, it is much faster and more reliable than economy shipping.
 
-* [128x32 White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [1N4148](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
+* [128x32 White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [1N4148](https://www.aliexpress.com/item/32346066945.html) (need 44), great wall shop
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, you need 12 (6 per half for ambient), or 56 for RGB ($6.56 for 50 pcs)
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32
 * [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59
-* [M2 screws](https://www.aliexpress.com/item/32950593680.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 14 pcs, 10mm 4 pcs), same seller
+* [M2 screws](https://www.aliexpress.com/item/32950593680.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 14 pcs, 10mm 4 pcs), nainine shop
 
 Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm for OLED.
 
@@ -32,7 +32,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros
 * [3mm legs (3m bumpons)](https://www.aliexpress.com/item/32912066603.html) (black), [another ones](https://www.aliexpress.com/item/32680543746.html) (clear)
 * [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56
-* [M5 screws](https://www.aliexpress.com/item/32970872802.html) (need 30 and 16 mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), same seller
+* [M5 screws](https://www.aliexpress.com/item/32970872802.html) (need 30 and 16 mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
 
 ## PCB Manufacturers and laser cutting services
 
