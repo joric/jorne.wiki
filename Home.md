@@ -35,6 +35,12 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting but want to plug the holes.
 
+## Soldering
+
+Please refer to [corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Useful LED order picture from there (jorne pinky LED is the in the strip):
+
+![](https://user-images.githubusercontent.com/736191/40731604-62cee61e-646c-11e8-865f-829a48fa6be0.png)
+
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
