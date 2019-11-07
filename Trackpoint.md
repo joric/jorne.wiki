@@ -20,8 +20,6 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
 * T40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html * smaller size
 
-![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
-
 You can buy T40/R40 trackpoint, it is a little bit smaller than T60/T400, but more expensive.
 T40 trackpoint is about 26x37mm, T400 trackpoint is 30x30 mm.
 T60 might be even better because it can be cut in half to the size of Pro Micro.
@@ -31,6 +29,10 @@ T60 might be even better because it can be cut in half to the size of Pro Micro.
 4.7K pull up resistors can be emulated in software. The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need less pins this way).
 
 ![t40](https://i.imgur.com/SlLxLln.jpg)
+
+### Size comparison
+
+![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
 
 ### Firmware changes
 
