@@ -42,8 +42,8 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 
 Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 
-* Ordered [5 sets](https://i.imgur.com/T2h6KQt.jpg) ([20x30cm](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)) for $35 (including shipping) in 3mm black translucent acrylic
-* 5 [half-sets](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf) (15x20cm) would probably cost ~$20 with shipping (they ship in multiple of 5)
+* Ordered 5 sets ([20x30cm](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)) for $35 (including shipping) in 3mm black translucent acrylic
+* 5 half-sets ([15x20cm](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)) would probably cost ~$20 with shipping (they ship in multiple of 5)
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
 * Elecrow cuts SS and other metals but expensive ([$125](https://i.imgur.com/1un6vrP.jpg) for 2 steel plates, [$90](https://i.imgur.com/nekHJft.jpg) for aluminum)
 * Full Lily58 case (2 sets of plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
