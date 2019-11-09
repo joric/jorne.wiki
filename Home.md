@@ -94,13 +94,6 @@ Note I did not reroute the whole board, just autorouted a few new traces and it 
 
 Moved to a separate article, [[Trackpoint]].
 
-### RGB matrix
-
-There is also experimental [joric-crkbd](https://github.com/joric/qmk_firmware/tree/joric-crkbd/) branch where I'm trying RGB matrix (also see [#5998](https://github.com/qmk/qmk_firmware/pull/5998)):
-
-* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric
-* https://github.com/joric/qmk_firmware/blob/joric-crkbd/keyboards/crkbd/rev1/rev1.c
-
 ## Pictures
 
 ![](https://i.imgur.com/Z33wqHx.jpg)
