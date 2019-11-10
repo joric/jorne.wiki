@@ -1,6 +1,6 @@
 Welcome to the Jorne Keyboard hardware wiki!
 
-This is essentially Corne keyboard with an extra key for brackets and international layouts.
+This is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
 See [[Archive]] article for the archived case files.
 
