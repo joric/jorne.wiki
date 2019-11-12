@@ -8,7 +8,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Firmware
 
-Please refer to the Jorne QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
+Please read Jorne QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
 ## Hardware
 
