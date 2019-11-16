@@ -42,6 +42,10 @@ I am using 3.5mm headers with standard thick pins cut up to size. Also see:
 * http://www.40percent.club/2018/03/sockets.html
 * http://www.40percent.club/p/socketing-pro-micro.html
 
+Also there are Japanese spring pin headers but they're expensive:
+
+* https://yushakobo.jp/shop/a01mc-00/ (4 pcs cost about $20 with shipping)
+
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
