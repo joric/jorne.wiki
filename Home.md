@@ -37,7 +37,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 
 ## Pro Micro hotswap
 
-I am using 3.5 mm headers mentioned above with standard thick pins cut up to size. You can use thin pins. See:
+I am using 3.5mm headers with standard thick pins cut up to size. Also see:
 
 * http://www.40percent.club/2018/03/sockets.html
 * http://www.40percent.club/p/socketing-pro-micro.html
