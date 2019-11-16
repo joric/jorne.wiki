@@ -44,7 +44,7 @@ I am using 3.5mm headers mentioned above, standard thick pins cut up to size. Al
 
 Also I've tried Japanese spring pin headers (no soldering), but they're expensive:
 
-* https://yushakobo.jp/shop/a01mc-00/ (4 pcs cost about $20 with shipping)
+* https://yushakobo.jp/shop/a01mc-00/ (4 pcs cost $20 with shipping via zenmarket)
 
 ## PCB Manufacturers and laser cutting services
 
