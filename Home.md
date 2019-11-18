@@ -16,7 +16,7 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 ## Bill of Materials
 
-Use combined trackable shipping if it's the same seller, it is much faster and more reliable than economy shipping.
+Use trackable shipping if it's the same seller, it's faster and more reliable than economy shipping.
 
 * [128x32 White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [1N4148](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, you need 12 (6 per half for ambient), or 56 for RGB ($6.56 for 50 pcs)
