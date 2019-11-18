@@ -21,8 +21,6 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 * T40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html * smaller size
 
 You can buy T40/R40 trackpoint, it is a little bit smaller than T60/T400, but more expensive.
-T40 trackpoint is about 26x37mm, T400 trackpoint is 30x30 mm.
-T60 might be even better because it can be cut in half to the size of Pro Micro.
 
 ![t60](https://i.imgur.com/iw6b7HX.jpg)
 
@@ -33,6 +31,10 @@ T60 might be even better because it can be cut in half to the size of Pro Micro.
 ### Size comparison
 
 ![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
+
+T40 trackpoint is about 26x37mm, T400 trackpoint is 30x30 mm.
+T60 might be even better because it can be cut in half to the size of Pro Micro.
+
 
 ### Firmware changes
 
