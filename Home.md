@@ -134,6 +134,6 @@ Moved to a separate article, [[Archive]].
 
 ## References
 
-* https://github.com/joric/qmk_firmware/wiki/jorne (Jorne QMK firmware article)
-* https://github.com/joric/qmk_firmware/wiki/crkbd_ble (nRFMicro firmware in progress)
+* https://github.com/joric/qmk/wiki/jorne (Jorne QMK firmware article)
+* https://github.com/joric/qmk/wiki/crkbd_ble (nRFMicro firmware in progress)
 
