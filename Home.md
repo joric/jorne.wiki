@@ -109,6 +109,8 @@ Moved to a separate article, [[Trackpoint]].
 
 ## Pictures
 
+![](https://i.imgur.com/mUDNrDy.jpg)
+
 ![](https://i.imgur.com/Z33wqHx.jpg)
 
 ![](https://i.imgur.com/riiHjx8.jpg)
