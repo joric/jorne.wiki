@@ -27,7 +27,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 
 ### Optional
 
-* [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (you can also use any TRS cable)
+* [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (you can also use any audio TRS cable, it's 1-wire serial)
 * [1N5819 (SMD Shottky diodes, SOD-123)](https://www.aliexpress.com/item//32849879904.html) $0.86 for 100 pcs (0.5mm thinner than barrels)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) (3mm legs), also [clear ones](https://www.aliexpress.com/item/32680543746.html)
