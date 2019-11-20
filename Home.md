@@ -14,8 +14,6 @@ Please read Jorne QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
 All the latest gerbers and drawings are in the hardware repository: https://github.com/joric/jorne
 
-![](https://i.imgur.com/6powZ1H.jpg)
-
 ## Bill of Materials
 
 Use trackable shipping if it's the same seller, it's faster and more reliable than economy shipping.
@@ -89,7 +87,11 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
 Please refer to [corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Useful LED order picture from there (Jorne pinky LED is the last in the strip, would be number 28):
 
-![](https://user-images.githubusercontent.com/736191/40731604-62cee61e-646c-11e8-865f-829a48fa6be0.png)
+![](https://i.imgur.com/RTEIuXM.png)
+
+## Reference image
+
+![](https://i.imgur.com/6powZ1H.jpg)
 
 ## Modification
 
