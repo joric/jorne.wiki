@@ -14,6 +14,8 @@ Please read Jorne QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
 All the latest gerbers and drawings are in the hardware repository: https://github.com/joric/jorne
 
+![](https://i.imgur.com/6powZ1H.jpg)
+
 ## Bill of Materials
 
 Use trackable shipping if it's the same seller, it's faster and more reliable than economy shipping.
@@ -107,20 +109,6 @@ Note I did not reroute the whole board, just autorouted a few new traces and it 
 
 Moved to a separate article, [[Trackpoint]].
 
-## Pictures
-
-![](https://i.imgur.com/mUDNrDy.jpg)
-
-![](https://i.imgur.com/Z33wqHx.jpg)
-
-![](https://i.imgur.com/riiHjx8.jpg)
-
-![](https://i.imgur.com/82Dx6WD.jpg)
-
-![](https://i.imgur.com/MofjJuP.jpg)
-
-More pictures: https://imgur.com/a/T2GXaLw
-
 ## TODO
 
 * ALLPCB version with embedded trackpoint/trackball/nrfmicro daughter PCBs
@@ -136,6 +124,7 @@ Moved to a separate article, [[Archive]].
 
 ## References
 
+* https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
 * https://github.com/joric/qmk/wiki/jorne (Jorne QMK firmware article)
 * https://github.com/joric/qmk/wiki/crkbd_ble (nRFMicro firmware in progress)
 
