@@ -37,7 +37,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 
 ## Pro Micro socketing
 
-I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) mentioned above, standard thick pins cut up to size. Also see:
+Pro Micro is prone to MicroUSB tearing off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also see:
 
 * http://www.40percent.club/2018/03/sockets.html
 * http://www.40percent.club/p/socketing-pro-micro.html
