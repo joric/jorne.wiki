@@ -8,7 +8,7 @@
 * 2019-09-10 Firmware ported to Crkbd layout: https://github.com/joric/qmk/wiki/jorne
 * 2019-08-30 Ordered 5 black acrylic cases from Elecrow (costed $35 total)
 * 2019-08-22 Ordered hotswap Jorne Cherry PCB 2.0 version from JLCPCB
-* 2019-08-21 JLCPCB issues with the second "design" (see JLCPCB rant in [[Archive]])
+* 2019-08-21 JLCPCB issues with the second "design" (see JLCPCB rant)
 * 2019-07-15 Fixed mounting holes in Jorne Classic 2.0, pushed to version 2.1
 * 2019-07-08 Uploaded a video, [Jorne Keyboard Classic v2.0 vs nRFMicro 0.03](https://youtu.be/MHdYclGr3EE)
 * 2019-07-06 Github repository went public (https://github.com/joric/jorne/)
@@ -38,3 +38,50 @@ In order to make your own Corne clone, you need to do the following:
 * Use "Create Corner" for the Zone Outlines, move corners to match the new outline
 * Plot with "Use Protel filename extensions", drill with "PTH and NPTH in a single file"
 
+Note I did not reroute the whole board, just autorouted a few new traces and it worked.
+
+## JLCPCB Rant
+
+Added two nRFMicro boards to the gerbers, NO other changes.
+
+To merge your boards, start pcbnew by itself without starting the entire KiCad application. Then open one of the .kicad_pcb files. Then, use the "File" - "Append Board" command to bring in another PCB layout, edit edge cuts and plot the gerbers.
+
+![picture](https://github.com/joric/crkbd/raw/jorne/images/jorne-cherry-nrfmicro-2.1.png)
+
+JLCPCB apparently treats those two as separate designs and asks for additional $24.
+
+```
+to: support@jlcpcb.com
+
+I was trying to manufacture prototype boards using attached gerbers (also see the
+picture https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because
+I added my nRFMicro board to the design) despite all those parts are complimentary.
+It's impossible to distinguish those 2 (or 4?) separate designs automatically,
+so I assume human factor, the auditor is just trying to earn some money for the company.
+
+So far I've cancelled the order and refunded the money.
+I'm not going to reorder two bords separately so your auditor just've lost a bunch
+of money instead of saving them.
+
+Could you please tell me how to place those boards properly to pass the audit?
+I wouldn't really like to cut the boards with scissors or something,
+because 1 milled slot doesn't really cost anything and that would be highly illogical
+and weird for the users who would try to order those opensourced boards using JLCPCB.
+```
+
+Their reply:
+
+```
+from: support@jlcpcb.com
+
+Dear client, thank you for your email.
+After checking your file there are 2 different designs in your file.
+Due to our company policy, if you have more than 1 design we will charge you extra fee.
+And if you wanna pass the system and don't wanna to pay for the extra fee,
+I suggest you remove the slot between the 2 boards.
+```
+
+I had to remove miling slot between two different "designs" as stated here: https://support.jlcpcb.com/article/49-pcb-panelization.
+They suggest then to use something sharp to cut a groove and break the daughter board off.
+
+**Upd:** Apparently that was not enough, I'm still getting "suspended". **DO NOT ORDER** combined "designs" on JLCPCB, you will lose your coupons on cancelled orders. ALLPCBs might be okay though, as they don't really mind different "designs" as long as it fits PCB's width and height.
