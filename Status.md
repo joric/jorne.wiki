@@ -10,7 +10,7 @@
 * 2019-07-15 Fixed mounting holes in Jorne Classic 2.0, pushed to version 2.1
 * 2019-07-08 Uploaded a video, [Jorne Keyboard Classic v2.0 vs nRFMicro 0.03](https://youtu.be/MHdYclGr3EE)
 * 2019-07-06 Github repository went public (https://github.com/joric/jorne/)
-* 2019-07-05 Uploaded a video, [Jorne Keyboard Classic v2.0 PCBs](Jorne Keyboard Classic v2.0 PCBs)
+* 2019-07-05 Uploaded a video, [Jorne Keyboard Classic v2.0 PCBs](https://youtu.be/JKPftgYVeUQ)
 * 2019-07-04 Asssembled Jorne Classic 2.0 with choc switches and nRFMicros
 * 2019-07-03 Got Jorne classic 2.0 PCBs from mail
 * 2019-06-19 Created a private Jorne repository with Jorne Classic 2.0
