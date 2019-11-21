@@ -31,18 +31,6 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 
 ![top-bottom-jorne-plate.png](https://github.com/joric/crkbd/raw/jorne/images/top-bottom-jorne-plate.png)
 
-## Modification
-
-In order to make your own Corne clone, you need to do the following:
-
-* Fix "find segment with an endpoint" errors on Alt+3 (https://github.com/foostan/crkbd/pull/21)
-* Fix the schematic (add extra key to the free row, extra LED to the strip)
-* Press Ctrl+Q to update the PCB (uncheck "Delete extra footprints")
-* Fix the 1.75u footprint for the autorouting (move pads a little bit apart)
-* Export "Specctra DSN" file, run Freerouting, import Specctra session file
-* Use "Create Corner" for the Zone Outlines, move corners to match the new outline
-* Plot with "Use Protel filename extensions", drill with "PTH and NPTH in a single file"
-
 Note I did not reroute the whole board, just autorouted a few new traces and it worked.
 
 ## JLCPCB Rant
