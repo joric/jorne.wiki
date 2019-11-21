@@ -1,7 +1,7 @@
 ## Build log
 
 * 2019-11-21 Got into ahother live show https://youtu.be/2dHDCgz9PRo?t=1987
-* 2019-11-20 Sold another assembled Jorne classic with silent reds and black acrylic
+* 2019-11-20 Sold another assembled Jorne classic with silent reds + 1 extra acrylic case
 * 2019-11-18 Got mentioned in the article http://xahlee.info/kbd/corne_jorne_keyboard.html
 * 2019-11-07 Sold assembled Jorne Classic 2.1 with acrylic case and Hako True switches
 * 2019-10-31 Repository renamed from crkbd to jorne, added wiki
