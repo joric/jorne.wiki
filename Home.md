@@ -87,11 +87,7 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
 Please refer to [corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Useful LED order picture from there (Jorne pinky LED is the last in the strip, would be number 28):
 
-![](https://i.imgur.com/RTEIuXM.png)
-
-## Reference image
-
-![](https://i.imgur.com/6powZ1H.jpg)
+![](https://i.imgur.com/eFNySeF.jpg)
 
 ## Modification
 
@@ -123,6 +119,10 @@ Moved to a separate article, [[Trackpoint]].
 ## Archive
 
 Moved to a separate article, [[Archive]].
+
+## Reference image
+
+![](https://i.imgur.com/6powZ1H.jpg)
 
 ## References
 
