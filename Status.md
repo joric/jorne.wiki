@@ -53,6 +53,16 @@ To merge your boards, start pcbnew by itself without starting the entire KiCad a
 JLCPCB apparently treats those two as separate designs and asks for additional $24.
 
 ```
+from: support@jlcpcb.com
+
+Dear client, thank you for your email.
+After checking your file there are 2 different designs in your file.
+Due to our company policy, if you have more than 1 design we will charge you extra fee.
+And if you wanna pass the system and don't wanna to pay for the extra fee,
+I suggest you remove the slot between the 2 boards.
+
+---
+
 to: support@jlcpcb.com
 
 I was trying to manufacture prototype boards using attached gerbers (also see the
@@ -69,16 +79,6 @@ Could you please tell me how to place those boards properly to pass the audit?
 I wouldn't really like to cut the boards with scissors or something,
 because 1 milled slot doesn't really cost anything and that would be highly illogical
 and weird for the users who would try to order those opensourced boards using JLCPCB.
-
----
-
-from: support@jlcpcb.com
-
-Dear client, thank you for your email.
-After checking your file there are 2 different designs in your file.
-Due to our company policy, if you have more than 1 design we will charge you extra fee.
-And if you wanna pass the system and don't wanna to pay for the extra fee,
-I suggest you remove the slot between the 2 boards.
 ```
 
 I had to remove miling slot between two different "designs" as stated here: https://support.jlcpcb.com/article/49-pcb-panelization.
