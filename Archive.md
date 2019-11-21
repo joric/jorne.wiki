@@ -2,10 +2,10 @@
 
 ### Jorne Classic 2.0
 
+**WARNING** no mounting holes and ground zones in this revision (lost in conversion). See 2.1 boards in the [hardware repository](https://github.com/joric/crkbd/tree/jorne).
+
 * [jorne-classic-2.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.0-gerbers.zip)
 * [jorne-classic-2.0.png](https://github.com/joric/crkbd/raw/jorne/images/jorne-classic-2.0.png) (image)
-
-**WARNING** no mounting holes and ground zones in this revision (lost in conversion). See 2.1 boards in the [hardware repository](https://github.com/joric/crkbd/tree/jorne).
 
 ## Archived case files
 
