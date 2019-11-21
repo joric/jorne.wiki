@@ -38,7 +38,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 * [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting but want to plug the holes.
-* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) or [laptop screws](https://www.aliexpress.com/item/32976056190.html) or  if you're not sure about countersinking (recommended!)
+* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) or [laptop screws](https://www.aliexpress.com/item/32976056190.html) or  if you're not sure about countersinking
 
 ## Pro Micro socketing
 
