@@ -89,14 +89,6 @@ Please refer to [corne build guide](https://github.com/foostan/crkbd/blob/master
 
 ![](https://i.imgur.com/eFNySeF.jpg)
 
-## Trackpoint
-
-Moved to a separate article, [[Trackpoint]].
-
-## Archive
-
-Moved to a separate article, [[Archive]] (along with a modification tutorial).
-
 ## Reference image
 
 ![](https://i.imgur.com/6powZ1H.jpg)
