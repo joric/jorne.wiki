@@ -61,22 +61,20 @@ Due to our company policy, if you have more than 1 design we will charge you ext
 And if you wanna pass the system and don't wanna to pay for the extra fee,
 I suggest you remove the slot between the 2 boards.
 
---- Quoted message ---
-
-I was trying to manufacture prototype boards using attached gerbers (also see the
-picture https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because
-I added my nRFMicro board to the design) despite all those parts are complimentary.
-It's impossible to distinguish those 2 (or 4?) separate designs automatically,
-so I assume human factor, the auditor is just trying to earn some money for the company.
-
-So far I've cancelled the order and refunded the money.
-I'm not going to reorder two bords separately so your auditor just've lost a bunch
-of money instead of saving them.
-
-Could you please tell me how to place those boards properly to pass the audit?
-I wouldn't really like to cut the boards with scissors or something,
-because 1 milled slot doesn't really cost anything and that would be highly illogical
-and weird for the users who would try to order those opensourced boards using JLCPCB.
+> I was trying to manufacture prototype boards using attached gerbers (also see the
+> picture https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because
+> I added my nRFMicro board to the design) despite all those parts are complimentary.
+> It's impossible to distinguish those 2 (or 4?) separate designs automatically,
+> so I assume human factor, the auditor is just trying to earn some money for the company.
+>
+> So far I've cancelled the order and refunded the money.
+> I'm not going to reorder two bords separately so your auditor just've lost a bunch
+> of money instead of saving them.
+>
+> Could you please tell me how to place those boards properly to pass the audit?
+> I wouldn't really like to cut the boards with scissors or something,
+> because 1 milled slot doesn't really cost anything and that would be highly illogical
+> and weird for the users who would try to order those opensourced boards using JLCPCB.
 ```
 
 I had to remove miling slot between two different "designs" as stated here: https://support.jlcpcb.com/article/49-pcb-panelization.
