@@ -1,3 +1,5 @@
+* 2019-11-21 Sold an assembled Jorne classic with silent reds and black acrylic
+
 ## TODO
 
 * ALLPCB version with embedded trackpoint/trackball/nrfmicro daughter PCBs
