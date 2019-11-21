@@ -60,9 +60,7 @@ After checking your file there are 2 different designs in your file.
 Due to our company policy, if you have more than 1 design we will charge you extra fee.
 And if you wanna pass the system and don't wanna to pay for the extra fee,
 I suggest you remove the slot between the 2 boards.
-
 ---
-
 I was trying to manufacture prototype boards using attached gerbers (also see the
 picture https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because
 I added my nRFMicro board to the design) despite all those parts are complimentary.
