@@ -63,7 +63,7 @@ I suggest you remove the slot between the 2 boards.
 
 ---
 
-to: support@jlcpcb.com
+RE:
 
 I was trying to manufacture prototype boards using attached gerbers (also see the
 picture https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because
