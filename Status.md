@@ -69,11 +69,9 @@ Could you please tell me how to place those boards properly to pass the audit?
 I wouldn't really like to cut the boards with scissors or something,
 because 1 milled slot doesn't really cost anything and that would be highly illogical
 and weird for the users who would try to order those opensourced boards using JLCPCB.
-```
 
-Their reply:
+---
 
-```
 from: support@jlcpcb.com
 
 Dear client, thank you for your email.
