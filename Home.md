@@ -16,6 +16,11 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 All the binaries and sources are in the Jorne firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
+![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?10)
+
+* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBrst</kbd> to reset and sync RGB backlighting
+* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBmd</kbd> to switch between RGB modes
+
 ## Bill of Materials
 
 Use trackable shipping if it's the same seller, it's faster and more reliable than economy shipping.
