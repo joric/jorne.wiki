@@ -33,7 +33,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 
 * [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works via 3-wire audio TRS cable, doesn't need TRRS)
 * [1N5819 (SMD Shottky diodes, SOD-123)](https://www.aliexpress.com/item//32849879904.html) $0.86 for 100 pcs (0.5mm thinner than barrel diodes)
-* [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros
+* [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros if MicroUSB falls off
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html), also [clear ones](https://www.aliexpress.com/item/32680543746.html) to make keyboard legs (height is 3mm)
 * [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
@@ -42,7 +42,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 
 ## Pro Micro socketing
 
-Pro Micro is prone to MicroUSB tearing off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [Japanese spring pin headers](https://yushakobo.jp/shop/a01mc-00/) (no soldering), but they're expensive (4 pcs cost $20 with shipping).
+Pro Micro's MicroUSB is SMD and prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [Japanese spring pin headers](https://yushakobo.jp/shop/a01mc-00/) (no soldering), but they're expensive (4 pcs cost $20 with shipping).
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
