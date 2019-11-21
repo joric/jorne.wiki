@@ -14,7 +14,7 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 ## Firmware
 
-All the binaries and sources are in the Jorne firmware wiki: https://github.com/joric/qmk/wiki/jorne
+All the binaries and layouts are in the Jorne firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
 ## Bill of Materials
 
