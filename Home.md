@@ -89,7 +89,7 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
 ## Soldering
 
-Please refer to [corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Jorne pinky LED is the last in the strip, would be number 28. You can break it off and get original Corne.
+Please refer to [corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Jorne pinky LED is the last in the strip, would be number 28. You can break it off and get the original Corne.
 
 ![](https://i.imgur.com/eFNySeF.jpg)
 
