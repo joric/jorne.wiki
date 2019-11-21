@@ -2,7 +2,8 @@
 
 * 2019-11-21 Sold an assembled Jorne classic with silent reds and black acrylic
 * 2019-10-31 Repository renamed from crkbd to jorne, added wiki
-* 2019-10-10 Got 3mm black acrylic cases from Elecrow (took 20 days)
+* 2019-10-28 Got into Xah Lee live show, https://youtu.be/7ix1l3GHVdY?t=2116
+* 2019-10-10 Received 3mm black acrylic cases from Elecrow (took 20 days)
 * 2019-10-09 Uploaded a video, [Jorne Keyboard vs Trackpoint Module](https://youtu.be/n0glg52_nSw), see [[Trackpoint]]
 * 2019-09-16 Fixed LED holes in the Jorne Cherry 2.0 board, pushed to version 2.1
 * 2019-09-10 Firmware ported to Crkbd layout: https://github.com/joric/qmk/wiki/jorne
