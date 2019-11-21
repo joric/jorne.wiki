@@ -63,8 +63,6 @@ I suggest you remove the slot between the 2 boards.
 
 ---
 
-RE:
-
 I was trying to manufacture prototype boards using attached gerbers (also see the
 picture https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because
 I added my nRFMicro board to the design) despite all those parts are complimentary.
