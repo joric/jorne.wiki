@@ -93,6 +93,10 @@ Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master
 
 ![](https://i.imgur.com/eFNySeF.jpg)
 
+## Archive
+
+Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
