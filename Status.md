@@ -1,3 +1,5 @@
+## Build log
+
 * 2019-11-21 Sold an assembled Jorne classic with silent reds and black acrylic
 * 2019-10-31 Repository renamed from crkbd to jorne, added wiki
 * 2019-10-10 Got 3mm black acrylic cases from Elecrow (took 20 days)
