@@ -44,7 +44,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 Pro Micro is prone to MicroUSB tearing off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [Japanese spring pin headers](https://yushakobo.jp/shop/a01mc-00/) (no soldering), but they're expensive (4 pcs cost $20 with shipping).
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another one)
+* http://www.40percent.club/p/socketing-pro-micro.html (another article)
 * https://yushakobo.jp/shop/a01mc-00/ (Japanese spring pin headers)
 
 ## PCB Manufacturers and laser cutting services
