@@ -89,8 +89,6 @@ Please refer to [corne build guide](https://github.com/foostan/crkbd/blob/master
 
 ![](https://i.imgur.com/eFNySeF.jpg)
 
-## Reference image
-
 ![](https://i.imgur.com/6powZ1H.jpg)
 
 ## References
