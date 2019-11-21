@@ -14,7 +14,7 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 ## Firmware
 
-Please refer to the Jorne QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
+Jorne QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
 ![](https://camo.githubusercontent.com/3258c898542cefafcd53933ef03ac167da831765/68747470733a2f2f6b6c652d72656e6465722e6865726f6b756170702e636f6d2f6170692f64663139666261383035303064313137396466646138633431623966323231613f35)
 
