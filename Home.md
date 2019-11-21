@@ -16,7 +16,7 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 All the binaries and sources are in the Jorne firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
-![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?7)
+[![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?8)](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 
 ## Bill of Materials
 
