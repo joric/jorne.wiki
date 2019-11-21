@@ -8,7 +8,7 @@
 * 2019-09-10 Firmware ported to Crkbd layout: https://github.com/joric/qmk/wiki/jorne
 * 2019-08-30 Ordered 5 black acrylic cases from Elecrow (costed $35 total)
 * 2019-08-22 Ordered hotswap Jorne Cherry PCB 2.0 version from JLCPCB
-* 2019-08-21 JLCPCB issues with the second "design" (see JLCPCB rant)
+* 2019-08-21 JLCPCB issues with the second "design" (see JLCPCB rant below)
 * 2019-07-15 Fixed mounting holes in Jorne Classic 2.0, pushed to version 2.1
 * 2019-07-08 Uploaded a video, [Jorne Keyboard Classic v2.0 vs nRFMicro 0.03](https://youtu.be/MHdYclGr3EE)
 * 2019-07-06 Github repository went public (https://github.com/joric/jorne/)
