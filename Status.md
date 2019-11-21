@@ -17,6 +17,15 @@
 * 2019-07-03 Got Jorne classic 2.0 PCBs from mail
 * 2019-06-19 Created a private Jorne repository with Jorne Classic 2.0
 
+## TODO
+
+* ALLPCB version with embedded trackpoint/trackball/nrfmicro daughter PCBs
+* Extra mosfet circuit for cutting power off RGB LEDs and OLED screen
+* Maybe use double-row (4x2) header for OLED (Pro Micro still has 4 unused GPIOs)
+* Li-Po battery header
+* Speaker header
+* Larger mounting holes for Nylon standoffs (?)
+
 ## Modification
 
 In order to make your own Corne clone, you need to do the following:
@@ -29,11 +38,3 @@ In order to make your own Corne clone, you need to do the following:
 * Use "Create Corner" for the Zone Outlines, move corners to match the new outline
 * Plot with "Use Protel filename extensions", drill with "PTH and NPTH in a single file"
 
-## TODO
-
-* ALLPCB version with embedded trackpoint/trackball/nrfmicro daughter PCBs
-* Extra mosfet circuit for cutting power off RGB LEDs and OLED screen
-* Maybe use double-row (4x2) header for OLED (Pro Micro still has 4 unused GPIOs)
-* Li-Po battery header
-* Speaker header
-* Larger mounting holes for Nylon standoffs (?)
