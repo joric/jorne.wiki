@@ -67,6 +67,8 @@ Here it is in 3mm translucent acrylic (color 2025), you could try using [4mm](ht
 
 ![](https://i.imgur.com/rl9kyWJ.jpg)
 
+** WARNING! Do not use opaque black acrylic (color 502). It's absolutely NON-TRANSPARENT you won't be able to se OLEDs.***
+
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
 * Makes aluminum plates for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
