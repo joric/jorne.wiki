@@ -4,7 +4,7 @@
 * 2019-10-31 Repository renamed from crkbd to jorne, added wiki
 * 2019-10-10 Got 3mm black acrylic cases from Elecrow (took 20 days)
 * 2019-10-09 Uploaded a video, [Jorne Keyboard vs Trackpoint Module](https://youtu.be/n0glg52_nSw), see [[Trackpoint]]
-* 2019-09-16 Fixed hotswap version, pushed to Jorne Cherry PCB 2.1
+* 2019-09-16 Fixed LED holes in the Jorne Cherry 2.0 board, pushed to version 2.1
 * 2019-09-10 Firmware ported to Crkbd layout: https://github.com/joric/qmk/wiki/jorne
 * 2019-08-30 Ordered 5 black acrylic cases from Elecrow (costed $35 total)
 * 2019-08-22 Ordered hotswap Jorne Cherry PCB 2.0 version from JLCPCB
