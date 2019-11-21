@@ -1,21 +1,16 @@
 ## Build log
 
 * 2019-11-21 Got into ahother Xah Lee show https://youtu.be/2dHDCgz9PRo?t=1987
-* 2019-11-20 Sold another assembled Jorne classic with silent reds plus extra acrylic case
 * 2019-11-18 Got mentioned in the article http://xahlee.info/kbd/corne_jorne_keyboard.html
-* 2019-11-07 Sold assembled Jorne Classic 2.1 with acrylic case and Hako True switches
 * 2019-10-31 Repository renamed from crkbd to jorne, added wiki
 * 2019-10-28 Got into Xah Lee live show, https://youtu.be/7ix1l3GHVdY?t=2116
-* 2019-10-24 Sold assembled Jorne Cherry 2.1 with acrylic case and hotswap sockets
 * 2019-10-10 Received 3mm black acrylic cases from Elecrow (took 20 days)
 * 2019-10-09 Uploaded a video, [Jorne Keyboard vs Trackpoint Module](https://youtu.be/n0glg52_nSw), see [[Trackpoint]]
-* 2019-10-04 Sold Jorne Cherry 2.1 assembled PCBs (with hotswap sockets)
 * 2019-09-16 Fixed LED holes in the Jorne Cherry 2.0 board, pushed to version 2.1
 * 2019-09-10 Firmware ported to Crkbd layout: https://github.com/joric/qmk/wiki/jorne
 * 2019-08-30 Ordered 5 black acrylic cases from Elecrow (costed $35 total)
 * 2019-08-22 Ordered hotswap Jorne Cherry PCB 2.0 version from JLCPCB
 * 2019-08-21 JLCPCB issues with the second "design" (see [JLCPCB rant](https://github.com/joric/jorne/wiki/Status#jlcpcb-rant))
-* 2019-08-15 Sold Jorne Classic 2.0 PCBs with diodes, LEDs and nRFMicros
 * 2019-07-15 Fixed mounting holes in Jorne Classic 2.0, pushed to version 2.1
 * 2019-07-08 Uploaded a video, [Jorne Keyboard Classic v2.0 vs nRFMicro 0.03](https://youtu.be/MHdYclGr3EE)
 * 2019-07-06 Github repository went public (https://github.com/joric/jorne/)
