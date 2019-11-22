@@ -49,7 +49,7 @@ Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https:
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
-*  $13.15 for 5x black Jorne Classic PCBs (152x92mm) including shipping and $5 shipping coupon (was $9.88 total in early 2019).
+*  $13.15 ($4.00 PCB + $4.80 manufacturring + $8.73 shipping = $18.15, minus $5 new user coupon) for 5x black Jorne Classic PCBs (152x92mm) including shipping and $5 shipping coupon (was $9.88 total in early 2019).
 
 ### [Elecrow](https://www.elecrow.com)
 
