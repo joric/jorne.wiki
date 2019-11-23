@@ -27,6 +27,8 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 
 Use 6mm standoffs for the 3mm plate. 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets). 8mm standoffs for 1.5mm plate (with tilting/tenting you could use 9mm standoffs with 3x3mm acrylic inserts). 4mm acrylic is rare but might be a better choice (more rigid) than 3mm.
 
+**WARNING! Never ever use 1.5mm acrylic for the top plate, it's very fragile and cracks almost immediately.***
+
 ![](https://i.imgur.com/lHMeT9I.png)
 
 ### Optional
