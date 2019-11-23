@@ -25,7 +25,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), nainine shop
 
-Use 6mm standoffs for the 3mm plate. 10mm standoffs for OLED displays (for 3.5mm hotswap sockets). 8mm standoffs for 1.5mm plate (with tilting/tenting you could use 9mm standoffs with 3x3mm acrylic inserts).
+Use 6mm standoffs for the 3mm plate. 10mm standoffs for OLED displays (for 3.5mm hotswap sockets). 8mm standoffs for 1.5mm plate (with tilting/tenting you could use 9mm standoffs with 3x3mm acrylic inserts). 4mm acrylic is rare but might be a better choice than 3mm.
 
 ![](https://i.imgur.com/KrQPzr1.png)
 
