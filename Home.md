@@ -27,6 +27,8 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 
 Use 6mm standoffs for the 3mm plate (or 8mm for the 1.5mm plate), 10mm for OLED displays.
 
+![](https://i.imgur.com/GnhEJWV.png)
+
 ### Optional
 
 * [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works via 3-wire audio TRS cable, doesn't need TRRS)
