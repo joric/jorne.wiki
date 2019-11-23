@@ -29,7 +29,7 @@ Use 6mm standoffs for the 3mm plate. 10mm standoffs for OLED displays (consideri
 
 **WARNING! Never use 1.5mm acrylic top plate, it's very fragile and cracks almost immediately.**
 
-![](https://i.imgur.com/ZfPJEeE.png)
+![](https://i.imgur.com/WNrdo1y.png)
 
 ### Optional
 
