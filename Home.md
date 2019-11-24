@@ -26,7 +26,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 * [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html), also [clear ones](https://www.aliexpress.com/item/32680543746.html) to make keyboard legs (height is 3mm)
 
-### Optional (RGB)
+### Optional (RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
 Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Jorne pinky key would be the last LED in the strip, number 28. You can break it off and get the original Corne. LED order in a strip:
