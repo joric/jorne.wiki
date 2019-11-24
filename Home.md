@@ -62,7 +62,7 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 
 I've specifically asked for 3mm translucent acrylic (color 2025) and got it, here is how it looks:
 
-![](https://i.imgur.com/d6pah0o.jpg)
+![](https://i.imgur.com/UftZCZS.jpg)
 
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
