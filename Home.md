@@ -33,7 +33,7 @@ Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master
 
 ![](https://i.imgur.com/eFNySeF.jpg)
 
-### Optional (hotswap sockets and standoffs)
+### Optional (hotswap sockets and case)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros in case if MicroUSB connector falls off
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), nainine shop
 
@@ -42,6 +42,18 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 **WARNING! Never use 1.5mm acrylic for the top plate, it's way too fragile and cracks immediately.**
 
 ![](https://i.imgur.com/WNrdo1y.png)
+
+[Elecrow](https://www.elecrow.com) Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
+
+* Ordered 5 sets ([20x30cm](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)) for $35 (including shipping) in 3mm black translucent acrylic
+* 5 half-sets ([20x20cm](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)) would probably cost ~$20 with shipping (they ship in multiple of 5)
+* You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
+
+**WARNING! Do not use opaque black acrylic (color 502), it's 100% NON-TRANSPARENТ.**
+
+I've specifically asked for 3mm translucent acrylic (color 2025) and got it, here is how it looks:
+
+![](https://i.imgur.com/rl9kyWJ.jpg)
 
 ### Even more optional (tilting/tenting)
 * [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you're not sure about countersinking)
@@ -60,22 +72,6 @@ Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https:
 
 ### [JLCPCB.com](https://jlcpcb.com)
 *  $13.15 ($4.00 PCB + $4.80 manufacturring + $8.73 shipping = $18.15, minus $5 new user coupon) for 5x black Jorne Classic PCBs (152x92mm). Was $9.88 total in the early 2019.
-
-### [Elecrow](https://www.elecrow.com)
-
-Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
-
-* Ordered 5 sets ([20x30cm](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)) for $35 (including shipping) in 3mm black translucent acrylic
-* 5 half-sets ([20x20cm](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)) would probably cost ~$20 with shipping (they ship in multiple of 5)
-* You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
-* Elecrow cuts SS and other metals but expensive ([$125](https://i.imgur.com/1un6vrP.jpg) for 2 steel plates, [$90](https://i.imgur.com/nekHJft.jpg) for aluminum)
-* Full Lily58 case (2 sets of plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
-
-**WARNING! Do not use opaque black acrylic (color 502), it's 100% NON-TRANSPARENТ.**
-
-I've specifically asked for 3mm translucent acrylic (color 2025) and got it, here is how it looks:
-
-![](https://i.imgur.com/rl9kyWJ.jpg)
 
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
