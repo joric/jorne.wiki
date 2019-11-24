@@ -42,16 +42,6 @@ In order to make your own Corne clone, you need to do the following:
 
 Note I did not reroute the whole board, just autorouted a few new traces and it worked.
 
-## Pro Micro socketing
-
-Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [spring pin headers](https://yushakobo.jp/shop/a01mc-00/) (no soldering), but they're expensive (4 pcs cost $20 with shipping).
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another article)
-* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp))
-
-
-
 ## JLCPCB Rant
 
 Added two nRFMicro boards to the gerbers, NO other changes.
@@ -91,3 +81,11 @@ I had to remove miling slot between two different "designs" as stated here: http
 They suggest then to use something sharp to cut a groove and break the daughter board off.
 
 **Upd:** Apparently that was not enough, I'm still getting "suspended". **DO NOT ORDER** combined "designs" on JLCPCB, you will lose your coupons on cancelled orders. ALLPCBs might be okay though, as they don't really mind different "designs" as long as it fits PCB's width and height.
+
+## Pro Micro socketing
+
+Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [spring pin headers](https://yushakobo.jp/shop/a01mc-00/) (no soldering), but they're expensive (4 pcs cost $20 with shipping).
+
+* http://www.40percent.club/2018/03/sockets.html (article about sockets)
+* http://www.40percent.club/p/socketing-pro-micro.html (another article)
+* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp))
