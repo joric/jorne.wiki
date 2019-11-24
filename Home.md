@@ -29,7 +29,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 ### Optional (RGB)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
-### Optional (hotswap sockets and case)
+### Optional (hotswap sockets and standoffs)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros in case if MicroUSB connector falls off
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), nainine shop
 
