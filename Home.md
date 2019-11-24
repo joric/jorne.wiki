@@ -34,13 +34,15 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 ### Optional
 
 * [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works via 3-wire audio TRS cable, doesn't need TRRS)
-* [1N5819 (SMD Shottky diodes, SOD-123)](https://www.aliexpress.com/item//32849879904.html) $0.86 for 100 pcs (0.5mm thinner than barrel diodes)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros in case if MicroUSB connector falls off
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html), also [clear ones](https://www.aliexpress.com/item/32680543746.html) to make keyboard legs (height is 3mm)
 * [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting but want to plug the holes.
 * [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you're not sure about countersinking)
+
+### Even more optional
+
 
 ## Pro Micro socketing
 
