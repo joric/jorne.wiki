@@ -30,18 +30,17 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 ### Optional (hotswap sockets and case)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros in case if MicroUSB connector falls off
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), nainine shop
+
+### Even more optional (other screws and tilting/tenting)
+* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you're not sure about countersinking)
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
+* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting but want to plug the holes.
 
 Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for **1.5mm steel or aluminum** plate. There are 2 acrylic inserts for tilting/tenting so thickness of acrylic depends on standoffs height (2x3mm or 2x4mm).
 
 **WARNING! Never use 1.5mm acrylic for the top plate, it's way too fragile and cracks immediately.**
 
 ![](https://i.imgur.com/WNrdo1y.png)
-
-### Even more optional
-* [1N5819 (SMD Shottky diodes, SOD-123)](https://www.aliexpress.com/item//32849879904.html) $0.86 for 100 pcs (0.5mm thinner than barrel diodes)
-* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting but want to plug the holes.
-* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you're not sure about countersinking)
 
 ## Pro Micro socketing
 
