@@ -31,7 +31,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 
 Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Jorne pinky key would be the last LED in the strip, number 28. You can break it off and get the original Corne. LED placement:
 
-![](https://i.imgur.com/eFNySeF.jpg)
+![](https://i.imgur.com/m2cNgNT.png)
 
 ### Optional (hotswap sockets and case)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros in case if MicroUSB connector falls off
