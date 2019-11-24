@@ -8,13 +8,13 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ![](https://i.imgur.com/6powZ1H.jpg)
 
-## Hardware
-
-All the latest gerbers and drawings are in the hardware repository: https://github.com/joric/jorne
-
 ## Firmware
 
 All the binaries and layouts are in the Jorne firmware wiki: https://github.com/joric/qmk/wiki/jorne
+
+## Hardware
+
+All the latest gerbers and drawings are in the hardware repository: https://github.com/joric/jorne
 
 ## Bill of Materials
 
