@@ -33,7 +33,7 @@ Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master
 
 ![](https://i.imgur.com/m2cNgNT.png)
 
-### Optional (hotswap sockets, standoffs, screws and case)
+### Optional (hotswap sockets, standoffs and screws)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros in case if MicroUSB connector falls off
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), nainine shop
 * [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you're not sure about countersinking)
