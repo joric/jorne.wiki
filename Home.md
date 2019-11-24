@@ -53,7 +53,7 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 
 I've specifically asked for 3mm translucent acrylic (color 2025) and got it, here is how it looks:
 
-![](https://i.imgur.com/rl9kyWJ.jpg)
+![](https://i.imgur.com/d6pah0o.jpg)
 
 ### Even more optional (tilting/tenting)
 * [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you're not sure about countersinking)
