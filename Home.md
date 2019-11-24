@@ -27,7 +27,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 
 Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for **1.5mm steel or aluminum** plate. There are 2 acrylic inserts for tilting/tenting so thickness of acrylic depends on standoffs height (2x3mm or 2x4mm).
 
-**WARNING! Never use 1.5mm acrylic for the top plate, it's too fragile and cracks immediately.**
+**WARNING! Never use 1.5mm acrylic for the top plate, it's way too fragile and cracks immediately.**
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
