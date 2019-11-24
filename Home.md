@@ -29,7 +29,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 ### Optional (RGB)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
-Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Jorne pinky key would be the last LED in the strip, number 28. You can break it off and get the original Corne. LED placement:
+Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan, it's about the same. Jorne pinky key would be the last LED in the strip, number 28. You can break it off and get the original Corne. LED order in a strip:
 
 ![](https://i.imgur.com/m2cNgNT.png)
 
