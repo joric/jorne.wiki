@@ -46,7 +46,13 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
-[Elecrow](https://www.elecrow.com) Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
+## PCB Manufacturers and laser cutting services
+
+### [JLCPCB.com](https://jlcpcb.com)
+*  $13.15 ($4.00 PCB + $4.80 manufacturring + $8.73 shipping = $18.15, minus $5 new user coupon) for 5x black Jorne Classic PCBs (152x92mm). Was $9.88 total in the early 2019.
+
+### [Elecrow](https://www.elecrow.com)
+Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 
 * Ordered 5 sets ([20x30cm](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)) for $35 (including shipping) in 3mm black translucent acrylic
 * 5 half-sets ([20x20cm](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)) would probably cost ~$20 with shipping (they ship in multiple of 5)
@@ -57,11 +63,6 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 I've specifically asked for 3mm translucent acrylic (color 2025) and got it, here is how it looks:
 
 ![](https://i.imgur.com/d6pah0o.jpg)
-
-## PCB Manufacturers and laser cutting services
-
-### [JLCPCB.com](https://jlcpcb.com)
-*  $13.15 ($4.00 PCB + $4.80 manufacturring + $8.73 shipping = $18.15, minus $5 new user coupon) for 5x black Jorne Classic PCBs (152x92mm). Was $9.88 total in the early 2019.
 
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
