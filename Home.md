@@ -40,7 +40,7 @@ Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), nainine shop
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting but want to plug the holes.
 
-Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for 1.5mm steel plate. There are 2 acrylic washers for each side (2x3mm or 2x4mm).
+Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for 1.5mm steel plate. You only have 2 acrylic washers for each leg.
 
 **WARNING! Never use 1.5mm acrylic for the top plate, it's way too fragile and cracks immediately.**
 
