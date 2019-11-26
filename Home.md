@@ -60,7 +60,7 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 
 **WARNING! Do not use opaque black acrylic (color 502), it's 100% NON-TRANSPARENТ.**
 
-I've specifically asked and got 3mm translucent black acrylic, here is how it looks:
+I've specifically asked and got 3mm "black translucent" acrylic, here is how it looks:
 
 ![](https://i.imgur.com/UftZCZS.jpg)
 
