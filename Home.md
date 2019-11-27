@@ -55,8 +55,9 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 
 * Ordered 5 sets ([20x30cm](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)) for $35 (including shipping) in 3mm black translucent acrylic
-* 5 half-sets ([20x20cm](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)) would probably cost ~$30 with shipping (they ship multiples of 5)
+* 5 half-sets ([20x20cm](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)) would probably cost ~$20 with shipping (they ship multiples of 5)
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
+* Do not hesitate asking by mail (techsupport@elecrow.com) you get the best price this way!
 
 **WARNING! Do not order opaque black acrylic (color 502), it's 100% NON-TRANSPARENТ.**
 
