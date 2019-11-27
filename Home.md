@@ -44,7 +44,7 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 
 **WARNING! Never buy 1.5mm acrylic for the top plate, it's way too fragile and cracks immediately.**
 
-Maybe it's worth to use sturdier 4mm acrylic and 4mm standoffs but I haven't really checked that idea.
+Maybe it's better to use thick 4mm acrylic and 4mm standoffs but I haven't really checked that idea.
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
