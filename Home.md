@@ -90,4 +90,4 @@ Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]]
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
 * https://github.com/joric/qmk/wiki/jorne (Jorne QMK firmware article)
 * https://github.com/joric/qmk/wiki/crkbd_ble (nRFMicro firmware in progress)
-
+* [Another build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html)
