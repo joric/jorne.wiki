@@ -58,7 +58,6 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote)
 * 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm, 3mm black translucent) costed $12.30 + $9.48
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
 * Do not hesitate asking by mail (techsupport@elecrow.com) you get the best price this way!
-* Two sets 15x20cm in 3mm translucent black costed $9.50 + $7.14 for shipping (!)
 
 **WARNING! Do not order opaque black acrylic (color 502), it's 100% NON-TRANSPARENТ.**
 
