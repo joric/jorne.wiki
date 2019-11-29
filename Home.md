@@ -57,7 +57,7 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 * 5 full sets ([tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai), 289x198mm) costed $30 + $5.16 shipping (26 Aug 2019)
 * 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm) costed $12.30 + $9.48 shipping (29 Nov 2019)
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
-* Do not hesitate asking by mail (techsupport@elecrow.com) you get the best price this way!
+* Do not hesitate asking by email (techsupport@elecrow.com) you get the best price this way!
 
 **WARNING! Do not order opaque black acrylic (color 502), it's 100% NON-TRANSPARENТ.**
 
