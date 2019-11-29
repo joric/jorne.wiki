@@ -77,6 +77,15 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 
 ![](https://i.imgur.com/O1XTOhJ.jpg)
 
+## Yoda Trackpoint Module
+
+Doesn't look much smaller or cheaper or easier to get than thinkpad modules.
+
+* https://drop.com/buy/tex-trackpoint-module
+
+![](https://massdrop-s3.imgix.net/product-images/MD-5488_20150121122045_8d242f0c5a9684b2.jpg)
+
+
 ## References
 
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
