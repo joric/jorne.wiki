@@ -54,8 +54,8 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 ### [Elecrow](https://www.elecrow.com)
 Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 
-* 5 full sets ([20x30cm](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)) cost $35 including shipping (3mm black translucent)
-* 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm) cost $22 including shipping (3mm black translucent)
+* 5 full sets ([tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai), 289x198, 3mm black translucent) costed $30 + $5.16 shipping.
+* 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm, 3mm black translucent) costed $12.30 + $9.48 shipping.
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
 * Do not hesitate asking by mail (techsupport@elecrow.com) you get the best price this way!
 * Two sets 15x20cm in 3mm translucent black costed $9.50 + $7.14 for shipping (!)
