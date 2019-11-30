@@ -42,7 +42,7 @@ Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master
 
 Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for 1.5mm steel plate. You have only 2 acrylic washers to bridge the gap.
 
-**WARNING! Never use 1.5mm acrylic, it's way too fragile. Use steel or aluminum for the 1.5mm plate.**
+**WARNING! Never use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
