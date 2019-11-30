@@ -1,6 +1,6 @@
 ## Build log
 
-* 2019-11-29 Ordered 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm) on elecrow, $22 total.
+* 2019-11-29 Ordered 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm) on elecrow ($22 total)
 * 2019-11-21 Got into ahother Xah Lee show https://youtu.be/2dHDCgz9PRo?t=1987
 * 2019-11-18 Got mentioned in the article http://xahlee.info/kbd/corne_jorne_keyboard.html
 * 2019-10-31 Repository renamed from crkbd to jorne, added wiki
