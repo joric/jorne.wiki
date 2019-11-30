@@ -32,7 +32,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 
 Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. Jorne pinky key has the last LED in the strip (number 28), break it off to get the original Corne. LEDs work in an ordered strip (blue - back, purple - front):
 
-![](https://i.imgur.com/L9lLhf3.png)
+[![](https://i.imgur.com/L9lLhf3.png)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
 ### Optional (standoffs and screws)
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), same seller
