@@ -42,7 +42,7 @@ Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master
 
 Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for 1.5mm plate (hotswap version). You have 2 acrylic washers to bridge the gap.
 
-**WARNING! Never use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
+**WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
@@ -59,7 +59,7 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
 * Do not hesitate asking by email (techsupport@elecrow.com) you get the best price this way!
 
-**WARNING! Don't order NON-TRANSPARENТ black acrylic (color 502), ask for "black translucent".**
+**WARNING! Don't order OPAQUE black acrylic (color 502), ask for "black translucent".**
 
 ![](https://i.imgur.com/UftZCZS.jpg)
 
