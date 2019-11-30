@@ -59,7 +59,7 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
 * Do not hesitate asking by email (techsupport@elecrow.com) you get the best price this way!
 
-**WARNING! Don't use NON-TRANSPARENТ black acrylic (color 502), ask for "black translucent".**
+**WARNING! Don't order NON-TRANSPARENТ black acrylic (color 502), ask for "black translucent".**
 
 ![](https://i.imgur.com/UftZCZS.jpg)
 
