@@ -30,7 +30,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 ### Optional (RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
-Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. The extra LED (number 28) is on the pinky key (you can break it off to get the original Corne). LEDs are ordered and cannot be skipped.
+Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. The extra LED (number 28) is on the pinky key (you can break it off to get the original Corne). LEDs are ordered and cannot be skipped without a jumper wire.
 
 [![](https://i.imgur.com/L9lLhf3.png)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
