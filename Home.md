@@ -10,7 +10,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Firmware
 
-All the binaries and layouts are in the Jorne firmware wiki: https://github.com/joric/qmk/wiki/jorne
+All the binaries and key layouts are in the firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
 ## Hardware
 
