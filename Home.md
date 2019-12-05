@@ -24,7 +24,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32
 * [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works via 3-wire audio TRS cable, doesn't need TRRS)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html), also [clear ones](https://www.aliexpress.com/item/32680543746.html) for legs (3mm height), use Saver for combined shipping
-* [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56 (takes 2+ months so maybe use Saver)
+* [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56 (takes 2+ months so maybe use Saver too)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) to hotswap OLEDs and Pro Micros in case if MicroUSB connector falls off
 
 ### Optional (RGB LEDs)
