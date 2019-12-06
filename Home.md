@@ -18,7 +18,7 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 ## Build guide
 
-Refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. Remove the pinky key to get the 100% original Corne PCB.
+See [build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. You can remove the pinky key to get 100% original Corne PCB.
 
 ## Bill of Materials
 
