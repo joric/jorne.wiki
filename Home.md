@@ -22,9 +22,6 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 
 * [128x32 White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [diodes](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works with TRS)
-* [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html), also [clear ones](https://www.aliexpress.com/item/32680543746.html) for legs (3mm height), use Saver for combined shipping
-* [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56 (takes 2+ months so maybe use Saver too)
-* [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) to hotswap OLEDs and Pro Micros in case if MicroUSB connector falls off
 
 ### Optional (RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
@@ -44,6 +41,12 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
 ![](https://i.imgur.com/WNrdo1y.png)
+
+### Optional (Misc)
+
+* [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html), also [clear ones](https://www.aliexpress.com/item/32680543746.html) for legs (3mm height), use Saver for combined shipping
+* [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56 (takes 2+ months so maybe use Saver too)
+* [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) to hotswap OLEDs and Pro Micros in case if MicroUSB connector falls off
 
 ## PCB Manufacturers and laser cutting services
 
