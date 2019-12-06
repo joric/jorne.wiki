@@ -18,7 +18,7 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 ## Build guide
 
-See [build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. You can break the pinky key off to get original Corne (100% identical).
+See [build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. Break the pinky key off to get 100% original Corne (same pinout and size).
 
 ## Bill of Materials
 
