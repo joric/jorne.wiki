@@ -20,6 +20,8 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 Use trackable shipping if it's the same seller, it's faster and more reliable than economy shipping.
 
+### Required
+
 * [128x32 White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [diodes](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works with TRS)
 
