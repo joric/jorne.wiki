@@ -39,6 +39,8 @@ Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting, to plug M5 holes.
 
+![](https://i.imgur.com/aNGaJpM.jpg)
+
 Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for 1.5mm plate (hotswap version). You have 2 acrylic washers to bridge the gap.
 
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
