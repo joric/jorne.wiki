@@ -18,7 +18,7 @@ All the latest gerbers and drawings are in the hardware repository: https://gith
 
 ## Build guide
 
-Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. The extra LED (number 28) is on the pinky key (you can break it off to get original Corne). 
+Please refer to [Corne build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. You can break the pinky key off to get original Corne.
 
 ## Bill of Materials
 
