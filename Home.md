@@ -47,6 +47,8 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm sta
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
+Low profile swiches apparently don't really need the top plate.
+
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
