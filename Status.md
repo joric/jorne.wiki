@@ -29,5 +29,6 @@
 * Li-Po battery header
 * Speaker header
 * Larger mounting holes for Nylon standoffs (?)
+* ALPS cutouts? (15.5x12.8mm)
 
 
