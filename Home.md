@@ -98,3 +98,5 @@ Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]]
 * https://github.com/joric/qmk/wiki/crkbd_ble (nRFMicro firmware in progress)
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
+* https://yushakobo.jp/shop/mda-ortho-void/
+* https://yushakobo.jp/shop/a01mc-00/
