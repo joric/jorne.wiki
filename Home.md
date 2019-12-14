@@ -35,7 +35,7 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 
 LEDs are ordered and cannot be skipped without a jumper wire. Jorne adds LED 28 on the pinky key.
 
-[![](https://i.imgur.com/KOCDHEe.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
+[![](https://i.imgur.com/kqKeNYL.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
 ### Optional (standoffs and screws)
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), same seller
