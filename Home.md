@@ -52,7 +52,7 @@ Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm st
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
-Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile swiches apparently don't need the top plate but anyway it should not exceed 2mm.
+Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile swiches apparently don't need the top plate but mind that low profile top plate should not exceed 2mm.
 
 ## PCB Manufacturers and laser cutting services
 
