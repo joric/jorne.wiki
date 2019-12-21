@@ -1,5 +1,5 @@
 ## Build log
-
+* 2019-12-21 Got 5 Jorne Classic plates from JLCPCB, quality [different](https://i.imgur.com/0zb35ux.jpg) from the September batch
 * 2019-12-04 Acrylic shipped from Elecrow, photo evidence sent, tracking number created.
 * 2019-11-29 Ordered 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm) from Elecrow ($22 total)
 * 2019-11-21 Got into ahother Xah Lee show https://youtu.be/2dHDCgz9PRo?t=1987
