@@ -45,13 +45,13 @@ LEDs are ordered and cannot be skipped without a jumper wire. Jorne adds LED 28 
 
 ![](https://i.imgur.com/aNGaJpM.jpg)
 
-Nylon standoffs are too thick for the PCB holes so don't buy nylon. Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for 1.5mm plate (hotswap version). You have 2 acrylic washers to bridge the gap.
+Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm standoffs for the 3mm plate, 8mm standoffs and 4mm bottom for 1.5mm plate (hotswap version). You have 2 acrylic washers to bridge the gap.
 
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
-Low profile swiches apparently don't need the top plate but anyway it should not exceed 2mm.
+Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile swiches apparently don't need the top plate but anyway it should not exceed 2mm.
 
 ## PCB Manufacturers and laser cutting services
 
