@@ -38,6 +38,9 @@ LEDs are ordered and cannot be skipped without a jumper wire. Jorne adds LED 28 
 [![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
 ### Optional (standoffs and screws)
+
+Nylon standoffs are too thick for the PCB holes so don't buy nylon, use brass standoffs.
+
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), same seller
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), same seller
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
@@ -51,7 +54,7 @@ Use 10mm standoffs for OLED displays (considering 3.5mm hotswap sockets), 6mm st
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
-Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile swiches apparently don't need the top plate but anyway it should not exceed 2mm.
+Low profile swiches apparently don't need the top plate but anyway it should not exceed 2mm.
 
 ## PCB Manufacturers and laser cutting services
 
