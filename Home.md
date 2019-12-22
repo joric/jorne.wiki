@@ -47,8 +47,8 @@ LEDs are ordered and cannot be skipped without a jumper wire. Jorne adds LED 28 
 ![](https://i.imgur.com/aNGaJpM.jpg)
 
 * Use 10mm standoffs for OLED display protectors (considering 3.5mm pin headers)
-* Use 6mm standoffs for 3mm acrylic (considering 2 acrylic washers)
-* Use 4mm or 8mm standoffs for 4mm acrylic (considering 1 or 2 acrylic washers)
+* Use 6mm standoffs for 3mm acrylic plates (considering 2 acrylic washers)
+* Use 4mm or 8mm standoffs for 4mm acrylic plates (considering 1 or 2 acrylic washers)
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
