@@ -52,7 +52,7 @@ LEDs are ordered and cannot be skipped without a jumper wire. Jorne adds LED 28 
 
 ![](https://i.imgur.com/WNrdo1y.png)
 
-Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile swiches apparently don't need the top plate but mind that low profile top plate should not exceed 2mm.
+Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile swiches apparently don't need the top plate but if you want it, mind that it should not exceed 2mm.
 
 * Use 1.5mm plate for the hotswap version (unsoldered switches won't hold in in thick acrylic)
 
