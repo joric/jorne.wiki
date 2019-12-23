@@ -79,7 +79,7 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 
 ## Yoda Trackpoint Module
 
-Doesn't look much smaller or cheaper or easier to get than thinkpad modules. Couldn't buy it.
+Doesn't look much smaller or cheaper or easier to get than thinkpad modules. Couldn't find it.
 
 * https://drop.com/buy/tex-trackpoint-module
 
