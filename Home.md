@@ -12,6 +12,9 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 All the binaries and key layouts are in the firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
+![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?16)
+
+
 ## Hardware
 
 All the latest gerbers and drawings are in the hardware repository: https://github.com/joric/jorne
