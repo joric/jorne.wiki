@@ -1,5 +1,5 @@
 ## Build log
-* 2019-12-28 Got 2 Jorne Classic (no tenting) cases from Elecrow, black translucent 3mm acrylic
+* 2019-12-28 Got 2 Jorne (non-tented) cases from Elecrow, black translucent 3mm acrylic
 * 2019-12-21 Got 5 Jorne Classic from JLCPCB, [differs](https://i.imgur.com/0zb35ux.jpg) from September (glossier/smudgier).
 * 2019-12-04 Acrylic shipped from Elecrow, photo evidence sent, tracking number created.
 * 2019-11-29 Ordered 4 half-sets ([jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf), 154x154mm) from Elecrow ($22 total)
