@@ -15,7 +15,7 @@ Precompiled binaries, RGB shortcuts and specific keys location are in the firmwa
 
 ## Hardware
 
-All the latest gerbers and drawings are in the hardware repository:
+All the latest gerbers and drawings are referenced in the hardware repository readme:
 * https://github.com/joric/jorne
 
 ## Build guide
