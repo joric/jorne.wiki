@@ -63,7 +63,7 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile 
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
-*  $13.15 for 5x 152x92mm black Jorne Classic PCBs ($4.00 PCB + $4.80 manufacturring + $8.73 shipping - $5 new user coupon = $13.15).  Was $9.88 total in the early 2019.
+*  $13.15 for 5 152x92mm black Jorne Classic PCBs ($4.00 PCB + $4.80 manufacturring + $8.73 shipping - $5 new user coupon = $13.15).  Was $9.88 total in the early 2019.
 
 ### [Elecrow](https://www.elecrow.com)
 Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a quote).
