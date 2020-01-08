@@ -83,7 +83,7 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 
 * Makes aluminum plates for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
 It's [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
-They are NOT REVERSIBLE so you'd have to order a large sheet with both plates laying flat (they are 1.5mm raw aluminum on one side and 0.1mm dielectric layer with copper and mask on the other side). I only have design files for FR4 substrate so you'd have to do the aluminum version yourself.
+They are NOT REVERSIBLE so you'd have to order a large sheet with both plates laying flat (they are 1.5mm raw aluminum on one side and 0.1mm dielectric layer with copper and mask on the other side). I only have design files for the FR4 substrate so you'd have to do the aluminum version yourself.
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
 * Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet
