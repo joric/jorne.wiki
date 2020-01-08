@@ -60,6 +60,10 @@ Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile 
 
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
+## Optional components
+
+* [1N5819 SOD-123 100 pcs](https://www.aliexpress.com/item/32849879904.html) $0.77 (Shottky diodes, low profile, look better than 1N4148)
+
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
