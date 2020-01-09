@@ -87,6 +87,7 @@ They are NOT REVERSIBLE so you'd have to order a large sheet with both plates la
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
 * Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet
+* Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for [$32.11](https://i.imgur.com/48I8iua.jpg) total.
 
 ### [Laserboost](https://laserboost.com)
 * 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
