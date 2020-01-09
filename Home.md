@@ -81,19 +81,21 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
-* Makes aluminum plates for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
+Makes aluminum plates for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
 It's [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
 They are NOT REVERSIBLE so you'd have to order a large sheet with both plates laying flat (they are 1.5mm raw aluminum on one side and 0.1mm dielectric layer with copper and mask on the other side). I only have design files for the FR4 substrate so you'd have to do the aluminum version yourself.
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
-* Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet
-* Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for [$32.11](https://i.imgur.com/48I8iua.jpg) total.
+
+Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for [$32.11](https://i.imgur.com/48I8iua.jpg) total.
 
 ### [Laserboost](https://laserboost.com)
-* 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
+
+40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
 
 ### [Ponoko](https://make.ponoko.com)
-*  quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
+
+Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
 (3mm clear acrylic) for [$14.85](https://github.com/joric/crkbd/raw/jorne/images/quote.png) (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately). They have gray translucent acrylic in stock.
 Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
