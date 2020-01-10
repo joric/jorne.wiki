@@ -24,7 +24,7 @@ You can buy T40/R40 trackpoint, it is a little bit smaller than T60/T400, but mo
 
 ![t60](https://i.imgur.com/iw6b7HX.jpg)
 
-4.7K pull up resistors can be emulated in software. The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way). The whole daughter board might be excessive (not sure you really need reset) but I haven't really tried connecting the trackpoint without it, figure it out yourselves.
+4.7K pull up resistors can be emulated in software. The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way). The whole daughter board might be excessive at this point (not sure you really need reset on power on) but I haven't really tried connecting the trackpoint without it, figure it out yourselves.
 
 ![t40](https://i.imgur.com/SlLxLln.jpg)
 
