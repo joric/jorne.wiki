@@ -15,7 +15,7 @@ Precompiled binaries, RGB shortcuts and specific keys locations are in the firmw
 
 ## Hardware
 
-All the latest gerbers and drawings are in the hardware repository (dxf files are metric, made in inkscape):
+All the latest gerbers and drawings are in the hardware repository (dxf are metric, inkscape):
 * https://github.com/joric/jorne
 
 ## Build guide
