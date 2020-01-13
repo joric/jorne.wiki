@@ -10,7 +10,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Firmware
 
-Precompiled binaries, RGB shortcuts and specific keys locations are in the firmware wiki:
+Precompiled binaries, RGB shortcuts and specific keys locations are in the firmware wiki (QMK compatible):
 * https://github.com/joric/qmk/wiki/jorne
 
 ## Hardware
