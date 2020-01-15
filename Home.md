@@ -102,6 +102,12 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 (3mm clear acrylic) for [$14.85](https://github.com/joric/crkbd/raw/jorne/images/quote.png) (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately). They have gray translucent acrylic in stock.
 Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
+### Bestcreating
+
+Does custom anodized aluminum CNC cases. $200 with shipping for both halves of the Corne IMK case clone (sorry, I don't have design files for that). Cheaper in bulks (e.g. $80 for 10 orders).
+
+* https://www.aliexpress.com/item/33058198443.html
+
 ## Archive
 
 Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
