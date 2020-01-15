@@ -15,7 +15,7 @@ Precompiled binaries, RGB shortcuts and specific keys locations are in the QMK f
 
 ## Hardware
 
-All the latest gerbers and drawings (DXF files, made in Inkscape) are in the hardware repository:
+All the latest gerbers and drawings (Inkscape-made DXF files) are in the hardware repository:
 * https://github.com/joric/jorne
 
 ## Build guide
