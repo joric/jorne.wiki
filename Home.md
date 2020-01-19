@@ -48,12 +48,12 @@ LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 2
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
 
-![](https://i.imgur.com/aNGaJpM.jpg)
+![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
 * Use 10mm standoffs for OLED display protectors (considering 3.5mm pin headers)
 * Use 6mm standoffs for 3mm acrylic plates (considering 2 acrylic washers)
 
-![](https://i.imgur.com/yUHMjtK.png)
+![jorne-standoffs](https://i.imgur.com/TDzEPRI.png)
 
 Nylon standoffs are too thick for the PCB holes so don't buy nylon. Low profile swiches apparently don't need the top plate but if you want it, mind that it should not exceed 2mm.
 
