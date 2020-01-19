@@ -103,7 +103,7 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
 ### [Bestcreating store at Aliexpress](https://www.aliexpress.com/item/33058198443.html)
 
-Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (lots of mistakes and I don't have design files for anything). Cheaper in bulks (e.g. $80 for 10 orders).
+Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (lots of mistakes and I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders).
 
 ## Archive
 
