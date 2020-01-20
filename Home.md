@@ -29,12 +29,12 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 * [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [LL4148 diodes](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works with TRS)
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56 (2+ months, use Saver for combined shipping)
-* [TRRS Cable, angled, 30 cm](https://www.aliexpress.com/item/4000104350398.html) $0.58 (untested, could be better than the 15cm one)
-* [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 
-### Optional (hotswap headers and SMD components)
+### Optional (hotswap headers, cables, etc)
 
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) to hotswap OLEDs and Pro Micros in case if MicroUSB connector falls off
+* [TRRS Cable, angled, 30 cm](https://www.aliexpress.com/item/4000104350398.html) $0.58 (untested, could be better than the 15cm one)
+* [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 * [(Optional) 1N5819 SOD-123 100 pcs](https://www.aliexpress.com/item/32849879904.html), $0.77 (low profile Schottky diodes, nicer than LL4148)
 
 ### Optional (RGB LEDs)
