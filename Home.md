@@ -30,9 +30,12 @@ Use trackable shipping if it's the same seller, it's faster and more reliable th
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works with TRS)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 * [DIP 3x6x4.3mm tactile push button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56 (takes 2+ months so maybe use Saver too)
+* [TRRS Cable, angled, 30 cm](https://www.aliexpress.com/item/4000104350398.html) $0.58 (untested, could be better than the 15cm one)
+
+### Optional (hotswap headers and SMD components)
+
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) to hotswap OLEDs and Pro Micros in case if MicroUSB connector falls off
 * [(Optional) 1N5819 SOD-123 100 pcs](https://www.aliexpress.com/item/32849879904.html), $0.77 (low profile Schottky diodes, nicer than LL4148)
-* [(Optional) TRRS Cable, angled, 30 cm](https://www.aliexpress.com/item/4000104350398.html) $0.58 (untested, could be better than the 15cm one)
 
 ### Optional (RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
