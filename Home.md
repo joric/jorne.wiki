@@ -55,7 +55,6 @@ LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 2
 
 * Use 10mm standoffs for OLED display protectors (considering 3.5mm pin headers)
 * Use 6mm standoffs for 3mm acrylic plates (considering 2 acrylic washers)
-* Use 8mm standoffs for 4mm acrylic plates (considering 1 acrylic washer)
 
 ![jorne-standoffs](https://i.imgur.com/0QYLmgA.png)
 
