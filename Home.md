@@ -53,8 +53,8 @@ LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 2
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
-* Use 10mm standoffs for OLED display protectors (considering 3.5mm pin headers)
-* Use 6mm standoffs for 3mm acrylic plates (considering 2 acrylic washers)
+* Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
+* Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
 * Nylon standoffs are too thick for the PCB holes (you can use it as 3.5mm plate spacers though)
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
