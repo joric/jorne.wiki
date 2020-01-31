@@ -109,6 +109,14 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
 Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders).
 
+## Pro Micro socketing
+
+Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [spring pin headers](https://yushakobo.jp/shop/a01mc-00/) without soldering, but they're expensive (4 pcs cost $20 with shipping).
+
+* http://www.40percent.club/2018/03/sockets.html (article about sockets)
+* http://www.40percent.club/p/socketing-pro-micro.html (another article)
+* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp))
+
 ## Archive
 
 Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
