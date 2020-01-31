@@ -44,13 +44,7 @@ In order to make your own Corne clone, you need to do the following:
 
 Note I did not reroute the whole board, just autorouted a few new traces and it worked.
 
-## Pro Micro socketing
 
-Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [spring pin headers](https://yushakobo.jp/shop/a01mc-00/) without soldering, but they're expensive (4 pcs cost $20 with shipping).
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another article)
-* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp))
 
 ## JLCPCB Rant
 
