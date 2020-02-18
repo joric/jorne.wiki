@@ -28,7 +28,7 @@ Saver shipping gets consolidated with Standard so use Saver instead of Caniao wh
 
 * [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [LL4148 diodes](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works with TRS)
-* [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/32901277211.html), $0.56 (2+ months, use Saver for combined shipping)
+* [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
 ### Optional (hotswap headers, cables, etc)
 
