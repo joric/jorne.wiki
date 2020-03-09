@@ -112,8 +112,10 @@ Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm 
 ### [Ponoko](https://make.ponoko.com)
 
 Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
-(3mm clear acrylic) for [$14.85](https://github.com/joric/crkbd/raw/jorne/images/quote.png) (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately). They have gray translucent acrylic in stock.
+(3mm clear acrylic) for $14.85 (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately). They have gray translucent acrylic in stock.
 Mind that hotswap version needs 1.5mm plate or switches won't snap.
+
+![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
 
 ### [Bestcreating store at Aliexpress](https://www.aliexpress.com/item/33058198443.html)
 
