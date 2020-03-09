@@ -26,7 +26,7 @@ See [build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc
 
 Saver shipping gets combined with Standard shipping now, so use Saver shipping where possible.
 
-* [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [LL4148 diodes](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
+* [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (2 pcs), [black Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (2 pcs), [LL4148 diodes](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works with TRS)
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
