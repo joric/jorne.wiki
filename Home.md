@@ -107,10 +107,6 @@ Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm 
 
 ![](https://i.imgur.com/48I8iua.jpg)
 
-### [Laserboost](https://laserboost.com)
-
-40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
-
 ### [Ponoko](https://make.ponoko.com)
 
 Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
@@ -119,9 +115,13 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
 ![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
 
+### [Laserboost](https://laserboost.com)
+
+40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
+
 ### [Bestcreating store at Aliexpress](https://www.aliexpress.com/item/33058198443.html)
 
-Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders).
+Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders). Also cuts acrylic, steel, makes injection molding (ask for a quote).
 
 ## Archive
 
