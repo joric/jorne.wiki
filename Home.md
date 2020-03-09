@@ -2,7 +2,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
-## Disclaimer
+## Disclaimerfto
 
 _Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](http://xahlee.info/kbd/corne_jorne_keyboard.html))
 
@@ -110,7 +110,7 @@ Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm 
 ### [Ponoko](https://make.ponoko.com)
 
 Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
-(3mm clear acrylic) for $14.85 (with free shipping to USA). They have gray translucent acrylic in stock. **Shipping to other countries starts from $65** (unfortunately).
+(3mm clear acrylic) for $14.85 (with free shipping to USA). They have gray translucent acrylic in stock. **Shipping outside USA starts from $65, unfortunately.**
 
 ![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
 
