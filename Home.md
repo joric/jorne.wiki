@@ -83,7 +83,7 @@ Upload the selected gerber file, use default settings for everything (1.6 mm FR4
 
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) $13.96 for Jorne Cherry PCBs (5 pcs, black mask). $4.00 PCB cost + $4.70 manufacturing + $10.26 shipping - $5 new user coupon = $13.96.
 
-You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient lighting won't be as bright as with acrylic but still shines through the sides).
+You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
 * [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
 * [jorne-bottom-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-bottom-plate-gerbers.zip)
