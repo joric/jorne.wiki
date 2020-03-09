@@ -101,7 +101,7 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
 
-Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for [$32.11](https://i.imgur.com/48I8iua.jpg) total.
+Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for $33.04 total.
 
 ![](https://i.imgur.com/48I8iua.jpg)
 
