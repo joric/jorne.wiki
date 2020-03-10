@@ -79,9 +79,9 @@ Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https:
 
 Upload the selected gerber file, 5 pcs, black mask, default settings for the rest (FR4, 1.6 mm, 1 oz).
 
-* [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) $13.15 for Jorne Classic PCBs (5 pcs, black mask). $4.00 PCB cost + $4.80 manufacturing + $8.73 shipping - $5 new user coupon = $13.15 (was $9.88 total in 2019).
+* [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) (non-hotswap) $13.15 for Jorne Classic PCBs (5 pcs, black mask). $4.00 PCB cost + $4.80 manufacturing + $8.73 shipping - $5 new user coupon = $13.15 (was $9.88 total in 2019).
 
-* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) $13.96 for Jorne Cherry (hotswap) PCBs (5 pcs, black mask). $4.00 PCB cost + $4.70 manufacturing + $10.26 shipping - $5 new user coupon = $13.96.
+* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip)  (hotswap) $13.96 for Jorne Cherry PCBs (5 pcs, black mask). $4.00 PCB cost + $4.70 manufacturing + $10.26 shipping - $5 new user coupon = $13.96.
 
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
