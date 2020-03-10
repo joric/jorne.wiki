@@ -30,9 +30,10 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59 (also works with TRS)
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
-### Optional (hotswap headers, cables, etc)
+### Optional (headers, cables, etc)
 
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) to hotswap OLEDs and Pro Micros in case if MicroUSB connector falls off
+* [(Optional)Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44)
 * [TRRS Cable, angled, 30 cm](https://www.aliexpress.com/item/4000104350398.html) $0.58 (good length and cheaper than the 15cm one)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 * [(Optional) 1N5819 SOD-123 100 pcs](https://www.aliexpress.com/item/32849879904.html), $0.77 (low profile Schottky diodes, nicer than LL4148)
