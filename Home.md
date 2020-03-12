@@ -20,7 +20,7 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 
 ## Build guide
 
-See Corne (Helidox) build guides (the only difference is the pinky key, you can snap it off if you wish).
+See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
 
 * https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
 * https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
