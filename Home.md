@@ -20,7 +20,10 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 
 ## Build guide
 
-See [build guide](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) by foostan. You can also remove the pinky key to get the original Corne PCB.
+See Corne build guides. You can also remove the pinky key to get the original Corne PCB.
+
+* https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
+* https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
 
 ## Bill of Materials
 
