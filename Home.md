@@ -61,7 +61,7 @@ LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 2
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
 
-Kailh LP swiches don't need the top plate, but if you want it, it should not exceed 2mm. 
+Kailh LP swiches don't really need the top plate, but if you want it, it should not exceed 2mm. 
 
 * Use 1.5mm plate for the hotswap version (unsoldered switches won't hold in in thick acrylic)
 
