@@ -33,7 +33,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, TRRS cable [$1.59, 15 cm](https://www.aliexpress.com/item/32887579795.html) or [$0.58, 30 cm](https://www.aliexpress.com/item/4000104350398.html) (cheaper, longer)
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
-### Optional (headers, cables, etc)
+### Optional (headers, etc)
 
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) to hotswap OLEDs and Pro Micros in case if MicroUSB connector falls off
 * [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
