@@ -29,7 +29,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 Saver shipping gets combined with Standard shipping now, so use Saver shipping where possible.
 
-* [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (2 pcs), [black Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (2 pcs), [LL4148 diodes](https://www.aliexpress.com/item/32346066945.html) (44/100) or [1N5819 diodes](https://www.aliexpress.com/item/32849879904.html)
+* [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (2 pcs), [black Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (2 pcs), [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819](https://www.aliexpress.com/item/32849879904.html) diodes (44 pcs)
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, TRRS cable [$1.59, 15 cm](https://www.aliexpress.com/item/32887579795.html) or [$0.58, 30 cm](https://www.aliexpress.com/item/4000104350398.html) (cheaper, longer)
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
