@@ -83,12 +83,21 @@ Upload the selected gerber file, 5 pcs, black mask, default settings for the res
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) (non-hotswap) $13.15 for Jorne Classic PCBs (5 pcs, black mask). $4.00 PCB cost + $4.80 manufacturing + $8.73 shipping - $5 new user coupon = $13.15 (was $9.88 total in 2019).
 
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-classic-2.1.png)
+
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip)  (hotswap) $13.96 for Jorne Cherry PCBs (5 pcs, black mask). $4.00 PCB cost + $4.70 manufacturing + $10.26 shipping - $5 new user coupon = $13.96.
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-2.1.png)
 
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
 * [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-top-plate.png)
+
 * [jorne-bottom-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-bottom-plate-gerbers.zip)
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-bottom-plate.png)
 
 ![](https://i.imgur.com/Tj88tbv.jpg)
 
@@ -101,6 +110,15 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 * Do not hesitate asking by email (techsupport@elecrow.com) you get the best price this way!
 
 **WARNING! Don't order OPAQUE black acrylic (color 502), specifically ask for "black translucent".**
+
+
+* [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
+
+* [jorne-tilted.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-tilted.png)
 
 ![](https://i.imgur.com/UftZCZS.jpg)
 
