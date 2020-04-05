@@ -91,6 +91,8 @@ Upload the selected gerber file, 5 pcs, black mask, default settings for the res
 
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
+![](https://i.imgur.com/Tj88tbv.jpg)
+
 * [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-top-plate.png)
@@ -98,8 +100,6 @@ You can also order FR4 top and bottom plates in the same order, it's probably th
 * [jorne-bottom-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-bottom-plate-gerbers.zip)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-bottom-plate.png)
-
-![](https://i.imgur.com/Tj88tbv.jpg)
 
 ### [Elecrow](https://www.elecrow.com)
 Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a quote).
@@ -111,16 +111,16 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 
 **WARNING! Don't order OPAQUE black acrylic (color 502), specifically ask for "black translucent".**
 
-
-* [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
-
-![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
+![](https://i.imgur.com/UftZCZS.jpg)
 
 * [jorne-tilted.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-tilted.png)
 
-![](https://i.imgur.com/UftZCZS.jpg)
+* [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
+
 
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
