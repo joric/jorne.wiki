@@ -48,6 +48,10 @@ LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 2
 
 [![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
+Use 190-220C max temperature for soldering or you overheat and kill the LEDs with 100% certainty. Educational video:
+
+[![](https://img.youtube.com/vi/aRs_QNY3y_8/0.jpg)](https://youtu.be/aRs_QNY3y_8?t=38)
+
 ### Optional (standoffs and screws)
 
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 10 pcs, 10mm 4 pcs), same seller
