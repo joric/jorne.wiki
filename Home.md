@@ -42,9 +42,9 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 
 ### Optional (RGB LEDs)
-* [SK6812(MINI) 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
+* [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
-LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key.
+LEDs (sk6812mini) are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key.
 
 [![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
