@@ -41,10 +41,10 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 
-### Optional (RGB LEDs)
+### Optional (SK6812MINI RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
-LEDs (sk6812mini) are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key.
+LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key.
 
 [![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
