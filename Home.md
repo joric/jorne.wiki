@@ -34,6 +34,8 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (2 pcs), [black Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (2 pcs), [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, TRRS cable [$1.59, 15 cm](https://www.aliexpress.com/item/32887579795.html) or [$0.58, 30 cm](https://www.aliexpress.com/item/4000104350398.html) (cheaper, longer)
 
+4-pin TRRS cables are not actually required, any 3-pin audio cable would work as well.
+
 ### Optional (headers, etc)
 
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
