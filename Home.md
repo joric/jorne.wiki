@@ -43,6 +43,14 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 
+#### Pro Micro socketing
+
+Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [spring pin headers](https://yushakobo.jp/shop/a01mc-00/) without soldering, but they're expensive (4 pcs cost $20 with shipping).
+
+* http://www.40percent.club/2018/03/sockets.html (article about sockets)
+* http://www.40percent.club/p/socketing-pro-micro.html (another article)
+* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp))
+
 ### Optional (SK6812MINI RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
@@ -76,14 +84,6 @@ Kailh LP swiches don't really need the top plate, but if you want it, it should 
 * Use 1.5mm plate for the hotswap version (unsoldered switches won't hold in in thick acrylic)
 
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
-
-## Pro Micro socketing
-
-Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [spring pin headers](https://yushakobo.jp/shop/a01mc-00/) without soldering, but they're expensive (4 pcs cost $20 with shipping).
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another article)
-* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp))
 
 ## PCB Manufacturers and laser cutting services
 
