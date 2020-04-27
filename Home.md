@@ -49,7 +49,7 @@ Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https:
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
-* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp), costed 1440 JPY ~ $14 total for 4 pcs including shipping)
+* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp), costed me 1440 JPY ~ $14 total for 4 pcs including shipping)
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (japanese pins imported to Germany, usually sold out)
 
 ### Optional (SK6812MINI RGB LEDs)
