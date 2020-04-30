@@ -48,7 +48,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * https://www.aliexpress.com/item/32899635835.html (3.5mm sockets I'm using)
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
-* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp) ~ $14 total for 4 pcs)
+* https://yushakobo.jp/shop/a01mc-00/ (spring pin headers ~ $14 total for 4 pcs from [zenmarket.jp](https://zenmarket.jp))
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough
 
 ### Optional (SK6812MINI RGB LEDs)
