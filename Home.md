@@ -45,10 +45,9 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 
 #### Pro Micro socketing
 
-Pro Micro's MicroUSB is prone to breaking off. I am using [3.5mm headers](https://www.aliexpress.com/item/32888288845.html) with thick pins. Also I've tried [spring pin headers](https://yushakobo.jp/shop/a01mc-00/) without soldering, but they're expensive (4 pcs cost $20 with shipping).
-
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
+* https://www.aliexpress.com/item/32899635835.html (3.5mm sockets I'm using)
 * https://yushakobo.jp/shop/a01mc-00/ (spring pin headers, ship via [zenmarket.jp](https://zenmarket.jp), costed me 1440 JPY ~ $14 total for 4 pcs including shipping)
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (japanese pins imported to Germany, usually sold out)
 
