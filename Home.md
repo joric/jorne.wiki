@@ -61,7 +61,9 @@ Use 220-230C for soldering or you wil overheat and kill the LEDs. Educational vi
 
 [![](https://img.youtube.com/vi/aRs_QNY3y_8/0.jpg)](https://youtu.be/aRs_QNY3y_8?t=38)
 
-There are reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) - they won't work (the pinout is [messed up](https://i.imgur.com/yfSMmsQ.jpg)), don't buy those.
+There are reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) - they won't work (the pinout is messed up, don't buy those.
+
+![](https://i.imgur.com/yfSMmsQ.jpg)
 
 ### Optional (standoffs and screws)
 
