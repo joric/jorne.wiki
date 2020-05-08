@@ -11,7 +11,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 ## Firmware
 
 Precompiled binaries, RGB shortcuts and specific keys locations are in the QMK firmware wiki:
-* https://github.com/joric/qmk/wiki/jorne
+* https://github.com/joric/qmk/wiki/jorne (wired)
+* https://github.com/joric/qmk/wiki/jorne_ble (wireless)
 
 ## Hardware
 
