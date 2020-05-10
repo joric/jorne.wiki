@@ -88,6 +88,7 @@ Doesn't look much smaller or cheaper or easier to get than thinkpad modules. Cou
 
 ## References
 
+* https://deskthority.net/wiki/TrackPoint
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
 * https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
