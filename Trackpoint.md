@@ -6,7 +6,6 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are input only for the PS/2 output), so just define mouse keys in your layout.
 
-* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
@@ -88,7 +87,7 @@ Doesn't look much smaller or cheaper or easier to get than thinkpad modules. Cou
 
 ## References
 
-* https://deskthority.net/wiki/TrackPoint
+* https://deskthority.net/wiki/TrackPoint_Hardware
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
 * https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
