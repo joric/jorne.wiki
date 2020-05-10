@@ -6,6 +6,7 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are input only for the PS/2 output), so just define mouse keys in your layout.
 
+* https://deskthority.net/wiki/TrackPoint_Hardware (Deskthority wiki)
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
