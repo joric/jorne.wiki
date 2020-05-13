@@ -22,7 +22,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 You can buy T40/R40 trackpoint, it is a little bit smaller than T60/T400, but more expensive.
 
-![t60](https://i.imgur.com/iw6b7HX.jpg)
+![t60](https://i.imgur.com/SoFCdMr.jpg)
 
 The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way).
 
