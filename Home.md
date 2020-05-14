@@ -103,7 +103,7 @@ Upload the selected gerber file, 5 pcs, black mask, default settings for the res
 
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
-**WARNING. As of 14 May 2020, JLCPCB occasionally fails audit on FR4 top plates ("Hi Sir , please kindly note the space between with slot need 3mm at least , thanks"), you probably need to refrain from ordering these on JLCPCB.**
+**WARNING. As of 14 May 2020, JLCPCB occasionally fails audit on FR4 top plates ("Hi Sir , please kindly note the space between with slot need 3mm at least , thanks"), you probably need to refrain from ordering these on JLCPCB. I afraid this is the end of the story with FR4 plates.**
 
 ![](https://i.imgur.com/Tj88tbv.jpg)
 
