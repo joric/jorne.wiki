@@ -6,6 +6,18 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are input only for the PS/2 output), so just define mouse keys in your layout.
 
+## ARM support
+
+PS/2 only works on AVR's at the moment, see #1.
+
+_Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
+
+* https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
+* qmk/qmk_firmware#5218 (Can't compile for Proton C when using PS2_MOUSE_ENABLE)
+* https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
+
+### Trackpoint links
+
 * https://deskthority.net/wiki/TrackPoint_Hardware (Deskthority wiki)
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
