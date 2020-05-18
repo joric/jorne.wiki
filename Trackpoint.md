@@ -8,7 +8,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 ## ARM support
 
-PS/2 only works on AVR's at the moment, see #1.
+PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
 
 _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
 
