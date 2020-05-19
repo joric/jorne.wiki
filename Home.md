@@ -106,11 +106,12 @@ Upload the selected gerber file, 5 pcs, black mask, default settings for the res
 
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
-**WARNING. As of 14 May 2020, JLCPCB occasionally fails audit on FR4 top plates ("Hi Sir , please kindly note the space between with slot need 3mm at least , thanks"), you probably need to refrain from ordering these on JLCPCB. I afraid this is the end of the story with FR4 plates.** They're suggesting to attach a note "please process my order with the connection less than 3mm, i will not make the complaint if there are any problem after it finish" in the PCB ordering form before putting it into the basket, you could try that but it's not guaranteed to work.
 
 ![](https://i.imgur.com/Tj88tbv.jpg)
 
 * [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
+
+**WARNING. As of 14 May 2020, JLCPCB occasionally fails audit on FR4 top plates ("Hi Sir , please kindly note the space between with slot need 3mm at least , thanks"), you probably need to refrain from ordering these on JLCPCB. I afraid this is the end of the story with FR4 plates.** They're suggesting to attach a note "please process my order with the connection less than 3mm, i will not make the complaint if there are any problem after it finish" in the PCB ordering form before putting it into the basket, you could try that but it's not guaranteed to work.
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-top-plate.png)
 
