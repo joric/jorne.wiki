@@ -52,7 +52,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
 
-Mind that Japanese spring pin headers support 0.81..0.85 mm holes ony, they barely work with black Pro Micros and they don't work with blue Pro Micros AT ALL.
+Mind that Japanese spring pin headers support 0.81..0.85 mm holes max, they barely work with black Pro Micros and they don't work with blue Pro Micros AT ALL.
 
 ### Optional (SK6812MINI RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
