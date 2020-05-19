@@ -48,7 +48,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 
 * https://www.aliexpress.com/item/32899635835.html (3.5mm sockets I'm using)
 * https://yushakobo.jp/shop/a01mc-00/ (~ $14 total for 4 pcs via [zenmarket.jp](https://zenmarket.jp))
-* [https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough] (same pins imported to Germany, sold out)
+* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (same pins imported to Germany, sold out)
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
 
