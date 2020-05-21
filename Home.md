@@ -51,12 +51,10 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 #### Pro Micro socketing
 
 * https://www.aliexpress.com/item/32899635835.html (3.5mm sockets I'm using)
-* https://yushakobo.jp/shop/a01mc-00/ (spring pins, ~ $14 total for 4 pcs via [zenmarket.jp](https://zenmarket.jp))
+* https://yushakobo.jp/shop/a01mc-00/ (spring pins, shipping a small packet from[zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They support 0.85 mm holes max, so they don't work with blue Pro Micros.
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (same pins imported to Germany, sold out)
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
-
-Mind that Japanese spring pin headers support 0.81..0.85 mm holes max on both sides, they barely work with black Pro Micros and they don't work with blue Pro Micros. They're also incompatible with the most keyboard PCBs. They work perfectly with nRFMicros and Corne PCBs though. Shipping a small packet using [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22.
 
 ### Optional (SK6812MINI RGB LEDs)
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
