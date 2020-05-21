@@ -30,7 +30,7 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 
 ![top-bottom-jorne-plate.png](https://github.com/joric/crkbd/raw/jorne/images/top-bottom-jorne-plate.png)
 
-## Modification
+## PCB Modification in Kicad
 
 In order to make your own Corne clone, you need to do the following:
 
