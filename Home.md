@@ -21,7 +21,7 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 
 ## Archive
 
-Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
+Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
 
 ## Build guide
 
