@@ -19,6 +19,10 @@ Precompiled binaries, RGB shortcuts and specific keys locations are in the QMK f
 All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the hardware repository:
 * https://github.com/joric/jorne
 
+## Archive
+
+Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
+
 ## Build guide
 
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
@@ -168,10 +172,6 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 ### [Bestcreating store at Aliexpress](https://www.aliexpress.com/item/33058198443.html)
 
 Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders). Also cuts acrylic, steel, makes injection molding (ask for a quote at info@bestcreating.com).
-
-## Archive
-
-Moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
 
 ## References
 
