@@ -12,6 +12,10 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are not suit
 
 [Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): _GBalllin' was a shitshow because there was 20 components on a 1.2x1cm PCB (...) the other thing is that due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)_
 
+Also check out this custom trackball, just for laughs:
+
+* https://github.com/ploopyco/mouse/wiki
+
 ## ARM support
 
 PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
