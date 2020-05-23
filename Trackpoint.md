@@ -21,6 +21,7 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 * https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
 * https://github.com/qmk/qmk_firmware/issues/5218 (Can't compile for Proton C when using PS2_MOUSE_ENABLE)
 * https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
+* https://github.com/qmk/qmk_firmware/pull/6490 (someone has already got the bulk of the work done)
 
 ### Trackpoint links
 
