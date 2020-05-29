@@ -22,9 +22,9 @@ PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issue
 _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
 
 * https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
-* https://github.com/qmk/qmk_firmware/issues/5218 (Can't compile for Proton C when using PS2_MOUSE_ENABLE)
+* https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
 * https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
-* https://github.com/qmk/qmk_firmware/pull/6490 (someone has already got the bulk of the work done)
+* https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
 
 ### Trackpoint links
 
