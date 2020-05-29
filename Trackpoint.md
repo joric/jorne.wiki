@@ -10,7 +10,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as a pointing devices. Even trackpoints need a stable flat surface, tilted-tenting Corne is especially prone to caving in. Miniature blackberry trackballs are the worst. [Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): _GBalllin' was a shitshow because there was 20 components on a 1.2x1cm PCB (...) the other thing is that due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)_
 
-* https://github.com/germ/gergo-trackball https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
+* https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
 * https://github.com/vlukash/corne-trackpad (Blackberry trackpad)
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 
