@@ -23,10 +23,10 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
 
-## Press
+## Mentions
 
 * http://xahlee.info/kbd/corne_jorne_keyboard.html
-* https://github.com/BenRoe/awesome-mechanical-keyboard/blob/master/docs/README.md
+* https://github.com/BenRoe/awesome-mechanical-keyboard
 
 ## Build guide
 
