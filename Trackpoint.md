@@ -15,17 +15,6 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are not suit
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 * https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
 
-## ARM support
-
-PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
-
-_Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
-
-* https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
-* https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
-* https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
-* https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
-
 ### Trackpoint links
 
 * https://deskthority.net/wiki/TrackPoint_Hardware (Deskthority wiki)
@@ -107,6 +96,16 @@ Doesn't look much smaller or cheaper or easier to get than thinkpad modules. Cou
 
 ![](https://massdrop-s3.imgix.net/product-images/MD-5488_20150121122045_8d242f0c5a9684b2.jpg)
 
+### ARM support
+
+PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
+
+_Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
+
+* https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
+* https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
+* https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
+* https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
 
 ## References
 
