@@ -14,7 +14,7 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are not suit
 * https://github.com/vlukash/corne-trackpad (Blackberry trackpad)
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 
-Also check out this custom trackball (you can buy [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) optical sensors on Aliexpress):
+Also check out this 3d printed trackball (you can buy [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) optical sensors on Aliexpress):
 
 * https://github.com/ploopyco/mouse/wiki 
 
