@@ -94,8 +94,6 @@ Doesn't look much smaller or cheaper or easier to get than thinkpad modules. Cou
 
 * https://drop.com/buy/tex-trackpoint-module
 
-![](https://massdrop-s3.imgix.net/product-images/MD-5488_20150121122045_8d242f0c5a9684b2.jpg)
-
 ### ARM support
 
 PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
