@@ -19,7 +19,7 @@ Miniature blackberry trackballs are the worst. [Germ | gboards.ca](https://disco
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 * https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
 
-Note that trackpoints need a stable flat surface, acrylic Corne case is especially prone to caving in.
+Note that trackpoints need a stable flat surface, tilted Corne case is especially prone to caving in.
 
 ## Trackpoints
 
