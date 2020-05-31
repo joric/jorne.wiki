@@ -17,7 +17,7 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are NOT suit
 
 The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that means much less stress for your fingers.
 
-Note that trackpoints need a stable flat surface, tilted-tenting Corne case is especially prone to caving in.
+Note that trackpoints need a stable flat surface, acrylic Corne case is especially prone to caving in.
 
 ## Trackpoints
 
