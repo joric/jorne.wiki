@@ -12,7 +12,7 @@ The fundamental difference between trackpoints and joystics is that trackpoints 
 
 Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
 
-Trackballs (miniature blackberry trackballs) are the worst. [Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)_
+Trackballs (miniature blackberry trackballs) are the worst. [Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): _due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)_
 
 * https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
 * https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
