@@ -113,6 +113,7 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 
 ## References
 
+* https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
 * https://deskthority.net/wiki/TrackPoint_Hardware
 * https://martin-prochnow.de/projects/thinkpad_keyboard (Lenovo Thinkpad T420)
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
