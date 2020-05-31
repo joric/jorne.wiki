@@ -15,7 +15,7 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are NOT suit
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 * https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
 
-The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure and they put much less stress on your fingers.
+The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that means much less stress for your fingers.
 
 ## Trackpoints
 
