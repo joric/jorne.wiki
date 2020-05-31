@@ -23,7 +23,7 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are NOT suit
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
 
-### Trackpoint Modules
+### Where to buy
 
 * T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got that one
 * T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
