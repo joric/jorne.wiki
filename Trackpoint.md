@@ -8,7 +8,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 ## Alternatives
 
-The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that means much less stress for your fingers.
+The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to the slightest pressure, that means much less stress for your fingers.
 
 Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
 
