@@ -118,7 +118,7 @@ You can also order FR4 top and bottom plates in the same order, it's probably th
 
 * [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
 
-**WARNING. As of 14 May 2020, JLCPCB occasionally fails audit on FR4 top plates** _("Hi Sir , please kindly note the space between with slot need 3mm at least , thanks")_ You probably have to refrain from ordering these on JLCPCB (there are no problems with other manufactures, such as PCBWay). JLCPCB is suggesting attaching a note **"please process my order with the connection less than 3mm, i will not make the complaint if there are any problem after it finish"** in the PCB ordering form before putting it into the basket, you could try that but it's not guaranteed to work. Mind that if you cancel the order you lose all the shipping coupons "So sorry to bother you, if the coupon was canceled, we can't refund it".
+**WARNING. As of 14 May 2020, JLCPCB occasionally fails audit on FR4 top plates** _("Hi Sir , please kindly note the space between with slot need 3mm at least , thanks")_ You probably have to refrain from ordering these on JLCPCB (there are no problems with other manufactures, such as PCBWay). JLCPCB is suggesting attaching a note **"please process my order with the connection less than 3mm, i will not make the complaint if there are any problem after it finish"** in the PCB ordering form before putting it into the basket, you could try that but it's not guaranteed to work. Mind that if you cancel the order you lose the shipping coupons "So sorry to bother you, if the coupon was canceled, we can't refund it".
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-top-plate.png)
 
