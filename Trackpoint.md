@@ -8,6 +8,8 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 ## Alternatives
 
+![](https://i.imgur.com/yVH0Zcf.jpg)
+
 The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers.
 
 Mind that trackpoints need a stable flat surface, tilted Corne case is especially prone to caving in.
@@ -20,8 +22,6 @@ Mind that trackpoints need a stable flat surface, tilted Corne case is especiall
 Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
 
 Miniature blackberry trackballs are the worst. [Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): _due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)._
-
-![](https://i.imgur.com/yVH0Zcf.jpg)
 
 ## Trackpoints
 
