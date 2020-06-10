@@ -60,6 +60,8 @@ T60 might be even better because it can be cut in half to the size of Pro Micro.
 I only was able to run busywait mode, interrupt mode didn't work for some reason.
 There's an interrupt version here: https://github.com/okke-formsma/qmk_firmware/tree/master/keyboards/handwired/test but it uses pd2 and pd3 pins that are reserved for LEDs and TRRS connection on Corne and the matrix scan frequency is still only 100 (same as busyloop).
 
+Busywait version:
+
 rules.mk:
 ```conf
 PS2_MOUSE_ENABLE = yes
