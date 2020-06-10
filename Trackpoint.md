@@ -57,6 +57,8 @@ T60 might be even better because it can be cut in half to the size of Pro Micro.
 
 ### Firmware changes
 
+I only was able to run busywait mode, interrupt mode didn't work for some reason.
+
 rules.mk:
 ```conf
 PS2_MOUSE_ENABLE = yes
