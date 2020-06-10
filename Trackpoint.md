@@ -114,7 +114,7 @@ Sells for $10 in small batches, $7 in bulks.
 
 * https://www.alibaba.com/product-detail/Wireless-Keyboard-and-Mouse-Combo-Full_62316146523.html
 
-![](https://sc02.alicdn.com/kf/Ha27cd7d8874642649fcb4ba76804c5bda.jpg)
+![](https://sc01.alicdn.com/kf/H96083b64bd5340628b6c94f7f6a12b3dW.jpg)
 
 ### ARM support
 
