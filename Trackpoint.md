@@ -98,12 +98,22 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 
 ## Other trackpoints
 
-There are also modules you can buy in bulks. They don't look much smaller or cheaper or easier to get than thinkpad modules.
+There are also other modules you can buy in bulks. They don't look much smaller or cheaper or easier to get than thinkpad modules.
 
-* Yoda trackpoint module aka Flexpoint module: [drop](https://drop.com/buy/tex-trackpoint-module), [Alibaba](https://www.alibaba.com/product-detail/FlexPoint-TM-3-Axis-PS-2_50005591643.html)
+### Flexpoint module
+Aka Yoda trackpoint module. Sells for $9.
+
+* https://drop.com/buy/tex-trackpoint-module
+* https://www.alibaba.com/product-detail/FlexPoint-TM-3-Axis-PS-2_50005591643.html
+
 ![](https://sc02.alicdn.com/kf/HTB1syPjMVXXXXcEXVXXq6xXFXXXe.jpg_350x350.jpg)
 
-* Namando K9, [Alibaba](https://www.alibaba.com/product-detail/Wireless-Keyboard-and-Mouse-Combo-Full_62316146523.html)
+### Namando K9
+
+Sells for $10 in small batches, $7 in bulks.
+
+* https://www.alibaba.com/product-detail/Wireless-Keyboard-and-Mouse-Combo-Full_62316146523.html
+
 ![](https://sc02.alicdn.com/kf/Ha27cd7d8874642649fcb4ba76804c5bda.jpg)
 
 ### ARM support
