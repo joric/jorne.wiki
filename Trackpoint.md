@@ -101,7 +101,7 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 There are also other modules you can buy in bulks. They don't look much smaller or cheaper or easier to get than thinkpad modules.
 
 ### Flexpoint module
-Aka Yoda trackpoint module. Sells for $9.
+Aka Yoda trackpoint module. Sells for $9-$10.
 
 * https://drop.com/buy/tex-trackpoint-module
 * https://www.alibaba.com/product-detail/FlexPoint-TM-3-Axis-PS-2_50005591643.html
