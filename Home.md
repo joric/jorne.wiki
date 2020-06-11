@@ -68,7 +68,7 @@ LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 2
 
 [![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
-Use 220-230C for soldering or you wil overheat and kill the LEDs. Educational video:
+Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
 
 [![](https://img.youtube.com/vi/aRs_QNY3y_8/0.jpg)](https://youtu.be/aRs_QNY3y_8?t=38)
 
