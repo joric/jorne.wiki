@@ -83,6 +83,8 @@ There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
 
+It's implied that countersink screws are the same length as non-countersink screws. 16mm tilting/tenting screws sit flush with the case (you only need to tilt one side).
+
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
 * Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
