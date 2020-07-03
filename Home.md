@@ -35,6 +35,10 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 * https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
 * https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
 
+TL;DR: NOTE soldering is NOT SYMMETRICAL. One of the pro micros is shifted one row of pins towards the edge.
+
+![](https://i.imgur.com/opVdo7a.jpg)
+
 ## Bill of Materials
 
 Saver shipping gets combined with Standard shipping now, so use Saver shipping where possible.
