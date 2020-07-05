@@ -8,6 +8,8 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 ## Alternatives
 
+(I especially hate blackberry trackpad, it's super-shitty.)
+
 ![](https://i.imgur.com/yVH0Zcf.jpg)
 
 The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers.
