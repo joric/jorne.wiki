@@ -131,6 +131,7 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 * https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
 * https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
 * https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
+* https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
 
 ## References
 
