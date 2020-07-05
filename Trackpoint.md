@@ -8,7 +8,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 ## Alternatives
 
-(I especially hate blackberry trackpad, it's super-shitty.)
+(I especially hate blackberry trackpad, it's super-shitty. Blackberry trackballs are even worse.)
 
 ![](https://i.imgur.com/yVH0Zcf.jpg)
 
