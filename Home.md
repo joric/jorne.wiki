@@ -153,6 +153,11 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
 
+There's also STL file for 3d printing/miling:
+
+* [case.stl](https://github.com/joric/crkbd/raw/jorne/stl/case.stl)
+
+![](https://i.imgur.com/amZZIrW.jpg)
 
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
