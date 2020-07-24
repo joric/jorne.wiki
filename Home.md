@@ -14,7 +14,7 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
   * [Required](#required)
   * [Optional (headers, etc)](#optional--headers--etc-)
     + [Pro Micro socketing](#pro-micro-socketing)
-  * [Optional (SK6812MINI RGB LEDs)](#optional--sk6812mini-rgb-leds-)
+  * [Optional (RGB LEDs)](#optional--rgb-leds-)
   * [Optional (standoffs and screws)](#optional--standoffs-and-screws-)
 - [PCB Manufacturers and laser cutting services](#pcb-manufacturers-and-laser-cutting-services)
   * [JLCPCB.com](#jlcpcbcom)
@@ -90,7 +90,8 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
 
-### Optional (SK6812MINI RGB LEDs)
+### Optional (RGB LEDs)
+
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, 12 (6 per half) for ambient, or 56 for full RGB ($9.74 for 100 pcs)
 
 LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key.
