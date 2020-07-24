@@ -106,7 +106,9 @@ Kailh LP swiches don't really need the top plate, but if you want it, it should 
 
 ## PCB Manufacturers and laser cutting services
 
-### [JLCPCB.com](https://jlcpcb.com)
+### JLCPCB.com
+
+* https://jlcpcb.com
 
 Upload the selected gerber file, 5 pcs, black mask, default settings for the rest (FR4, 1.6 mm, 1 oz).
 
@@ -133,7 +135,10 @@ You can also order FR4 top and bottom plates in the same order, it's probably th
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-bottom-plate.png)
 
-### [Elecrow](https://www.elecrow.com)
+### Elecrow
+
+* https://www.elecrow.com
+
 Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a quote).
 
 * 5 full sets ([tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai), 289x198mm) costed $30 + $5.16 shipping (26 Aug 2019)
@@ -157,7 +162,9 @@ There are also (unchecked) STL files for 3d printing/miling (you can use https:/
 
 ![](https://i.imgur.com/14w21LS.jpg)
 
-### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
+### AllPCB
+
+* https://www.allpcb.com/online_pcb_quote.html
 
 Makes aluminum plates for cheap ($1.7 a pcs plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
 It's [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
@@ -165,24 +172,32 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
-### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
+### GDCTECH Store at Aliexpress
+
+* https://www.aliexpress.com/item/32966756953.html
 
 Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for $33.04 total.
 
 ![](https://i.imgur.com/48I8iua.jpg)
 
-### [Ponoko](https://make.ponoko.com)
+### Ponoko
+
+* https://make.ponoko.com
 
 Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
 (3mm clear acrylic) for $14.85 (with free shipping to USA). They have gray translucent acrylic in stock. **Shipping outside USA starts from $65, unfortunately.**
 
 ![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
 
-### [Laserboost](https://laserboost.com)
+### Laserboost
+
+* https://laserboost.com
 
 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
 
-### [Bestcreating store at Aliexpress](https://www.aliexpress.com/item/33058198443.html)
+### Bestcreating store at Aliexpress
+
+* https://www.aliexpress.com/item/33058198443.html
 
 Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders). Also cuts acrylic, steel, makes injection molding (ask for a quote at info@bestcreating.com).
 
