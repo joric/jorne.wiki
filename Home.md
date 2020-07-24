@@ -2,6 +2,30 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
+**Contents**
+
+- [Disclaimer](#disclaimer)
+- [Firmware](#firmware)
+- [Hardware](#hardware)
+- [Archive](#archive)
+- [Testimonials](#testimonials)
+- [Build guide](#build-guide)
+- [Bill of Materials](#bill-of-materials)
+  * [Required](#required)
+  * [Optional (headers, etc)](#optional--headers--etc-)
+    + [Pro Micro socketing](#pro-micro-socketing)
+  * [Optional (SK6812MINI RGB LEDs)](#optional--sk6812mini-rgb-leds-)
+  * [Optional (standoffs and screws)](#optional--standoffs-and-screws-)
+- [PCB Manufacturers and laser cutting services](#pcb-manufacturers-and-laser-cutting-services)
+  * [[JLCPCB.com](https://jlcpcb.com)](#-jlcpcbcom--https---jlcpcbcom-)
+  * [[Elecrow](https://www.elecrow.com)](#-elecrow--https---wwwelecrowcom-)
+  * [[AllPCB](https://www.allpcb.com/online_pcb_quote.html)](#-allpcb--https---wwwallpcbcom-online-pcb-quotehtml-)
+  * [[GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)](#-gdctech-store-at-aliexpress--https---wwwaliexpresscom-item-32966756953html-)
+  * [[Ponoko](https://make.ponoko.com)](#-ponoko--https---makeponokocom-)
+  * [[Laserboost](https://laserboost.com)](#-laserboost--https---laserboostcom-)
+  * [[Bestcreating store at Aliexpress](https://www.aliexpress.com/item/33058198443.html)](#-bestcreating-store-at-aliexpress--https---wwwaliexpresscom-item-33058198443html-)
+- [References](#references)
+
 ## Disclaimer
 
 _Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](http://xahlee.info/kbd/corne_jorne_keyboard.html))
