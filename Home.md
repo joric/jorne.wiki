@@ -13,7 +13,6 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
 - [Bill of Materials](#bill-of-materials)
   * [Required](#required)
   * [Optional (headers, etc)](#optional-headers-etc)
-    + [Pro Micro socketing](#pro-micro-socketing)
   * [Optional (RGB LEDs)](#optional-rgb-leds)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
 - [PCB Manufacturers and laser cutting services](#pcb-manufacturers-and-laser-cutting-services)
@@ -81,9 +80,8 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
-#### Pro Micro socketing
+Pro Micro socketing
 
-* https://www.aliexpress.com/item/32899635835.html (3.5mm sockets I'm using)
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
 
