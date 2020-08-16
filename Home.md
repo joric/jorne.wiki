@@ -84,7 +84,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 #### Pro Micro socketing
 
 * https://www.aliexpress.com/item/32899635835.html (3.5mm sockets I'm using)
-* https://yushakobo.jp/shop/a01mc-00/ (Japanese spring pin headers). Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). Support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all.
+* https://yushakobo.jp/shop/a01mc-00/ (Japanese spring pin headers). Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all.
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (same pins imported to Germany, sold out)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (same pins in another Japan store)
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
