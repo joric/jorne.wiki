@@ -43,9 +43,6 @@ Precompiled binaries, RGB shortcuts and specific keys locations are in the QMK f
 All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the hardware repository:
 * https://github.com/joric/jorne
 
-You can also use my wireless controller instead of a Pro Micro:
-* https://github.com/joric/nrfmicro/wiki
-
 ## Archive
 
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
@@ -92,6 +89,8 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (same pins in another Japan store)
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
+
+You can also use my wireless controller instead of a Pro Micro: https://github.com/joric/nrfmicro/wiki
 
 ### Optional (RGB LEDs)
 
