@@ -90,7 +90,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (another article)
 
-You can also use my wireless controller instead of a Pro Micro: https://github.com/joric/nrfmicro/wiki
+You can also use my wireless controller (supports Japanese pin headers): https://github.com/joric/nrfmicro/wiki
 
 ### Optional (RGB LEDs)
 
