@@ -91,7 +91,7 @@ There are also Japanese spring pin headers. Shipping a small packet from [zenmar
 
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (cheaper here, no taxes, recommended!)
-* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (imported to Germany)
+* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (Germany)
 
 You can also use my wireless controller (supports Japanese pin headers): https://github.com/joric/nrfmicro/wiki
 
