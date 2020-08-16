@@ -7,6 +7,7 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
 - [Disclaimer](#disclaimer)
 - [Firmware](#firmware)
 - [Hardware](#hardware)
+- [Wireless hardware](#wireless-hardware)
 - [Archive](#archive)
 - [Testimonials](#testimonials)
 - [Build guide](#build-guide)
@@ -42,6 +43,10 @@ Precompiled binaries, RGB shortcuts and specific keys locations are in the QMK f
 
 All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the hardware repository:
 * https://github.com/joric/jorne
+
+## Wireless hardware
+
+* https://github.com/joric/nrfmicro/wiki
 
 ## Archive
 
