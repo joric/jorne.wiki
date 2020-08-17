@@ -80,6 +80,10 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
+You can also use rivets instead of millmax/holtities for the nonswap version, see this post:
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/ib3a2a/rivets_are_the_new_holtites_hotswap_for_128th_the/
+
 Pro Micro socketing
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
