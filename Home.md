@@ -12,7 +12,7 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
 - [Build guide](#build-guide)
 - [Bill of Materials](#bill-of-materials)
   * [Required](#required)
-  * [Optional (headers, etc)](#optional-headers-etc)
+  * [Optional (sockets, etc)](#optional-sockets-etc)
   * [Optional (RGB LEDs)](#optional-rgb-leds)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
 - [PCB Manufacturers and laser cutting services](#pcb-manufacturers-and-laser-cutting-services)
@@ -73,7 +73,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 
 (4-pin TRRS cables are not actually required, current firmware supports 3-pin TRS cables as well.)
 
-### Optional (headers, etc)
+### Optional (sockets, etc)
 
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) (5 pcs) to hotswap OLEDs and Pro Micros. Also [10 pcs](https://www.aliexpress.com/item/32888288845.html) lots (cheaper).
 * [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
