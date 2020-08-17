@@ -80,6 +80,17 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
+Pro Micro socketing
+
+* http://www.40percent.club/2018/03/sockets.html (article about sockets)
+* http://www.40percent.club/p/socketing-pro-micro.html (another article)
+
+There are also Japanese spring pin headers. Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all, but work very well with my [nRFMicro](https://github.com/joric/nrfmicro).
+
+* https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
+* https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
+* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (Germany)
+
 You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtities for the non-hotswap keyboards, see this post:
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/ib3a2a/rivets_are_the_new_holtites_hotswap_for_128th_the/
@@ -87,19 +98,6 @@ You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtitie
 * https://www.aliexpress.com/item/33026899340.html another lot that sells 500 pcs (1.3x3.5mm) for $3.19
 * https://www.aliexpress.com/item/33062607708.html another that sells 1000 pcs (1.3x3mm ones) for $2.80
 * https://www.aliexpress.com/item/32760681240.html also works with EN0506 termnals (you can find cheaper ones)
-
-Pro Micro socketing
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another article)
-
-There are also Japanese spring pin headers. Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all.
-
-* https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
-* https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
-* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (Germany)
-
-You can also use my wireless controller (supports Japanese pin headers): https://github.com/joric/nrfmicro/wiki
 
 ### Optional (RGB LEDs)
 
