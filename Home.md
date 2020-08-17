@@ -83,7 +83,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtities for the non-hotswap version, see this post:
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/ib3a2a/rivets_are_the_new_holtites_hotswap_for_128th_the/
-* https://www.aliexpress.com/item/32784673985.html nainine sells 100 pcs (1.3x3.5mm) for $1.39
+* https://www.aliexpress.com/item/32784673985.html nainine raised the price, 100 pcs (1.3x3.5mm) for $1.39
 * https://www.aliexpress.com/item/33026899340.html another lot that sells 500 pcs (1.3x3.5mm) for $3.19
 * https://www.aliexpress.com/item/33062607708.html another that sells 1000 pcs (1.3x4mm ones) for $2.80
 
