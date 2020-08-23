@@ -42,6 +42,10 @@ Precompiled binaries, RGB shortcuts and specific keys locations are in the QMK f
 All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the hardware repository:
 * https://github.com/joric/jorne
 
+## Video
+
+[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
 ## Archive
 
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
