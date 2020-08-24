@@ -84,7 +84,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 * [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
-Read more about Pro Micro socketing in the [nRFMicro wiki](https://github.com/joric/nrfmicro/wiki) in the [Socketing](https://github.com/joric/nrfmicro/wiki/Socketing) article.
+Read more about Pro Micro socketing in the [nRFMicro wiki](https://github.com/joric/nrfmicro/wiki) (in the [Socketing](https://github.com/joric/nrfmicro/wiki/Socketing) article).
 
 
 ### Optional (RGB LEDs)
