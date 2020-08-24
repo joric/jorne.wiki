@@ -1,4 +1,4 @@
-Related: https://github.com/manna-harbour/crkbd/blob/master/trackpoint/readme.org
+Related: https://github.com/manna-harbour/crkbd/blob/master/trackpoint
 
 ## Video
 
