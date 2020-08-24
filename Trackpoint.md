@@ -1,3 +1,5 @@
+Related: https://github.com/manna-harbour/crkbd/blob/master/trackpoint/readme.org
+
 ## Video
 
 [![](http://img.youtube.com/vi/n0glg52_nSw/0.jpg)](https://youtu.be/n0glg52_nSw)
