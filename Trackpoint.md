@@ -1,4 +1,4 @@
-Related: https://github.com/manna-harbour/crkbd/blob/master/trackpoint
+Related (new!): https://github.com/manna-harbour/crkbd/blob/master/trackpoint
 
 ## Video
 
