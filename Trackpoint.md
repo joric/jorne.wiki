@@ -60,7 +60,7 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 
 This trackpoint module can be found in thinkpad keyboard model number MW-89US, but only some parts numbers (including 39T7148 and 42T3241) and not others (including 39T0928), so check the parts number with the seller before purchase.
 
-Note that T60 trackpoint is easier to get and it can be cut in half to the size of Pro Micro. R61 comes in 2 parts naturally.
+Note that T60 trackpoint is easier to get and it can be cut in half to the size of Pro Micro but R61 comes in 2 parts naturally.
 
 ![](https://i.imgur.com/gSAR1u3.jpg)
 
