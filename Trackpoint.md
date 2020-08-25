@@ -1,4 +1,4 @@
-New! Reddit: [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point) Github: https://github.com/manna-harbour/crkbd/tree/master/trackpoint
+New! Reddit/Github: [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point) / https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 
 ## Video
 
