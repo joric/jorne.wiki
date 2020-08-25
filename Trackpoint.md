@@ -50,9 +50,19 @@ The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it 
 
 ### T40/R40 Trackpoint
 
-You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. Same pinout.
+You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. The pinout is compatible.
 
 ![t40](https://i.imgur.com/SlLxLln.jpg)
+
+### R61 Trackpoint (2 parts)
+
+From https://github.com/manna-harbour/crkbd/blob/master/trackpoint/readme.org
+
+This trackpoint module can be found in thinkpad keyboard model number MW-89US, but only some parts numbers (including 39T7148 and 42T3241) and not others (including 39T0928), so check the parts number with the seller before purchase.
+
+https://i.imgur.com/lqgv2Uk.jpg
+
+Note that T60 trackpoint is easier to get and it can be cut in half to the size of Pro Micro.
 
 ### Size comparison
 
