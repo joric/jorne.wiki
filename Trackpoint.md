@@ -1,4 +1,4 @@
-Related (new!): [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point) (Reddit)
+Related: [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point) (Reddit)
 
 ## Video
 
