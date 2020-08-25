@@ -62,7 +62,7 @@ This trackpoint module can be found in thinkpad keyboard model number MW-89US, b
 
 Note that T60 trackpoint is easier to get and it can be cut in half to the size of Pro Micro but R61 comes in 2 parts naturally.
 
-![](https://i.imgur.com/V84mUpI.png)
+![](https://i.imgur.com/XH3UUA5.jpg)
 
 ### Size comparison
 
