@@ -1,4 +1,4 @@
-Related (new!): https://github.com/manna-harbour/crkbd/blob/master/trackpoint
+Related (new!): https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point
 
 ## Video
 
