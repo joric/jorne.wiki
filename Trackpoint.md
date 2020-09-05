@@ -64,7 +64,8 @@ Note that T60 trackpoint is easier to get and it can be cut in half to the size 
 
 ![](https://i.imgur.com/XH3UUA5.jpg)
 
-Also see the album here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
+* See related github: https://github.com/manna-harbour/crkbd/tree/master/trackpoint
+* Also see the album here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
 ![](https://i.imgur.com/d1KdaiF.jpg)
 
