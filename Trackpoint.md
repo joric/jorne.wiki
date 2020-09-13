@@ -41,7 +41,7 @@ Miniature blackberry trackballs are the worst. [Germ | gboards.ca](https://disco
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
 * T40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html * smaller size
 
-### T60/T40 Trackpoint
+### T60/T400 Trackpoint
 
 ![t60](https://i.imgur.com/SoFCdMr.jpg)
 
