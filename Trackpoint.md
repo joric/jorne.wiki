@@ -6,7 +6,7 @@ Related (New!): [Stay on Track and get to the Point!](https://www.reddit.com/r/M
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
-There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are input only for the PS/2 output), so just define mouse keys in your layout.
+There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are input for PS/2), so just define mouse keys in your layout.
 
 ## Alternatives
 
