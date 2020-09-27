@@ -60,7 +60,6 @@ Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it
 ![](https://i.imgur.com/XH3UUA5.jpg)
 
 * See related GitHub project: https://github.com/manna-harbour/crkbd/tree/master/trackpoint
-* Also see the album about R61 here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
 _This trackpoint module can be found in thinkpad keyboard model number MW-89US, but only some parts numbers (including 39T7148 and 42T3241) and not others (including 39T0928), so check the parts number with the seller before purchase._
 
@@ -85,6 +84,7 @@ Doesn't stick out when folded under the OLED protector piece:
 
 ![](https://i.imgur.com/P2h2Jr0.jpg)
 
+* The whole album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
 ### Size comparison
 
