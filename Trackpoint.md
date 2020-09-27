@@ -59,16 +59,6 @@ Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it
 
 ![](https://i.imgur.com/XH3UUA5.jpg)
 
-It's used like this:
-
-front | back
----|---
-![](https://i.imgur.com/nkJFzMM.jpg) | ![](https://i.imgur.com/B8Uqwkc.jpg)
-
-Doesn't stick out when folded under the OLED protector piece:
-
-![](https://i.imgur.com/P2h2Jr0.jpg)
-
 * See related GitHub project: https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 * Also see the album about R61 here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
@@ -84,6 +74,17 @@ You can try other ones with 4 fasteners, at your own risk, I haven't tried them:
 
 * https://www.aliexpress.com/item/32918489415.html (42T3127, $14)
 * https://www.aliexpress.com/item/33019028452.html (42T3241, $15)
+
+It's used like this:
+
+front | back
+---|---
+![](https://i.imgur.com/nkJFzMM.jpg) | ![](https://i.imgur.com/B8Uqwkc.jpg)
+
+Doesn't stick out when folded under the OLED protector piece:
+
+![](https://i.imgur.com/P2h2Jr0.jpg)
+
 
 ### Size comparison
 
