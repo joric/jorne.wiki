@@ -82,7 +82,9 @@ front | back
 
 Doesn't stick out when folded under the OLED protector piece:
 
-![](https://i.imgur.com/P2h2Jr0.jpg)
+rear | side
+---|---
+![](https://i.imgur.com/eJHpBDP.jpg) | ![](https://i.imgur.com/P2h2Jr0.jpg)
 
 * The whole album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
