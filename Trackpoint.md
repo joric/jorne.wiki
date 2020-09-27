@@ -63,7 +63,7 @@ _This trackpoint module can be found in thinkpad keyboard model number MW-89US, 
 
 ![](https://i.imgur.com/XH3UUA5.jpg)
 
-* Also see the album about T60 here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
+* Also see the album about R61 here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
 ![](https://i.imgur.com/d1KdaiF.jpg)
 
