@@ -61,11 +61,16 @@ Note that T60 trackpoint is easier to get and it can be cut in half to the size 
 
 _This trackpoint module can be found in thinkpad keyboard model number MW-89US, but only some parts numbers (including 39T7148 and 42T3241) and not others (including 39T0928), so check the parts number with the seller before purchase._
 
-E.g. this one looks like the proper model, 42T3241 (note the 4 black fasteners on the trackpoint). You can try other ones with 4 fasteners.
+E.g. this one looks like the proper model, 42T3241 (note the 4 black fasteners on the trackpoint). 
 
-* https://www.aliexpress.com/item/32811098315.html ($28.03)
+* https://www.aliexpress.com/item/32811098315.html (42T3241, $28.03)
 
 ![](https://i.imgur.com/navZof5.png)
+
+You can try other ones with 4 fasteners, at your own risk, I haven't tried them:
+
+* https://www.aliexpress.com/item/32918489415.html (42T3127, $14)
+* https://www.aliexpress.com/item/33019028452.html (42T3241, $15)
 
 * Also see the album about R61 here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
