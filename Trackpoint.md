@@ -76,9 +76,9 @@ You can try other ones with 4 fasteners, at your own risk, I haven't tried them:
 
 R61 is used like this, Doesn't stick out when folded under the OLED protector piece.
 
-front | back | folded
----|---|---
-![](https://i.imgur.com/nkJFzMM.jpg) | ![](https://i.imgur.com/B8Uqwkc.jpg) | ![](https://i.imgur.com/eJHpBDP.jpg)
+front | back | folded | installed
+---|---|---|---
+![](https://i.imgur.com/nkJFzMM.jpg) | ![](https://i.imgur.com/B8Uqwkc.jpg) | ![](https://i.imgur.com/eJHpBDP.jpg) | ![](https://i.imgur.com/SQWri8d.jpg)
 
 * The whole album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
