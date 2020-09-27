@@ -57,9 +57,9 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 
 Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it needs to be cut in half, this one is already split):
 
-front | back
----|---
-![](https://i.imgur.com/nkJFzMM.jpg) | ![](https://i.imgur.com/B8Uqwkc.jpg)
+front | back | assembled
+---|---|---
+![](https://i.imgur.com/nkJFzMM.jpg) | ![](https://i.imgur.com/B8Uqwkc.jpg) | ![](https://i.imgur.com/P2h2Jr0.jpg)
 
 * See related GitHub project: https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 * Also see the album about R61 here: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
