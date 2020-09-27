@@ -55,7 +55,7 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 
 ### R61 Trackpoint
 
-Note that T60 trackpoint is easier to get and it can be cut in half to the size of Pro Micro but R61 comes in 2 parts naturally.
+Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it needs to be cut in half, this one is already split):
 
 front | back
 ---|---
