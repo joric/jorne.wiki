@@ -75,7 +75,7 @@ You can try other ones with 4 fasteners, at your own risk, I haven't tried them:
 * https://www.aliexpress.com/item/32918489415.html (42T3127, $14)
 * https://www.aliexpress.com/item/33019028452.html (42T3241, $15)
 
-It's used like this:
+R61 is used like this:
 
 front | back
 ---|---
