@@ -57,7 +57,11 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 
 Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it needs to be cut in half, this one is already split):
 
-front | back | assembled
+![](https://i.imgur.com/XH3UUA5.jpg)
+
+It's used like this:
+
+front | back | installed
 ---|---|---
 ![](https://i.imgur.com/nkJFzMM.jpg) | ![](https://i.imgur.com/B8Uqwkc.jpg) | ![](https://i.imgur.com/P2h2Jr0.jpg)
 
