@@ -180,9 +180,6 @@ Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a 
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
 
-There are also STL files for 3d printing/miling (use https://smile-plastics.com if you're EU-based). I don't have files, ask [cibo6](https://github.com/cibo6).
-
-![](https://i.imgur.com/14w21LS.jpg)
 
 ### AllPCB
 
