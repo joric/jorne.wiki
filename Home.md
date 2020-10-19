@@ -226,7 +226,7 @@ You can also contact foggy from geekhack he runs CNC miling joint prices could b
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
 * https://github.com/joric/qmk/wiki/jorne (Jorne QMK firmware article)
-* https://github.com/joric/qmk/wiki/crkbd_ble (nRFMicro firmware in progress)
+* https://github.com/joric/qmk/wiki/jorne_ble (nRFMicro firmware in progress)
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
 * https://yushakobo.jp/shop/mda-ortho-void/ (super nice ortho-keycaps)
