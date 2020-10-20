@@ -135,12 +135,14 @@ Kailh LP swiches don't really need the top plate, but if you want it, it should 
 Upload the selected gerber file, 5 pcs, black mask, default settings for the rest (FR4, 1.6 mm, 1 oz).
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Jorne Classic PCBs (non-hotswap)
-* $13.15 total (5 pcs, black, $4.00 PCB + $4.80 manufacturing + $8.73 shipping - $5 coupon = $13.15) (was $9.88 in 2019)
+
+Cost $13.15 total for 5 pcs ($4.00 PCB + $4.80 manufacturing + $8.73 shipping - $5 coupon) (was $9.88 in early 2019).
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-classic-2.1.png)
 
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) Jorne Cherry PCBs (hotswap)
-* $13.96 total (5 pcs, black, $4.00 PCB + $4.70 manufacturing + $10.26 shipping - $5 coupon = $13.96).
+
+Cost $13.96 total for 5 pcs ($4.00 PCB + $4.70 manufacturing + $10.26 shipping - $5 coupon).
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-2.1.png)
 
