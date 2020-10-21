@@ -136,13 +136,13 @@ Upload the selected gerber file, 5 pcs, black mask, default settings for the res
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Jorne Classic PCBs (non-hotswap)
 
-Costs $13.15 total for 5 pcs ($4.00 PCB + $4.80 manufacturing + $8.73 shipping - $5 coupon) (was $9.88 in early 2019).
+Costs $13.15 total for 5 pcs ($4.00 PCB + $4.80 fee + $8.73 shipping - $5 coupon) as of summer 2020 (was $9.88 in 2019).
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-classic-2.1.png)
 
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) Jorne Cherry PCBs (hotswap)
 
-Costs $13.96 total for 5 pcs ($4.00 PCB + $4.70 manufacturing + $10.26 shipping - $5 coupon).
+Costs $13.96 total for 5 pcs ($4.00 PCB + $4.70 fee + $10.26 shipping - $5 coupon) as of summer 2020.
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-2.1.png)
 
