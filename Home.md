@@ -146,8 +146,13 @@ Costed $13.96 total for 5 pcs ($4.00 PCB + $4.70 fee + $10.26 shipping - $5 coup
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-2.1.png)
 
-You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
+* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) double sided v3, more expensive
 
+Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask another $4 for this: "The order info shows that there is one design, but actually, there are 2 different designs in your file, so there will be an extra cost $ 8 for it if you want to make it as show in your file."
+
+![https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-3.0.png]
+
+You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
 ![](https://i.imgur.com/Tj88tbv.jpg)
 
