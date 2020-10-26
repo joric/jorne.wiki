@@ -1,4 +1,4 @@
-Welcome to the Jorne keyboard hardware wiki! You can try [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) and [Jorne_BLE firmware](https://github.com/joric/qmk/wiki/jorne_ble) for the wireless version.
+Welcome to the Jorne keyboard hardware wiki! Read [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) and [Jorne_BLE firmware](https://github.com/joric/qmk/wiki/jorne_ble) article about the wireless version.
 
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
