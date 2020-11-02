@@ -72,13 +72,16 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 
 ### Required
 
-* [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (2 pcs), [black Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (2 pcs), [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes
-* [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32, TRRS cable [$1.59, 15 cm](https://www.aliexpress.com/item/32887579795.html) or [$0.58, 30 cm](https://www.aliexpress.com/item/4000104350398.html) (cheaper, longer)
+* [black Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (2 pcs)
+* [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes
+* [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32
+* TRRS cable $1.59, 15 cm](https://www.aliexpress.com/item/32887579795.html) or [$0.58, 30 cm](https://www.aliexpress.com/item/4000104350398.html) (cheaper, longer)
 
 (4-pin TRRS cables are not actually required, current firmware supports 3-pin TRS cables as well.)
 
 ### Optional (sockets, etc)
 
+* [White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (2 pcs)
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) (5 pcs) to hotswap OLEDs and Pro Micros. Also [10 pcs](https://www.aliexpress.com/item/32888288845.html) lots (cheaper).
 * [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
