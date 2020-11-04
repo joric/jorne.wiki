@@ -54,6 +54,7 @@ Steel plates and other files moved to a separate article, [[Archive]]. Also see 
 
 * http://xahlee.info/kbd/corne_jorne_keyboard.html
 * https://github.com/BenRoe/awesome-mechanical-keyboard
+* https://habr.com/ru/post/526338/
 
 ## Build guide
 
