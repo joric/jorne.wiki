@@ -246,7 +246,7 @@ There is also 3D case on thingiverse, check it out:
 
 I also like the tilted case for Crkbd but it lacks extra key (you can snap it off PCB):
 
-https://www.thingiverse.com/thing:4539162
+* https://www.thingiverse.com/thing:4539162
 
 ![](https://i.imgur.com/KMQmcZ4.jpg)
 
