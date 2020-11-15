@@ -103,6 +103,8 @@ Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
 
 There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on this board.
 
+You WILL however need reverse mount MINI-E LEDs for Jorne V3 and Jorne V3 only (note GND and DIN are on the [same side](https://i.imgur.com/cOdbron.png)).
+
 ![](https://i.imgur.com/yfSMmsQ.jpg)
 
 ### Optional (standoffs and screws)
