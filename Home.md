@@ -23,6 +23,7 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
   * [Ponoko](#ponoko)
   * [Laserboost](#laserboost)
   * [Bestcreating store at Aliexpress](#bestcreating-store-at-aliexpress)
+- [Misc](#misc)
 - [References](#references)
 
 ## Disclaimer
@@ -130,12 +131,6 @@ Kailh LP swiches don't really need the top plate, but if you want it, it should 
 
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
-There is also 3D case on thingiverse, check it out:
-
-* https://www.thingiverse.com/thing:4647173
-
-![](https://i.imgur.com/3D8PJZN.jpg)
-
 ## PCB Manufacturers and laser cutting services
 
 ### JLCPCB.com
@@ -240,6 +235,15 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders). Also cuts acrylic, steel, makes injection molding (ask for a quote at info@bestcreating.com).
 
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
+
+## Misc
+
+There is also 3D case on thingiverse, check it out:
+
+* https://www.thingiverse.com/thing:4647173
+
+![](https://i.imgur.com/3D8PJZN.jpg)
+
 
 ## References
 
