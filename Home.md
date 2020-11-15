@@ -102,7 +102,7 @@ Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
 
 [![](https://img.youtube.com/vi/aRs_QNY3y_8/0.jpg)](https://youtu.be/aRs_QNY3y_8?t=38)
 
-There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on Jorne 2.x. You WILL however need them for Jorne V3 (the non-symmetrical version, note GND and DIN are on the [same side](https://i.imgur.com/cOdbron.png)).
+There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on Jorne 2.x. You WILL however need them for [Jorne V3](https://github.com/joric/jorne/tree/jorne/corne-cherry/pcb_v3)).
 
 ![](https://i.imgur.com/yfSMmsQ.jpg)
 
