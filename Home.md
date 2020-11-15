@@ -244,7 +244,7 @@ There is also 3D case on thingiverse, check it out:
 
 ![](https://i.imgur.com/3D8PJZN.jpg)
 
-I also like the tilted case for Crkbd but it lacks extra key (maybe someone eventually modifies the case):
+I also like this tilted case for Crkbd but it lacks extra key (maybe someone eventually modifies the case):
 
 * https://www.thingiverse.com/thing:4539162
 
