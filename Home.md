@@ -130,6 +130,12 @@ Kailh LP swiches don't really need the top plate, but if you want it, it should 
 
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
+There is also 3D case on thingiverse, check it out:
+
+* https://www.thingiverse.com/thing:4647173
+
+![](https://i.imgur.com/3D8PJZN.jpg)
+
 ## PCB Manufacturers and laser cutting services
 
 ### JLCPCB.com
