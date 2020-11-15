@@ -103,7 +103,7 @@ Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
 
 There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on this board.
 
-You WILL however need reverse mount MINI-E LEDs for Jorne V3 and Jorne V3 only (note GND and DIN are on the [same side](https://i.imgur.com/cOdbron.png)).
+You WILL however need reverse mount MINI-E LEDs for Jorne V3 (two separate halves, non reversible). Note GND and DIN are on the [same side](https://i.imgur.com/cOdbron.png)).
 
 ![](https://i.imgur.com/yfSMmsQ.jpg)
 
@@ -152,7 +152,7 @@ Costed $13.96 total for 5 pcs ($4.00 PCB + $4.70 fee + $10.26 shipping - $5 coup
 
 * [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) double sided v3, more expensive
 
-Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask another $4 for this: "The order info shows that there is one design, but actually, there are 2 different designs in your file"
+Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask another $4 for this: "The order info shows that there is one design, but actually, there are 2 different designs in your file". Note you will need reverse mount MINI-E LEDs for this one.
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-3.0.png)
 
