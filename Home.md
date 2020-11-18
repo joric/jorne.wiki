@@ -151,7 +151,7 @@ Costed $13.96 total for 5 pcs ($4.00 PCB + $4.70 fee + $10.26 shipping - $5 coup
 
 * [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) double sided v3, more expensive
 
-Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask another $4 for this: "The order info shows that there is one design, but actually, there are 2 different designs in your file". Note you will need reverse mount MINI-E LEDs for this one.
+Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask another $4 for this: "The order info shows that there is one design, but actually, there are 2 different designs in your file". Note you will need reverse mount MINI-E LEDs for this one (and WS2812B for backlighting).
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-3.0.png)
 
