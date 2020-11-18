@@ -96,7 +96,7 @@ Jorne V2.1 LEDs (2.1 version with symmetrical PCB is highly recommended, it's mu
 
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) 3.5mm LEDs, 12 (6 per half) for ambient, 56 for full RGB ($9.74 for 100 pcs)
 
-There are also Jorne V3-only LEDs (version with 2 different PCBs, left and right). 
+Jorne V3-only LEDs (version with 2 different PCBs, left and right, laid out on a large sheet). 
 
 * [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) Reverse-mount LEDs for switches, need 44 (Jorne V3 only)
 * [WS2812B](https://www.aliexpress.com/item/32623583544.html) large 5mm LEDs for ambient, need 12 (Jorne V3 only)
