@@ -92,7 +92,7 @@ Read more about Pro Micro socketing in the [nRFMicro wiki](https://github.com/jo
 
 ### Optional (RGB LEDs)
 
-Jorne V2.1 LEDs (2.1 version with symmetrical PCB is highly recommended, it's much cheaper than V3)
+Jorne V2.1 LEDs (Recommended!!! Symmetrical reversible PCBs are much cheaper than 2 different PCBs for V3).
 
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) 3.5mm LEDs, 12 (6 per half) for ambient, 56 for full RGB ($9.74 for 100 pcs)
 
