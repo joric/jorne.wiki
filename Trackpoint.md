@@ -81,7 +81,7 @@ back | front
 ![](https://i.imgur.com/B8Uqwkc.jpg) | ![](https://i.imgur.com/nkJFzMM.jpg)
 ![](https://i.imgur.com/eJHpBDP.jpg) | ![](https://i.imgur.com/SQWri8d.jpg)
 
-* The whole album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
+* Album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
 ### Size comparison
 
