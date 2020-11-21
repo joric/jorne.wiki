@@ -130,9 +130,9 @@ It's implied that countersink screws are the same length as non-countersink scre
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
 
-Kailh LP swiches don't really need the top plate, but if you want it, it should not exceed 2mm. 
+**Use 1.5mm plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
 
-* Use 1.5mm plate for the hotswap version (unsoldered switches won't hold in in thick acrylic)
+Kailh LP swiches don't really need the top plate, but if you want it, it should not exceed 2mm. 
 
 **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 
