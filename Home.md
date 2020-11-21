@@ -127,13 +127,12 @@ It's implied that countersink screws are the same length as non-countersink scre
 * Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
 * Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
 * Nylon standoffs are too thick for the PCB holes, don't buy nylon!
+* Kailh LP swiches don't really need the top plate and it should not be thicker than 2mm.
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
 
 * **Use 1.5mm plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
-
-Kailh LP swiches don't really need the top plate.
 
 ## PCB Manufacturers and laser cutting services
 
