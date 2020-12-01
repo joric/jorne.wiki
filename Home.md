@@ -66,7 +66,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
 
-![](https://i.imgur.com/opVdo7a.jpg)
+![assymetry](https://i.imgur.com/dPgi6EE.jpg)
 
 ## Bill of Materials
 
