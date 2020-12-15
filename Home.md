@@ -254,6 +254,8 @@ I also like this tilted case for Crkbd but it lacks extra key (maybe someone eve
 
 * https://www.thingiverse.com/thing:4539162
 
+Upd. first try: https://github.com/joric/jorne/blob/jorne/stl/jorne.blend
+
 ![](https://i.imgur.com/KMQmcZ4.jpg)
 
 ## References
