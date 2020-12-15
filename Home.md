@@ -23,7 +23,7 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
   * [Ponoko](#ponoko)
   * [Laserboost](#laserboost)
   * [Bestcreating store at Aliexpress](#bestcreating-store-at-aliexpress)
-- [Misc](#misc)
+- [3D Printing](#3d-printing)
 - [References](#references)
 
 ## TL;DR
@@ -242,7 +242,7 @@ Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clon
 
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
 
-## Misc
+## 3D Printing
 
 There is also 3D case on thingiverse, check it out:
 
