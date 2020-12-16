@@ -250,13 +250,24 @@ There is also 3D case on thingiverse, check it out:
 
 ![](https://i.imgur.com/3D8PJZN.jpg)
 
-I also like this tilted case for Crkbd but it lacks extra key (maybe someone eventually modifies the case):
+I'm also trying to reprodice this tilted case for Crkbd:
 
 * https://www.thingiverse.com/thing:4539162
 
-Upd. first try: https://github.com/joric/jorne/blob/jorne/stl/jorne.blend
-
 ![](https://i.imgur.com/KMQmcZ4.jpg)
+
+You may download beta version here:
+
+* https://github.com/joric/jorne/blob/jorne/stl/jorne.stl (STL)
+* https://github.com/joric/jorne/blob/jorne/stl/jorne.blend (source)
+
+![jorne-blender](https://i.imgur.com/JmbBPaB.jpg)
+
+![jorne-cherry](https://i.imgur.com/iYupe1V.jpg)
+
+![jorne-lp](https://i.imgur.com/ZrvOPVN.jpg)
+
+![jorne-back](https://i.imgur.com/CPljT0q.jpg)
 
 ## References
 
