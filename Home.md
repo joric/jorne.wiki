@@ -25,7 +25,7 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
   * [Bestcreating store at Aliexpress](#bestcreating-store-at-aliexpress)
 - [3D Printing](#3d-printing)
 - [References](#references)
-
+3
 ## TL;DR
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to JLCPCB here: https://cart.jlcpcb.com/quote (select 5 pcs, black mask, do not change anything else). Pay 14 bucks. Read this wiki for two weeks. Get your PCBs in the mail.
 
@@ -258,6 +258,7 @@ I'm also trying to reprodice this tilted case for Crkbd:
 
 You may download beta version here:
 
+* https://www.thingiverse.com/thing:4690764
 * https://github.com/joric/jorne/blob/jorne/stl
 
 ![jorne-blender](https://i.imgur.com/JmbBPaB.jpg)
