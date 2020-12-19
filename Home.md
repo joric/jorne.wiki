@@ -258,8 +258,7 @@ I'm also trying to reprodice this tilted case for Crkbd:
 
 You may download beta version here:
 
-* https://github.com/joric/jorne/blob/jorne/stl/jorne.stl (STL)
-* https://github.com/joric/jorne/blob/jorne/stl/jorne.blend (source)
+* https://github.com/joric/jorne/blob/jorne/stl
 
 ![jorne-blender](https://i.imgur.com/JmbBPaB.jpg)
 
