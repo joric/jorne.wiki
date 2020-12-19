@@ -263,16 +263,6 @@ You may download beta version here:
 
 ![jorne-blender](https://i.imgur.com/JmbBPaB.jpg)
 
-![jorne-cherry](https://i.imgur.com/iYupe1V.jpg)
-
-![jorne-lp](https://i.imgur.com/ZrvOPVN.jpg)
-
-![jorne-back](https://i.imgur.com/CPljT0q.jpg)
-
-Video: https://youtu.be/IVRFgFwTAo8
-
-[![](http://img.youtube.com/vi/IVRFgFwTAo8/hqdefault.jpg)](https://youtu.be/IVRFgFwTAo8)
-
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
