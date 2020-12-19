@@ -95,11 +95,11 @@ Read more about Pro Micro socketing in the [nRFMicro wiki](https://github.com/jo
 
 ### Optional (RGB LEDs)
 
-Jorne V2.1 LEDs (Recommended!!! Symmetrical reversible PCBs are much cheaper than 2 different PCBs for V3).
+Jorne V2.1 (Recommended! Symmetrical reversible PCBs are much cheaper than 2 different PCBs for V3).
 
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) 3.5mm LEDs, 12 (6 per half) for ambient, 56 for full RGB ($9.74 for 100 pcs)
 
-Jorne V3-only LEDs (version with [2 different PCBs](https://www.littlekeyboards.com/collections/new-products/products/corne-mx-hotswap-pcb-kit-v3), left and right, laid out on a large sheet). 
+Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/collections/new-products/products/corne-mx-hotswap-pcb-kit-v3), left and right, laid out on a large sheet). 
 
 * [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) Reverse-mount LEDs for switches, need 44 (Jorne V3 only)
 * [WS2812B](https://www.aliexpress.com/item/32623583544.html) large 5mm LEDs for ambient, need 12 (Jorne V3 only)
