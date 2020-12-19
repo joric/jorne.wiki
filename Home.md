@@ -250,18 +250,11 @@ There is also 3D case on thingiverse, check it out:
 
 ![](https://i.imgur.com/3D8PJZN.jpg)
 
-I'm also trying to reprodice the tilted case for Crkbd.
+I'm also trying to reprodice the tilted case for Crkbd. You may download beta version here:
 
-
-* https://www.thingiverse.com/thing:4539162
-
-![](https://i.imgur.com/KMQmcZ4.jpg)
-
-You may download beta version here:
-
+* https://www.thingiverse.com/thing:4690764
 
 ![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
-
 
 ## References
 
