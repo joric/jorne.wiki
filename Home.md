@@ -250,7 +250,7 @@ There is also 3D case on thingiverse, check it out:
 
 ![](https://i.imgur.com/3D8PJZN.jpg)
 
-I'm also trying to reprodice the tilted case for Crkbd. You may download beta version here:
+I also forked the tilted case for Crkbd. You may download beta version here:
 
 * https://www.thingiverse.com/thing:4690764
 
