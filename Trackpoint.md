@@ -149,6 +149,14 @@ Aka Yoda trackpoint module. Sells for $9-$10.
 
 ![](https://sc02.alicdn.com/kf/HTB1syPjMVXXXXcEXVXXq6xXFXXXe.jpg_350x350.jpg)
 
+### SK8707
+
+Module similar to TEX yoda, groupbuy was here:
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/lbjbwa/interest_check_trackpoint_module_sk8707_group_buy/
+
+![](https://preview.redd.it/lxrolq8t48f61.jpg?width=375&auto=webp&s=1102e8115faf231ca3b9277651a41a1e45a1e3a8)
+
 ### Namando K9
 
 Sells for $10 in small batches, $7 in bulks.
