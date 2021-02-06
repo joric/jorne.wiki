@@ -80,7 +80,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44)
 * [White OLED screens, 128x32](https://www.aliexpress.com/item/32798439084.html) (required, considering how cheap they are) $1.57 (need 2)
 * [TRRS sockets, PJ320A](https://www.aliexpress.com/item/32368285821.html), $1.32 (20 pcs, need 2)
-* [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
+* [DIP 3x6x4.3mm tactile button](https://www.aliexpress.com/item/4000209910403.html), $0.74 (30 pcs, need 2)
 * [TRRS cable](https://www.aliexpress.com/item/32887579795.html) ($1.59, 15 cm) or [another TRRS cable](https://www.aliexpress.com/item/4000104350398.html) ($0.58, 30 cm) or any 3-pin TRS audio cable
 
 ### Optional (sockets, etc)
