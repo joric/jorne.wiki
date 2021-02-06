@@ -80,6 +80,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44)
 * [White OLED screens, 128x32](https://www.aliexpress.com/item/32798439084.html) (required, considering how cheap they are) $1.57 (need 2)
 * [TRRS sockets, PJ320A](https://www.aliexpress.com/item/32368285821.html), $1.32 (20 pcs, need 2)
+* [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 * [TRRS cable](https://www.aliexpress.com/item/32887579795.html) ($1.59, 15 cm) or [another TRRS cable](https://www.aliexpress.com/item/4000104350398.html) ($0.58, 30 cm) or any 3-pin TRS audio cable
 
 ### Optional (sockets, etc)
@@ -87,7 +88,6 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) (5 pcs) to hotswap OLEDs and Pro Micros. Also [10 pcs](https://www.aliexpress.com/item/32888288845.html) lots (cheaper).
 * [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
-* [DIP 3x6x4.3mm tactile button (30 pcs)](https://www.aliexpress.com/item/4000209910403.html), $0.74 (2+ months, use Saver for combined shipping)
 
 Read more about Pro Micro socketing in the [nRFMicro wiki](https://github.com/joric/nrfmicro/wiki) (in the [Socketing](https://github.com/joric/nrfmicro/wiki/Socketing) article).
 
