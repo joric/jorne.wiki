@@ -159,9 +159,13 @@ Costed $13.96 total for 5 pcs ($4.00 PCB + $4.70 fee + $10.26 shipping - $5 coup
 
 * [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) double sided v3, more expensive
 
-Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask another $15 for this: "The order info shows that there is one design, but actually, there are 2 different designs in your file". Note you will need reverse mount MINI-E LEDs for this one (and WS2812B for backlighting).
+Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask for extra money: "The order info shows that there is one design, but actually, there are 2 different designs in your file". Note you will need reverse mount MINI-E LEDs for this one (and WS2812B for backlighting).
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-3.0.png)
+
+You may select panel by customer, 2 designs so you will be charged extra $4 automatically without emailing back and forth:
+
+![](https://i.imgur.com/am01i5A.png)
 
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
