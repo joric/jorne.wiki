@@ -167,13 +167,13 @@ You may select panel by customer, 2 designs so you will be charged extra $4 auto
 
 ![](https://i.imgur.com/am01i5A.png)
 
-You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
-
-![](https://i.imgur.com/Tj88tbv.jpg)
-
 It's still cheaper to order 10 reversible PCBs than 5 paired ones:
 
 ![](https://i.imgur.com/95nBuWA.png)
+
+You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
+
+![](https://i.imgur.com/Tj88tbv.jpg)
 
 * [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
 
