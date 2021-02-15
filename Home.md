@@ -136,7 +136,7 @@ It's implied that countersink screws are the same length as non-countersink scre
 
 * **Use 1.5mm plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
-* **Don't use 6mm standoffs for 1.5mm plate because they are too short!**
+* **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
 ## PCB Manufacturers and laser cutting services
 
