@@ -36,7 +36,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Firmware
 
-Precompiled binaries, RGB shortcuts and specific keys locations are in the QMK firmware wiki:
+Precompiled binaries, RGB shortcuts and key placement are in the QMK firmware wiki:
 * https://github.com/joric/qmk/wiki/jorne (wired, uses Pro Micro)
 * https://github.com/joric/qmk/wiki/jorne_ble (wireless, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
 
