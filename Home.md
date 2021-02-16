@@ -117,6 +117,18 @@ There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000
 
 ![](https://i.imgur.com/yfSMmsQ.jpg)
 
+Large 5050 LEDs (ambient WS2812 for V3):
+
+![](https://i.imgur.com/5BnLvYh.png)
+
+Reverse mount LEDs (per-key SK6812MINI-E for v3)
+
+![](https://i.imgur.com/urkBRZl.png)
+
+You can try soldering 3535 LEDs as V3 ambient with solder bridges but it won't be pretty:
+
+![](https://i.imgur.com/EscoNd4.png)
+
 ### Optional (standoffs and screws)
 
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm or 6mm - 10 pcs, 10mm - 4 pcs), same seller
