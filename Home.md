@@ -1,5 +1,3 @@
-Welcome to the Jorne keyboard hardware wiki!
-
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
 Read [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) and [Jorne_BLE firmware](https://github.com/joric/qmk/wiki/jorne_ble) article about the wireless version.
