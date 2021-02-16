@@ -5,7 +5,7 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
 ## TL;DR
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to JLCPCB here: https://cart.jlcpcb.com/quote (select 5 pcs, black mask, do not change anything else). Pay 14 bucks. Read this wiki for two weeks. Get your PCBs in the mail.
 
-If you break extras off you get 100% original Corne and could buy cases from [littlekeyboards](https://www.littlekeyboards.com/collections/corne-cases), [keyhive](https://keyhive.xyz/shop) or [beekeeb](https://shop.beekeeb.com).
+If you break extras off you get 100% original Corne and could use cases from [littlekeyboards](https://www.littlekeyboards.com/collections/corne-cases), [keyhive](https://keyhive.xyz/shop) or [beekeeb](https://shop.beekeeb.com).
 
 **Contents**
 - [Disclaimer](#disclaimer)
