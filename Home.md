@@ -125,7 +125,7 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 
 ![](https://i.imgur.com/urkBRZl.png)
 
-Note sk6812mini are incompatible with reverse mount sk6812mini-e. You may try planar 3535 LEDs for 5050 footprints but it won't be pretty:
+Note sk6812mini are incompatible with reverse mount sk6812mini-e. You may try sk6812mini to replace WS2812B but it won't be pretty, need solder bridges on all sides (bottom footrpint, without the cutout in the middle):
 
 ![](https://i.imgur.com/EscoNd4.png)
 
