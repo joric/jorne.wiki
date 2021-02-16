@@ -115,7 +115,7 @@ There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000
 
 Note sk6812mini are incompatible both with reverse mount sk6812mini-e and SMD ws2812b so you can't use sk6812mini (no E) on V3 at all.
 
-![](https://i.imgur.com/yfSMmsQ.jpg)
+![](https://i.imgur.com/I8zzeaQ.png)
 
 Large 5050 LEDs (ambient WS2812B for V3):
 
