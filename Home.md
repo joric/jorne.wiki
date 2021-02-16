@@ -123,7 +123,6 @@ Note sk6812mini are incompatible both with reverse mount sk6812mini-e and SMD ws
 
 Large 5050 LEDs (ambient WS2812B for V3):
 
-![](https://i.imgur.com/gWiasPP.png)
 ![](https://i.imgur.com/5BnLvYh.png)
 
 Reverse mount LEDs (per-key SK6812MINI-E for v3)
