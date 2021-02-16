@@ -117,7 +117,7 @@ There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000
 
 ![](https://i.imgur.com/yfSMmsQ.jpg)
 
-Large 5050 LEDs (ambient WS2812 for V3):
+Large 5050 LEDs (ambient WS2812B for V3):
 
 ![](https://i.imgur.com/5BnLvYh.png)
 
@@ -125,7 +125,7 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 
 ![](https://i.imgur.com/urkBRZl.png)
 
-You may try 3535 LEDs as V3 ambient with solder bridges but it won't be pretty, and reverse mounts are incompatible:
+Note sk6812mini are incompatible with reverse mount sk6812mini-e. You may try planar 3535 LEDs for 5050 footprints but it won't be pretty:
 
 ![](https://i.imgur.com/EscoNd4.png)
 
