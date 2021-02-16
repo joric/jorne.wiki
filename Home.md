@@ -1,8 +1,8 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-Read [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) and [Jorne_BLE firmware](https://github.com/joric/qmk/wiki/jorne_ble) article about the wireless version.
-
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
+
+Read [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) and [Jorne_BLE firmware](https://github.com/joric/qmk/wiki/jorne_ble) article about the wireless version.
 
 ## TL;DR
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to JLCPCB here: https://cart.jlcpcb.com/quote (select 5 pcs, black mask, do not change anything else). Pay 14 bucks. Read this wiki for two weeks. Get your PCBs in the mail.
