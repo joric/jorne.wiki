@@ -115,6 +115,8 @@ Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
 
 There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on Jorne 2.x. You WILL however need them for [Jorne V3](https://github.com/joric/jorne/tree/jorne/corne-cherry/pcb_v3) (the version with two non-symmetrical PCBs laid out on a single sheet). Also Jorne V3 needs large planar 2812B LEDs for backlighting.
 
+Note sk6812mini are incompatible both with reverse mount sk6812mini-e and SMD ws2812b so you can't use sk6812mini (no E) on V3 at all.
+
 ![](https://i.imgur.com/yfSMmsQ.jpg)
 
 Large 5050 LEDs (ambient WS2812B for V3):
@@ -125,8 +127,6 @@ Large 5050 LEDs (ambient WS2812B for V3):
 Reverse mount LEDs (per-key SK6812MINI-E for v3)
 
 ![](https://i.imgur.com/urkBRZl.png)
-
-Note sk6812mini are incompatible both with reverse mount sk6812mini-e and SMD ws2812b so you can't use sk6812mini (no E) on V3 at all.
 
 ### Optional (standoffs and screws)
 
