@@ -125,7 +125,7 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 
 ![](https://i.imgur.com/urkBRZl.png)
 
-You can try soldering 3535 LEDs as V3 ambient with solder bridges but it won't be pretty:
+You may try 3535 LEDs as V3 ambient with solder bridges but it won't be pretty, and reverse mounts are incompatible:
 
 ![](https://i.imgur.com/EscoNd4.png)
 
