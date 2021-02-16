@@ -1,6 +1,4 @@
-Welcome to the Jorne keyboard hardware wiki!
-
-Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about the wireless controller I'm currently woring on.
+Welcome to the Jorne keyboard wiki! Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about my wireless controller.
 
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
