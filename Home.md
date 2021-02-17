@@ -28,13 +28,13 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
   * [Optional (RGB LEDs)](#optional-rgb-leds)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
 - [PCB Manufacturers and laser cutting services](#pcb-manufacturers-and-laser-cutting-services)
-  * [JLCPCB.com](#jlcpcbcom)
+  * [JLCPCB](#jlcpcbcom)
   * [Elecrow](#elecrow)
   * [AllPCB](#allpcb)
-  * [GDCTECH Store at Aliexpress](#gdctech-store-at-aliexpress)
+  * [GDCTECH](#gdctech)
   * [Ponoko](#ponoko)
   * [Laserboost](#laserboost)
-  * [Bestcreating store at Aliexpress](#bestcreating-store-at-aliexpress)
+  * [Bestcreating](#bestcreating)
 - [3D Printing](#3d-printing)
 - [References](#references)
 
@@ -155,7 +155,7 @@ It's implied that countersink screws are the same length as non-countersink scre
 
 ## PCB Manufacturers and laser cutting services
 
-### JLCPCB.com
+### JLCPCB
 
 * https://jlcpcb.com
 
@@ -252,7 +252,7 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
-### GDCTECH Store at Aliexpress
+### GDCTECH
 
 * https://www.aliexpress.com/item/32966756953.html
 
@@ -275,7 +275,7 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 
 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
 
-### Bestcreating store at Aliexpress
+### Bestcreating
 
 * https://www.aliexpress.com/item/33058198443.html
 
