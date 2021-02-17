@@ -187,11 +187,11 @@ It's still cheaper to order 10 reversible PCBs than 5 paired ones:
 
 ![](https://i.imgur.com/95nBuWA.png)
 
+#### FR4 plates
+
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
 
 ![](https://i.imgur.com/Tj88tbv.jpg)
-
-* [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
 
 **WARNING. As of 14 May 2020, JLCPCB occasionally fails audit on FR4 top plates** _("Hi Sir , please kindly note the space between with slot need 3mm at least , thanks")_. They complain about these connections:
 
@@ -200,6 +200,8 @@ You can also order FR4 top and bottom plates in the same order, it's probably th
 Note if you cancel the order you lose the shipping coupons **"So sorry to bother you, if the coupon was canceled, we can't refund it"**.
 
 To fix that, they is suggesting attaching a note **"please process my order with the connection less than 3mm, i will not make the complaint if there are any problem after it finish"** in the PCB ordering form before putting it into the basket. I just asked them to proceed by email and it worked but it's better to attach the note beforehand.
+
+* [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-top-plate.png)
 
