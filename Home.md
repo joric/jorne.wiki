@@ -201,6 +201,22 @@ You can also order FR4 top and bottom plates in the same order, it's probably th
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-bottom-plate.png)
 
+#### Plated cutouts
+
+You can modify the plate to make plated cutouts for switches, if you use oval slots.
+
+* https://github.com/Uselessful/kukozhpad/blob/master/case/hybrid_plate.kicad_pcb
+
+![](https://i.imgur.com/tcnPELC.png)
+
+Plated cutouts are much more scratch resistant and generally nicer.
+
+![](https://i.imgur.com/hAyWjqU.png)
+
+It's been confirmed a few times that it works with JLCPCB. Example board:
+
+![](https://i.imgur.com/k9D6qiE.jpg)
+
 ### Elecrow
 
 * https://www.elecrow.com
