@@ -28,7 +28,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
   * [Optional (RGB LEDs)](#optional-rgb-leds)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
 - [PCB Manufacturers and laser cutting services](#pcb-manufacturers-and-laser-cutting-services)
-  * [JLCPCB](#jlcpcbcom)
+  * [JLCPCB](#jlcpcb)
   * [Elecrow](#elecrow)
   * [AllPCB](#allpcb)
   * [GDCTECH](#gdctech)
