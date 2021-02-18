@@ -199,7 +199,7 @@ You can also order FR4 top and bottom plates in the same order, it's probably th
 
 Note if you cancel the order you lose the shipping coupons **"So sorry to bother you, if the coupon was canceled, we can't refund it"**.
 
-To fix that, they is suggesting attaching a note **"please process my order with the connection less than 3mm, i will not make the complaint if there are any problem after it finish"** in the PCB ordering form before putting it into the basket. I just asked them to proceed by email and it worked but it's better to attach the note beforehand.
+To fix that, they suggest attaching a note **"please process my order with the connection less than 3mm, i will not make the complaint if there are any problem after it finish"** in the PCB ordering form before putting it into the basket. I just asked them to proceed by email and it worked but it's better to attach the note beforehand.
 
 * [jorne-top-plate-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-top-plate-gerbers.zip)
 
