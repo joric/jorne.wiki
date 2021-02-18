@@ -305,6 +305,20 @@ I also forked the tilted case for Crkbd. You may download beta version here:
 
 ![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
 
+There are also good Corne cases that you can use if you break off extra keys, namely:
+
+Tall IMK-like corne case with integrated plate by Lenbok:
+
+* https://github.com/Lenbok/scad-keyboard-cases/tree/master/crkbd
+
+![](https://i.imgur.com/z279Kfy.jpg)
+
+Crkbd case with standoffs by hatzelencio:
+
+* https://www.thingiverse.com/thing:4759449
+
+![](https://i.imgur.com/qXu77sb.jpg)
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
