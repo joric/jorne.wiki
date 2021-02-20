@@ -321,7 +321,7 @@ Crkbd case with standoffs by hatzelencio:
 ![](https://i.imgur.com/qXu77sb.jpg)
 ## Alternative layouts
 
-There's super cool layout for corne keyboard by Absolute Watchman, you can use it for the original Corne:
+There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne:
 
 * [keymap.c](https://gist.github.com/joric/251524a1ef0abf5927dc9cf700ef33e4)
 * [jian_via_new.json](https://gist.github.com/joric/43001d39819a268c37f54a228f9d7199)
