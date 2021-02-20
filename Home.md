@@ -36,6 +36,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
   * [Laserboost](#laserboost)
   * [Bestcreating](#bestcreating)
 - [3D Printing](#3d-printing)
+- [Alternative layouts](#alternative-layouts)
 - [References](#references)
 
 
@@ -318,6 +319,16 @@ Crkbd case with standoffs by hatzelencio:
 * https://www.thingiverse.com/thing:4759449
 
 ![](https://i.imgur.com/qXu77sb.jpg)
+## Alternative layouts
+
+There's super cool layout for corne keyboard by @buckwheatgrain, you can use it for the original Corne:
+
+* [keymap.c](https://gist.github.com/joric/251524a1ef0abf5927dc9cf700ef33e4)
+* [jian_via_new.json](https://gist.github.com/joric/43001d39819a268c37f54a228f9d7199)
+
+![](https://i.imgur.com/lEEkaxx.png)
+
+![](https://i.imgur.com/at7OnUK.png)
 
 ## References
 
