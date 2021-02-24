@@ -306,6 +306,14 @@ I also forked the tilted case for Crkbd. You may download beta version here:
 
 ![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
 
+There's also Jorne split keyboard thick plate by kabbi (February 12, 2021):
+
+* https://www.thingiverse.com/thing:4759948
+
+plate|bottom
+---|---
+![](https://cdn.thingiverse.com/assets/53/d9/5d/fb/6a/featured_preview_cherryplate.png) | ![](https://cdn.thingiverse.com/assets/92/aa/a3/e2/ff/featured_preview_backplate.png)
+
 There are also good Corne cases that you can use if you break off extra keys, namely:
 
 Tall IMK-like corne case with integrated plate by Lenbok:
