@@ -218,7 +218,7 @@ You can modify the plate to make plated cutouts for switches, if you use oval sl
 
 ![](https://i.imgur.com/tcnPELC.png)
 
-Plated cutouts are much more scratch resistant and generally nicer.
+Plated cutouts are much more durable than exposed FR4 and look nicer.
 
 ![](https://i.imgur.com/hAyWjqU.png)
 
