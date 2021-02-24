@@ -306,7 +306,7 @@ I also forked the tilted case for Crkbd. You may download beta version here:
 
 ![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
 
-There's also Jorne split keyboard thick plate by kabbi (February 12, 2021):
+There are also Jorne plate and backplates by kabbi (February 12, 2021):
 
 * https://www.thingiverse.com/thing:4759948
 
