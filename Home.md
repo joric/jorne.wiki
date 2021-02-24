@@ -212,17 +212,17 @@ To fix that, they suggest attaching a note **"please process my order with the c
 
 #### Plated cutouts
 
-You can modify the plate to make plated cutouts for switches, if you use oval slots.
+You can modify the plate to make plated cutouts for switches using JLCPCB, if you convert them to oval slots.
 
 * https://github.com/Uselessful/kukozhpad/blob/master/case/hybrid_plate.kicad_pcb
 
 ![](https://i.imgur.com/tcnPELC.png)
 
-Plated cutouts are much more durable than exposed FR4 and look nicer.
+Plated cutouts are much more durable than exposed FR4 and generally look nicer.
 
 ![](https://i.imgur.com/hAyWjqU.png)
 
-It's been confirmed a few times that it works with JLCPCB. Example board:
+It's been confirmed a few times that it works with JLCPCB. You'd still have to break off the tabs though.
 
 ![](https://i.imgur.com/k9D6qiE.jpg)
 
