@@ -66,7 +66,7 @@ _First of all, the springs - springs used in such designs aren't readily availab
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (pro micro)
 
-### Hardware
+### Schematic
 
 Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though:
 
