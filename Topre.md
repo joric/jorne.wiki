@@ -1,11 +1,5 @@
 ## Corne ECWL
 
-Foostan-made Topre Crkbd
-
-![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/2371017/b3a830f6-bd7b-44a5-8d6f-64752af68114_base_resized.jpg)
-
-### Parts
-
 See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard
 
 Here's the list:
@@ -17,6 +11,8 @@ Here's the list:
 * Springs (not sure they ship internationally): https://btoshop.jp/2020/09/25/adelcps
 
 You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl
+
+![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/2371017/b3a830f6-bd7b-44a5-8d6f-64752af68114_base_resized.jpg)
 
 ### Documentation
 
