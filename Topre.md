@@ -1,6 +1,18 @@
 ## Corne ECWL
 
-Foostan made Topre version, you can buy it here:
+See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard
+
+Here's the list:
+
+* Corne ECWL: https://nogikes.booth.pm/items/2371017
+* Pro Micro (or BLE Micro Pro if you want to try the Bluetooth option)
+* NIZ EC Switches: https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
+* Silicon Domes: https://www.nizkeyboard.com/collections/ornaments/products/ec-silicone-domes-35g-45g-55g
+* Springs (not sure they ship internationally): https://btoshop.jp/2020/09/25/adelcps
+
+You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl
+
+### Shop
 
 * https://nogikes.booth.pm/items/2371017
 
