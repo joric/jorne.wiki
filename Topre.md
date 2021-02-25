@@ -4,7 +4,7 @@ See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electr
 
 Here's the list:
 
-* Corne ECWL: https://nogikes.booth.pm/items/2371017
+* Corne ECWL (PCB is closed source): https://nogikes.booth.pm/items/2371017
 * Pro Micro (or BLE Micro Pro if you want to try the Bluetooth option)
 * NIZ EC Switches: https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
 * Silicon Domes: https://www.nizkeyboard.com/collections/ornaments/products/ec-silicone-domes-35g-45g-55g
@@ -15,8 +15,6 @@ You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/t
 ### Shop
 
 * https://nogikes.booth.pm/items/2371017
-
-Gerbers are apparently closed source.
 
 ![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/2371017/b3a830f6-bd7b-44a5-8d6f-64752af68114_base_resized.jpg)
 
