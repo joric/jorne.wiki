@@ -40,9 +40,7 @@ NIZ | BTO
 
 _I would recommend the NIZ. The BTO switches have a large gap between the switch cover and the stem, making them very difficult to type, much more so than the switches on Gatetron’s cheapest model._
 
-
-
-#### Springs
+### Springs
 
 A lot of issues with parts, you can buy NIZ switches here but no springs
 
