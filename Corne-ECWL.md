@@ -8,6 +8,10 @@ Foostan made Topre version
 
 * https://github.com/sekigon-gonnoc/CorneECWL
 
+![](https://github.com/sekigon-gonnoc/CorneECWL/raw/main/img/img3.JPG)
+
+![](https://github.com/sekigon-gonnoc/CorneECWL/raw/main/img/img2.JPG)
+
 ### Documentation
 
 * https://nogikes.booth.pm/items/2373281
@@ -22,6 +26,19 @@ Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer t
 
 ![](https://i.imgur.com/MstSAbo.png)
 
+#### Springs
 
+A lot of issues with parts, you can buy NIZ switches here but no springs
 
+* https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
+
+Japanese source:
+
+* https://btoshop.jp/2020/09/25/adelcps
+
+Author of Conundrum writes (November 2018):
+
+_First of all, the springs - springs used in such designs aren't readily available, so they had to be designed and manufactured for this specific use case. I have already received some prototypes from the factory and - while they were a bit too stiff, something I have addressed in the 2nd revision - they did work correctly with "major brand's" electro-capacitive keyboard PCB. 2nd prototype batch is on the way._
+
+* https://geekhack.org/index.php?topic=97975.0
 
