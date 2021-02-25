@@ -54,3 +54,6 @@ _First of all, the springs - springs used in such designs aren't readily availab
 
 * https://geekhack.org/index.php?topic=97975.0
 
+## References
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard/
