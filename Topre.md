@@ -1,6 +1,6 @@
 ## Corne ECWL
 
-Topre-based Сrkbd clone entirely made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan). (ECWL = Electro Capacitive + WireLess.)
+Topre-based Сrkbd clone entirely made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan). (ECWL = Electro Capacitive + WireLess)
 
 See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard
 
