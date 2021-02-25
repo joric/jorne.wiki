@@ -18,6 +18,12 @@ Foostan made Topre version
 
 * https://nogikes.booth.pm/items/2373281
 
+I uploaded files here so you don't need to create an account:
+
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-book.pdf
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
+
 ### Firmware
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (pro micro)
