@@ -22,7 +22,7 @@ See https://aficionerds.com/en/blog/20210205_crkbd_ec/
 
 NIZ | BTO
 ---|---
-![](https://aficionerds.com/images/blog/20210205_crkbd_niz.jpeg) | ![](https://aficionerds.com/images/blog/20210205_crkbd_bto.jpeg)
+![](https://i.imgur.com/KZEYs1l.png) | ![](https://i.imgur.com/o5LSW7y.jpg)
 
 _I would recommend the NIZ. The BTO switches have a large gap between the switch cover and the stem, making them very difficult to type, much more so than the switches on Gatetron’s cheapest model._
 
