@@ -26,6 +26,10 @@ I uploaded files here so you don't need to create an account:
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
+There's no kicad source but there are hires drawings of the PCB:
+
+![](https://i.imgur.com/n9kcvWI.png)
+
 ### Build guide
 
 * https://github.com/sekigon-gonnoc/CorneECWL
