@@ -32,9 +32,11 @@ A lot of issues with parts, you can buy NIZ switches here but no springs
 
 * https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
 
-Japanese source:
+Japanese shops apparently sells complete switches:
 
 * https://btoshop.jp/2020/09/25/adelcps
+
+![](https://btoshop.jp/wp-content/uploads/sites/3/2020/09/DSC_00042-e1601011002338.jpg)
 
 Author of Conundrum writes (November 2018):
 
