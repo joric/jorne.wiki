@@ -12,6 +12,17 @@ Here's the list:
 
 You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl
 
+There's documentation in PDF that's pretty detailed you can replicate the keyboard pretty easily:
+
+* https://nogikes.booth.pm/items/2373281
+
+I uploaded files here so you don't need to create an account:
+
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-book.pdf
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
+
+
 ### Shop
 
 * https://nogikes.booth.pm/items/2371017
@@ -25,16 +36,6 @@ You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/t
 ![](https://github.com/sekigon-gonnoc/CorneECWL/raw/main/img/img3.JPG)
 
 ![](https://github.com/sekigon-gonnoc/CorneECWL/raw/main/img/img2.JPG)
-
-### Documentation
-
-* https://nogikes.booth.pm/items/2373281
-
-I uploaded files here so you don't need to create an account:
-
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-book.pdf
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
 ### Firmware
 
