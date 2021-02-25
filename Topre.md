@@ -28,7 +28,7 @@ I uploaded files here so you don't need to create an account:
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
-There's no kicad source but there are high-res drawings of the PCB so you can replicate it in like 15 minutes.
+There's no kicad source but there is schematic and high-res drawings of the PCB so you can replicate it in like 15 minutes.
 
 ### Switches
 
