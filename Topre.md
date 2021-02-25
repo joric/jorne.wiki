@@ -50,8 +50,8 @@ _First of all, the springs - springs used in such designs aren't readily availab
 
 ### Firmware
 
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (pro micro)
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl (BLE Micro Pro)
 
 ### Schematic
 
