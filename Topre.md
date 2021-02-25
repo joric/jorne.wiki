@@ -1,5 +1,7 @@
 ## Corne ECWL
 
+Capacitive Сrkbd clone made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan).
+
 See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard
 
 Here's the list:
