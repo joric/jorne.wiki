@@ -70,8 +70,9 @@ _First of all, the springs - springs used in such designs aren't readily availab
 
 Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though:
 
-![](https://i.imgur.com/MstSAbo.png)
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
+![](https://i.imgur.com/a6cLRNu.png)
 
 ## References
 
