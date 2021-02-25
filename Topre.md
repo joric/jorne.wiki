@@ -40,6 +40,22 @@ NIZ | BTO
 
 _I would recommend the NIZ. The BTO switches have a large gap between the switch cover and the stem, making them very difficult to type, much more so than the switches on Gatetron’s cheapest model._
 
+
+
+#### Springs
+
+A lot of issues with parts, you can buy NIZ switches here but no springs
+
+* https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
+
+Japanese shops apparently sells complete switches:
+
+* https://btoshop.jp/2020/09/25/adelcps
+
+Author of Conundrum (November 2018, see https://geekhack.org/index.php?topic=97975.0):
+
+_First of all, the springs - springs used in such designs aren't readily available, so they had to be designed and manufactured for this specific use case. I have already received some prototypes from the factory and - while they were a bit too stiff, something I have addressed in the 2nd revision - they did work correctly with "major brand's" electro-capacitive keyboard PCB. 2nd prototype batch is on the way._
+
 ### Build guide
 
 * https://github.com/sekigon-gonnoc/CorneECWL
@@ -58,23 +74,6 @@ Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer t
 
 ![](https://i.imgur.com/MstSAbo.png)
 
-#### Springs
-
-A lot of issues with parts, you can buy NIZ switches here but no springs
-
-* https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
-
-Japanese shops apparently sells complete switches:
-
-* https://btoshop.jp/2020/09/25/adelcps
-
-![](https://btoshop.jp/wp-content/uploads/sites/3/2020/09/DSC_00042-e1601011002338.jpg)
-
-Author of Conundrum writes (November 2018):
-
-_First of all, the springs - springs used in such designs aren't readily available, so they had to be designed and manufactured for this specific use case. I have already received some prototypes from the factory and - while they were a bit too stiff, something I have addressed in the 2nd revision - they did work correctly with "major brand's" electro-capacitive keyboard PCB. 2nd prototype batch is on the way._
-
-* https://geekhack.org/index.php?topic=97975.0
 
 ## References
 
