@@ -30,9 +30,17 @@ I uploaded files here so you don't need to create an account:
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
-There's no kicad source but there are hires drawings of the PCB:
+There's no kicad source but there are high-res drawings of the PCB:
 
-![](https://i.imgur.com/n9kcvWI.png)
+### Switches
+
+See https://aficionerds.com/en/blog/20210205_crkbd_ec/
+
+NIZ | BTO
+---|---
+![](https://aficionerds.com/images/blog/20210205_crkbd_niz.jpeg) | ![](https://aficionerds.com/images/blog/20210205_crkbd_bto.jpeg)
+
+_I would recommend the NIZ. The BTO switches have a large gap between the switch cover and the stem, making them very difficult to type, much more so than the switches on Gatetron’s cheapest model._
 
 ### Build guide
 
