@@ -16,20 +16,6 @@ You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/t
 
 ![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/2371017/b3a830f6-bd7b-44a5-8d6f-64752af68114_base_resized.jpg)
 
-### Documentation
-
-There's documentation in PDF that's pretty detailed you can replicate the keyboard pretty easily:
-
-* https://nogikes.booth.pm/items/2373281
-
-I uploaded files here so you don't need to create an account:
-
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-book.pdf
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
-
-There's no kicad source but there is schematic and high-res drawings of the PCB so you can replicate it in like 15 minutes.
-
 ### Switches
 
 See https://aficionerds.com/en/blog/20210205_crkbd_ec/
@@ -68,11 +54,27 @@ _First of all, the springs - springs used in such designs aren't readily availab
 
 ### Schematic
 
+There's documentation in PDF that's pretty detailed you can replicate the keyboard pretty easily:
+
+* https://nogikes.booth.pm/items/2373281
+
+I uploaded files here so you don't need to create an account:
+
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-book.pdf
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
+
 Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though:
 
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
 ![](https://i.imgur.com/a6cLRNu.png)
+
+There's no kicad source but there is schematic and high-res drawings of the PCB so you can replicate it in like 15 minutes.
+
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
+
+![](https://i.imgur.com/n9kcvWI.png)
 
 ## References
 
