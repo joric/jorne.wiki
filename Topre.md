@@ -1,6 +1,8 @@
 ## Corne ECWL
 
-Capacitive Сrkbd clone made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan).
+Topre-based Сrkbd clone made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan).
+
+(ECWL = Electro Capacitive + WireLess)
 
 See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard
 
@@ -71,3 +73,4 @@ _First of all, the springs - springs used in such designs aren't readily availab
 ## References
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard/
+* https://aficionerds.com/en/blog/20210205_crkbd_ec/
