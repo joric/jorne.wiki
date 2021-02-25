@@ -1,5 +1,11 @@
 ## Corne ECWL
 
+Foostan-made Topre Crkbd
+
+![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/2371017/b3a830f6-bd7b-44a5-8d6f-64752af68114_base_resized.jpg)
+
+### Parts
+
 See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard
 
 Here's the list:
@@ -12,6 +18,8 @@ Here's the list:
 
 You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl
 
+### Documentation
+
 There's documentation in PDF that's pretty detailed you can replicate the keyboard pretty easily:
 
 * https://nogikes.booth.pm/items/2373281
@@ -21,13 +29,6 @@ I uploaded files here so you don't need to create an account:
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-book.pdf
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
-
-
-### Shop
-
-* https://nogikes.booth.pm/items/2371017
-
-![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/2371017/b3a830f6-bd7b-44a5-8d6f-64752af68114_base_resized.jpg)
 
 ### Build guide
 
