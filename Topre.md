@@ -1,8 +1,10 @@
 ## Corne ECWL
 
-Foostan made Topre version
+Foostan made Topre version, you can buy it here:
 
 * https://nogikes.booth.pm/items/2371017
+
+Gerbers are apparently closed source.
 
 ![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/2371017/b3a830f6-bd7b-44a5-8d6f-64752af68114_base_resized.jpg)
 
