@@ -1,6 +1,6 @@
 ## Corne ECWL
 
-Topre-based Сrkbd clone made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan).
+Topre-based Сrkbd clone entirely made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan).
 
 (ECWL = Electro Capacitive + WireLess)
 
