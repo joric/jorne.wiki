@@ -326,7 +326,10 @@ Crkbd case with standoffs by hatzelencio:
 
 * https://www.thingiverse.com/thing:4759449
 
-![](https://i.imgur.com/qXu77sb.jpg)
+thingiverse | blender
+---|---
+![](https://cdn.thingiverse.com/assets/3d/de/70/4a/c3/featured_preview_crkbd_case_right_with_standoffs.png)|![](https://i.imgur.com/qXu77sb.jpg)
+
 ## Alternative layouts
 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne:
