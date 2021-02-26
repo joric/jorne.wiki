@@ -185,4 +185,5 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
 * https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
-* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
+* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpad
+* https://www.instructables.com/Make-a-ThinkPad-keyboard-USB-adapter-with-Arduino
