@@ -53,7 +53,7 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 
 ## Video
 
-[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+[![](http://img.youtube.com/vi/OTuLZwuB_zU/hqdefault.jpg)](https://youtu.be/OTuLZwuB_zU)
 
 ## Archive
 
