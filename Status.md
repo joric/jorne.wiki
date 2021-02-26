@@ -1,5 +1,5 @@
 ## Build log
-* 2020-06-06 Got 10 white Jorne plates from JLCPCB (better put a [2mm disclaimer](https://github.com/joric/jorne/wiki#jlcpcbcom) before ordering)
+* 2020-06-06 Got 10 white Jorne plates from JLCPCB (better put a [disclaimer](https://github.com/joric/jorne/wiki#jlcpcb) before ordering)
 * 2019-12-28 Got 2 Jorne (non-tented) cases from Elecrow, black translucent 3mm acrylic
 * 2019-12-21 Got 5 Jorne Classic from JLCPCB, [differs](https://i.imgur.com/0zb35ux.jpg) from September (glossier/smudgier).
 * 2019-12-04 Acrylic shipped from Elecrow, photo evidence sent, tracking number created.
