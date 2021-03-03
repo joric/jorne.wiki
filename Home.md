@@ -180,11 +180,11 @@ Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask for extra money: "The
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-3.0.png)
 
-You may select panel by customer, 2 designs so you will be charged extra $4 automatically without emailing back and forth:
+You may select panel by customer, 2 designs so you will be charged extra $4 automatically without emailing back and forth (1 March 2021):
 
 ![](https://i.imgur.com/am01i5A.png)
 
-It's still cheaper to order 10 reversible PCBs than 5 paired ones:
+It's cheaper to order 10 reversible PCBs than 5 paired ones (1 March 2021):
 
 ![](https://i.imgur.com/95nBuWA.png)
 
