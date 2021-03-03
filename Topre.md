@@ -30,7 +30,7 @@ _I would recommend the NIZ. The BTO switches have a large gap between the switch
 
 A lot of issues with parts, you can buy NIZ switches here but no springs
 
-* https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
+* https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch ($40 for 100 pcs)
 
 Japanese shops apparently sells complete switches:
 
