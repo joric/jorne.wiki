@@ -20,11 +20,11 @@ You can find the firmware here: https://github.com/sekigon-gonnoc/qmk_firmware/t
 
 See https://aficionerds.com/en/blog/20210205_crkbd_ec/
 
+_I would recommend the NIZ. The BTO switches have a large gap between the switch cover and the stem, making them very difficult to type, much more so than the switches on Gatetron’s cheapest model._
+
 NIZ | BTO
 ---|---
 ![](https://i.imgur.com/KZEYs1l.jpg) | ![](https://i.imgur.com/o5LSW7y.jpg)
-
-_I would recommend the NIZ. The BTO switches have a large gap between the switch cover and the stem, making them very difficult to type, much more so than the switches on Gatetron’s cheapest model._
 
 ### Springs
 
