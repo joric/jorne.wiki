@@ -62,9 +62,9 @@ I uploaded files here so you don't need to create an account:
 
 Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though.
 
-It uses 74HC4051 multiplexer and LTC6255 operational amplifier, that's all (!)
+Components are 74HC4051 multiplexer and LTC6255 operational amplifier, that's about all (!)
 
-The controller either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source and available here:
+Controller is either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source and available here:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
 * https://github.com/joric/qmk_firmware/tree/dev/crkbd_ecwl (my copy, just in case)
