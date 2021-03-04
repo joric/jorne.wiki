@@ -69,7 +69,9 @@ Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer t
 
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
-![](https://i.imgur.com/a6cLRNu.png)
+It uses 74HC4051 multiplexer and LTC6255 operational amplifier, that's all (!)
+
+![schematic](https://i.imgur.com/Z4VUR3p.jpg)
 
 There's no kicad source but there is schematic and high-res drawings of the PCB so you can replicate it in like 15 minutes.
 
