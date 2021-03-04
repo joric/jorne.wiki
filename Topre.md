@@ -69,6 +69,7 @@ It uses 74HC4051 multiplexer and LTC6255 operational amplifier, that's all (!)
 It uses either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source and available here:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
+* https://github.com/joric/qmk_firmware/tree/dev/crkbd_ecwl (my copy, just in case)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl (BLE Micro Pro)
 
 ![schematic](https://i.imgur.com/Z4VUR3p.jpg)
