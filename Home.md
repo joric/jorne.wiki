@@ -310,7 +310,7 @@ There are also Jorne plate and backplates by kabbi (February 12, 2021):
 
 * https://www.thingiverse.com/thing:4759948
 
-plate|bottom
+plate|backplate
 ---|---
 ![](https://cdn.thingiverse.com/assets/53/d9/5d/fb/6a/featured_preview_cherryplate.png) | ![](https://cdn.thingiverse.com/assets/92/aa/a3/e2/ff/featured_preview_backplate.png)
 
