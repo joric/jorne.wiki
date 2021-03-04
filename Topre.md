@@ -60,13 +60,11 @@ I uploaded files here so you don't need to create an account:
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
-Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though:
-
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
+Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though.
 
 It uses 74HC4051 multiplexer and LTC6255 operational amplifier, that's all (!)
 
-It uses either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source and available here:
+The controller either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source and available here:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
 * https://github.com/joric/qmk_firmware/tree/dev/crkbd_ecwl (my copy, just in case)
@@ -76,7 +74,8 @@ It uses either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source
 
 There's no kicad source but there is schematic and high-res drawings of the PCB so you can replicate it in like 15 minutes.
 
-* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf (schematic)
+* https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf (PCBs)
 
 ![](https://i.imgur.com/n9kcvWI.png)
 
