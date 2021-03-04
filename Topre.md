@@ -48,11 +48,6 @@ _First of all, the springs - springs used in such designs aren't readily availab
 
 ![](https://github.com/sekigon-gonnoc/CorneECWL/raw/main/img/img2.JPG)
 
-### Firmware
-
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl (BLE Micro Pro)
-
 ### Schematic
 
 There's documentation in PDF that's pretty detailed you can replicate the keyboard pretty easily:
@@ -70,6 +65,11 @@ Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer t
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-sch.pdf
 
 It uses 74HC4051 multiplexer and LTC6255 operational amplifier, that's all (!)
+
+It uses either a regular Pro Micro (!) or BLE Micro Pro. Firmware is available here:
+
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl (BLE Micro Pro)
 
 ![schematic](https://i.imgur.com/Z4VUR3p.jpg)
 
