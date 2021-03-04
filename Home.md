@@ -109,7 +109,7 @@ Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/c
 * [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) Reverse-mount LEDs for switches, need 44 (Jorne V3 only)
 * [WS2812B](https://www.aliexpress.com/item/32623583544.html) large 5mm LEDs for ambient, need 12 (Jorne V3 only)
 
-LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key (this is V2 only):
+LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key, LED mapping:
 
 [![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
 
