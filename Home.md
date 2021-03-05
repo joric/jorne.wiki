@@ -343,8 +343,6 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ![](https://i.imgur.com/lEEkaxx.png)
 
-![](https://i.imgur.com/at7OnUK.png)
-
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
