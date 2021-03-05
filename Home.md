@@ -335,7 +335,7 @@ thingiverse | blender
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne:
 
 
-* http://www.keyboard-layout-editor.com/#/gists/ac3aeb8844fee4f92e167979eb98936a (v3)
+* http://www.keyboard-layout-editor.com/#/gists/ac3aeb8844fee4f92e167979eb98936a (v2 alt)
 * http://www.keyboard-layout-editor.com/#/gists/d5593906579fe6564cd1701fccca1e62 (v2 with numpad)
 * http://www.keyboard-layout-editor.com/#/gists/246772cb72fa2de02354d5cb1add6b2b (v1)
 * [keymap.c](https://gist.github.com/joric/251524a1ef0abf5927dc9cf700ef33e4)
