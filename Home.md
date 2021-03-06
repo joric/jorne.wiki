@@ -326,9 +326,11 @@ Crkbd case with standoffs by hatzelencio:
 
 * https://www.thingiverse.com/thing:4759449
 
-plate | backplate | model
+plate | backplate
 ---|---
-![](https://cdn.thingiverse.com/assets/3d/de/70/4a/c3/featured_preview_crkbd_case_right_with_standoffs.png)|![](https://cdn.thingiverse.com/assets/07/71/f2/be/7f/featured_preview_crkbd_left_buttom_plate.png)|![](https://i.imgur.com/qXu77sb.jpg)
+![](https://cdn.thingiverse.com/assets/3d/de/70/4a/c3/featured_preview_crkbd_case_right_with_standoffs.png)|![](https://cdn.thingiverse.com/assets/07/71/f2/be/7f/featured_preview_crkbd_left_buttom_plate.png)
+
+![](https://i.imgur.com/qXu77sb.jpg)
 
 ## Alternative layouts
 
