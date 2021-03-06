@@ -312,7 +312,7 @@ There are also Jorne plate and backplates by kabbi (February 12, 2021):
 
 plate|backplate
 ---|---
-![](https://cdn.thingiverse.com/assets/53/d9/5d/fb/6a/featured_preview_cherryplate.png) | ![](https://cdn.thingiverse.com/assets/92/aa/a3/e2/ff/featured_preview_backplate.png)
+![](https://cdn.thingiverse.com/assets/53/d9/5d/fb/6a/featured_preview_cherryplate.png) | ![](https://cdn.thingiverse.com/assets/38/a1/2c/f3/05/featured_preview_backplate-nofeet.png)
 
 There are also good Corne cases that you can use if you break off extra keys, namely:
 
