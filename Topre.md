@@ -64,12 +64,6 @@ Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer t
 
 Components are 74HC4051 multiplexer and LTC6255 operational amplifier, that's about all (!)
 
-Controller is either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source and available here:
-
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
-* https://github.com/joric/qmk_firmware/tree/dev/crkbd_ecwl (my copy, just in case)
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl (BLE Micro Pro)
-
 ![schematic](https://i.imgur.com/Z4VUR3p.jpg)
 
 There's no kicad source but there is schematic and high-res drawings of the PCB so you can replicate it in like 15 minutes.
@@ -78,6 +72,15 @@ There's no kicad source but there is schematic and high-res drawings of the PCB 
 * https://github.com/joric/jorne/releases/download/v2.1/corne-ecwl-pcb.pdf (PCBs)
 
 ![](https://i.imgur.com/n9kcvWI.png)
+
+## Firmware
+
+Controller is either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open source and available here:
+
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/crkbd_ecwl (Pro Micro)
+* https://github.com/joric/qmk_firmware/tree/dev/crkbd_ecwl (my copy, just in case)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl (BLE Micro Pro)
+
 
 ## References
 
