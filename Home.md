@@ -376,6 +376,8 @@ As for kailh low profile switches I like reds (yellow ones might be too stiff, b
 
 * https://kprepublic.com/search?type=product&q=low+profile+switches (kprepublic sells them for cheap)
 
+Note that you cannot hotswap choc switches on jorne, choc sockets are incompatible with cherry mx.
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
