@@ -374,6 +374,8 @@ This is where you get the cheapest silents (180 CNY ~ $27 for 200 pcs, I recomme
 
 As for low profile switches I like reds (yellow ones might be too stiff, brown chocs are the worst).
 
+* https://kprepublic.com/products/kailh-low-profile-switch-half-high-ultrathin-rgb-swithes-for-backlit-mechanical-gaming-keyboard-brown-white-blue-red-free-shipping
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
