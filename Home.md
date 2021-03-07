@@ -376,7 +376,7 @@ As for kailh low profile switches I like reds (yellow ones might be too stiff, b
 
 * https://kprepublic.com/search?type=product&q=low+profile+switches (kprepublic sells them for cheap)
 
-Note that you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, go for classic version/soldering.
+Note that you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, go for classic version and soldering.
 
 ## References
 
