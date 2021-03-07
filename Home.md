@@ -349,11 +349,11 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ## Keycaps
 
-I mostly use the cheapest backlit keycaps available, you can buy them in bulks for about $5 a 104-key set:
+I mostly use the cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
 
 * https://aliexpress.ru/item/33015029067.html
 
-If you prefer chocks, you can buy full sets or concave clear keycaps here (flat tops hurt your thumbs):
+If you prefer chocks, you can buy full sets or concave clear keycaps (flat tops hurt your thumbs):
 
 * https://aliexpress.com/item/32979973961.html (clear keycaps, recommended)
 * https://aliexpress.com/item/32915900901.html (full set, backlit, flat top)
