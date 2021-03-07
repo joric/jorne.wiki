@@ -38,6 +38,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [3D Printing](#3d-printing)
 - [Alternative layouts](#alternative-layouts)
 - [Keycaps](#keycaps)
+- [Switches](#switches)
 - [References](#references)
 
 
@@ -362,6 +363,16 @@ Or go for the latest MBK chocs that are still pretty rare and sell mostly in US 
 * https://splitkb.com/products/mbk-choc-low-profile-keycaps
 * https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
 * https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918
+
+## Switches
+
+This is where you get the cheapest silent ones (about $27 for 200 pcs, linear silent white is recommended):
+
+* https://www.aliexpress.com/item/4000778436304.html
+* https://item.taobao.com/item.htm?id=613203033621
+* https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
+
+As for low profile switches I recommend red ones (yellow ones might be too stiff, brown chocs are even worse).
 
 ## References
 
