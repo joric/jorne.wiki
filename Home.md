@@ -352,7 +352,7 @@ I mostly use the cheapest backlit keycaps available, you can buy them in bulks f
 
 * https://aliexpress.ru/item/33015029067.html
 
-If you prefer chocks, there are fewer options (especially for RGB), you can buy full sets or clear keycaps here:
+If you prefer chocks, you can buy full sets or clear keycaps here (don't buy flat ones, they're terrible):
 
 * https://aliexpress.ru/item/32979973961.html
 
