@@ -355,8 +355,8 @@ I mostly use the cheapest backlit keycaps available, you can buy them in bulks f
 
 If you prefer chocks, you can buy full sets or clear keycaps here (don't buy flat ones, they're terrible):
 
-* https://aliexpress.ru/item/32979973961.html (clear keycaps, recommended)
-* https://aliexpress.ru/item/32915900901.html (full set, backlit, flat top)
+* https://aliexpress.com/item/32979973961.html (clear keycaps, recommended)
+* https://aliexpress.com/item/32915900901.html (full set, backlit, flat top)
 
 Or go for the latest MBK chocs that are still pretty rare and sell mostly in US (corneish-zen uses them):
 
