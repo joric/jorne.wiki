@@ -353,12 +353,12 @@ I mostly use the cheapest backlit MX keycaps available, you can buy them in bulk
 
 * https://aliexpress.ru/item/33015029067.html
 
-If you prefer chocks, you can buy full sets or concave clear keycaps (flat tops hurt your thumbs):
+If you prefer chocks, you can buy full sets or concave clear keycaps (flat ones hurt your thumbs):
 
 * https://aliexpress.com/item/32979973961.html (clear keycaps, recommended)
 * https://aliexpress.com/item/32915900901.html (full set, backlit, flat top)
 
-Or go for the MBK choc keycaps, but they are pretty expensive and sell mostly in US ([Corne-ish Zen](https://lowprokb.ca/) uses them):
+You may try MBK choc keycaps, but they are pretty expensive ([Corne-ish Zen](https://lowprokb.ca/) uses them):
 
 * https://splitkb.com/products/mbk-choc-low-profile-keycaps
 * https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
