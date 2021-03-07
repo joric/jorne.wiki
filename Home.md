@@ -366,7 +366,7 @@ Or go for the latest MBK chocs that are still pretty rare and sell mostly in US 
 
 ## Switches
 
-This is where you get the cheapest silent ones (about $27 for 200 pcs, linear silent white is recommended):
+This is where you get the cheapest silent ones (180 CNY ~ $27 for 200 pcs, linear silent white is recommended):
 
 * https://www.aliexpress.com/item/4000778436304.html
 * https://item.taobao.com/item.htm?id=613203033621
