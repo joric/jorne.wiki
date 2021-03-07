@@ -83,7 +83,7 @@ Controller is either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open 
 
 ## Donors
 
-NIZ 108 ([NIZ x108 White](https://www.nizkeyboard.com/products/niz-2019-new-x108-electro-capactive-bluetooth-keyboard-non-rgb)) seems like a perfect candidate ($159 + $10 shipping, 108 switches):
+NIZ 108 ([NIZ x108 White](https://www.nizkeyboard.com/products/niz-2019-new-x108-electro-capactive-bluetooth-keyboard-non-rgb)) seems like a perfect candidate ($159 + $10 shipping, 108 switches, 45g is preferable):
 
 ![](https://i.imgur.com/StUbbSf.png)
 
