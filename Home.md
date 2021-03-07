@@ -368,7 +368,7 @@ Or go for the latest MBK chocs that are still pretty rare and sell mostly in US 
 
 This is where you get the cheapest silents (180 CNY ~ $27 for 200 pcs, I recommend linear outemu silent white):
 
-* https://item.taobao.com/item.htm?id=613203033621
+* https://item.taobao.com/item.htm?id=613203033621 (grey are tactiles, yellow are stiff linears)
 * https://www.aliexpress.com/item/4000778436304.html
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
 
