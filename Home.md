@@ -366,11 +366,11 @@ Or go for the latest MBK chocs that are still pretty rare and sell mostly in US 
 
 ## Switches
 
-This is where you get the cheapest silents (180 CNY ~ $27 for 200 pcs, I recommend linear outemu silent white):
+The cheapest silents are outemu, I recommend linear outemu silent white (grey are tactiles, yellow are stiff linears):
 
-* https://item.taobao.com/item.htm?id=613203033621 (grey are tactiles, yellow are stiff linears)
-* https://www.aliexpress.com/item/4000778436304.html
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
+* https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
+* https://www.aliexpress.com/item/4000778436304.html
 
 As for kailh low profile switches I like reds (yellow ones might be too stiff, brown chocs are the worst).
 
