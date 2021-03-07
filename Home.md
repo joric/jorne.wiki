@@ -366,13 +366,13 @@ Or go for the latest MBK chocs that are still pretty rare and sell mostly in US 
 
 ## Switches
 
-This is where you get the cheapest silent ones (180 CNY ~ $27 for 200 pcs, linear silent white is recommended):
+This is where you get the cheapest silents (180 CNY ~ $27 for 200 pcs, I recommend silent white, they are linear):
 
 * https://item.taobao.com/item.htm?id=613203033621
 * https://www.aliexpress.com/item/4000778436304.html
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
 
-As for low profile switches I recommend red ones (yellow ones might be too stiff, brown chocs are even worse).
+As for low profile switches the best for me are red ones (yellow ones might be too stiff, brown chocs are bad).
 
 ## References
 
