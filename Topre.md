@@ -50,7 +50,7 @@ _First of all, the springs - springs used in such designs aren't readily availab
 
 ### Schematic
 
-There's documentation in PDF that's pretty detailed you can replicate the keyboard pretty easily:
+There's documentation in PDF that's pretty detailed you can build the keyboard pretty easily:
 
 * https://nogikes.booth.pm/items/2373281
 
