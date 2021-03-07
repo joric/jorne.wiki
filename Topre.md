@@ -62,7 +62,7 @@ I uploaded files here so you don't need to create an account:
 
 Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though.
 
-Components are 74HC4051 multiplexer and LTC6255 operational amplifier, that's about all (!)
+Components are 74HC4051 multiplexer and LTC6255 operational amplifier, that's, basically, all.
 
 ![schematic](https://i.imgur.com/Z4VUR3p.jpg)
 
