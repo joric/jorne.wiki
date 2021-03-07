@@ -81,6 +81,13 @@ Controller is either a regular Pro Micro (!) or BLE Micro Pro. Firmware is open 
 * https://github.com/joric/qmk_firmware/tree/dev/crkbd_ecwl (my copy, just in case)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro/keyboards/crkbd_ecwl (BLE Micro Pro)
 
+## Donors
+
+NIZ 108 (x108 White) seems like a perfect candidate:
+
+* https://www.nizkeyboard.com/products/niz-2019-new-x108-electro-capactive-bluetooth-keyboard-non-rgb ($159 + $10 shipping)
+
+![](https://cdn.shopify.com/s/files/1/0033/5708/1712/products/01_821ea466-dd1f-4739-a250-5a1ca452dfe9_1024x1024@2x.jpg?v=1570467667)
 
 ## References
 
