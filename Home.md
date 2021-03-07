@@ -37,6 +37,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
   * [Bestcreating](#bestcreating)
 - [3D Printing](#3d-printing)
 - [Alternative layouts](#alternative-layouts)
+- [Keycaps](#keycaps)
 - [References](#references)
 
 
@@ -344,6 +345,22 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 * [jian_via_new.json](https://gist.github.com/joric/43001d39819a268c37f54a228f9d7199)
 
 ![](https://i.imgur.com/lEEkaxx.png)
+
+## Keycaps
+
+I mostly use the cheapest backlit keycaps available, you can buy them in bulks for about $5 a 104-key set:
+
+* https://aliexpress.ru/item/33015029067.html
+
+If you prefer chocks, there are fewer options (especially for RGB), you can buy full sets or clear keycaps here:
+
+* https://aliexpress.ru/item/32979973961.html
+
+Or go for the latest MBK chocks that are still pretty rare and sell mostly in US (corneish-zen uses them):
+
+* https://splitkb.com/products/mbk-choc-low-profile-keycaps
+* https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
+* https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918
 
 ## References
 
