@@ -372,7 +372,7 @@ This is where you get the cheapest silents (180 CNY ~ $27 for 200 pcs, I recomme
 * https://www.aliexpress.com/item/4000778436304.html
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
 
-As for low profile switches the best for me are red ones (yellow ones might be too stiff, brown chocs are bad).
+As for low profile switches the best for me are red ones (yellow ones might be too stiff, brown chocs are the worst).
 
 ## References
 
