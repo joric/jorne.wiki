@@ -355,23 +355,23 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ### Cherry MX Keycaps
 
-I mostly use the cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
+Cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
 
 * https://aliexpress.ru/item/33015029067.html
 
-MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards:
+Expensive MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards:
 
 * https://yushakobo.jp/shop/mda-ortho-void
 * https://booth.pm/ja/items/1359717
 
 ### Kailh LP Keycaps
 
-If you prefer chocks, you can buy full sets or concave clear keycaps (flat ones hurt your thumbs):
+Cheap concave clear keycaps (flat ones hurt your thumbs):
 
 * https://aliexpress.com/item/32979973961.html (clear keycaps, recommended)
 * https://aliexpress.com/item/32915900901.html (full set, backlit, flat top)
 
-There are MBK choc keycaps, but they are pretty expensive ([Corne-ish Zen](https://lowprokb.ca/) uses them):
+Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them):
 
 * https://splitkb.com/products/mbk-choc-low-profile-keycaps
 * https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
@@ -381,7 +381,7 @@ There are MBK choc keycaps, but they are pretty expensive ([Corne-ish Zen](https
 
 ### Cherry MX Switches
 
-The cheapest silents are outemu, I recommend linear outemu silent white (grey are tactiles, yellow are stiff linears):
+Cheapest silent switches, I recommend linear Outemu Silent White (grey are tactiles, yellow are stiff linears):
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
 * https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
@@ -389,11 +389,11 @@ The cheapest silents are outemu, I recommend linear outemu silent white (grey ar
 
 ### Kailh LP Switches
 
-As for kailh low profile switches I like reds (yellows are too heavy, browns are too short).
+Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too short).
 
-* https://kprepublic.com/search?type=product&q=low+profile+switches (kprepublic sells them for cheap)
+* https://kprepublic.com/search?type=product&q=low+profile+switches
 
-Note that you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, use classic version and soldering.
+Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so classic version only.
 
 ## References
 
