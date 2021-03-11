@@ -385,7 +385,7 @@ The cheapest silents are outemu, I recommend linear outemu silent white (grey ar
 * https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
 * https://www.aliexpress.com/item/4000778436304.html (slightly higher price)
 
-As for kailh low profile switches I like reds (yellow ones are a bit too heavy, browns are the worst).
+As for kailh low profile switches I like reds (yellow ones are a bit too heavy, browns are the worst IMO).
 
 * https://kprepublic.com/search?type=product&q=low+profile+switches (kprepublic sells them for cheap)
 
