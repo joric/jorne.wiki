@@ -379,11 +379,15 @@ There are MBK choc keycaps, but they are pretty expensive ([Corne-ish Zen](https
 
 ## Switches
 
+### Cherry MX
+
 The cheapest silents are outemu, I recommend linear outemu silent white (grey are tactiles, yellow are stiff linears):
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
 * https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
 * https://www.aliexpress.com/item/4000778436304.html (slightly higher price)
+
+### Kailh LP
 
 As for kailh low profile switches I like reds (yellows are too heavy, browns are too short).
 
