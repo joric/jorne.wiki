@@ -366,10 +366,10 @@ Expensive MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboar
 
 ### Kailh LP Keycaps
 
-Cheap concave clear keycaps (flat ones hurt your thumbs):
+Cheap Kailh LP Keycaps from Kailh, they sell in bulks:
 
-* https://aliexpress.com/item/32979973961.html (clear keycaps, recommended)
-* https://aliexpress.com/item/32915900901.html (full set, backlit, flat top)
+* https://aliexpress.com/item/32979973961.html (60 pcs/lot, concave clear keycaps are the best)
+* https://aliexpress.com/item/32915900901.html (backlit set, flat top, hurt your thumbs)
 
 Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them):
 
