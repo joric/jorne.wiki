@@ -353,7 +353,7 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ## Keycaps
 
-### Cherry MX
+### Cherry MX Keycaps
 
 I mostly use the cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
 
@@ -364,7 +364,7 @@ MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards:
 * https://yushakobo.jp/shop/mda-ortho-void
 * https://booth.pm/ja/items/1359717
 
-### Kailh LP
+### Kailh LP Keycaps
 
 If you prefer chocks, you can buy full sets or concave clear keycaps (flat ones hurt your thumbs):
 
@@ -379,7 +379,7 @@ There are MBK choc keycaps, but they are pretty expensive ([Corne-ish Zen](https
 
 ## Switches
 
-### Cherry MX
+### Cherry MX Switches
 
 The cheapest silents are outemu, I recommend linear outemu silent white (grey are tactiles, yellow are stiff linears):
 
@@ -387,7 +387,7 @@ The cheapest silents are outemu, I recommend linear outemu silent white (grey ar
 * https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
 * https://www.aliexpress.com/item/4000778436304.html (slightly higher price)
 
-### Kailh LP
+### Kailh LP Switches
 
 As for kailh low profile switches I like reds (yellows are too heavy, browns are too short).
 
