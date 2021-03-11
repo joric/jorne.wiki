@@ -359,9 +359,8 @@ I mostly use the cheapest backlit MX keycaps available, you can buy them in bulk
 
 * https://aliexpress.ru/item/33015029067.html
 
-Super nice set for 40% keyboards, MDA VoID with 1u Raise/Lower keycaps and more:
+MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards:
 
-* https://kbdfans.com/collections/new-arrival/products/mda-big-bang-keycaps-custom-version
 * https://yushakobo.jp/shop/mda-ortho-void
 * https://booth.pm/ja/items/1359717
 
@@ -372,7 +371,7 @@ If you prefer chocks, you can buy full sets or concave clear keycaps (flat ones 
 * https://aliexpress.com/item/32979973961.html (clear keycaps, recommended)
 * https://aliexpress.com/item/32915900901.html (full set, backlit, flat top)
 
-You may try MBK choc keycaps, but they are pretty expensive ([Corne-ish Zen](https://lowprokb.ca/) uses them):
+There are MBK choc keycaps, but they are pretty expensive ([Corne-ish Zen](https://lowprokb.ca/) uses them):
 
 * https://splitkb.com/products/mbk-choc-low-profile-keycaps
 * https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
