@@ -353,9 +353,19 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ## Keycaps
 
+### Cherry MX
+
 I mostly use the cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
 
 * https://aliexpress.ru/item/33015029067.html
+
+Super nice set for 40% keyboards, MDA VoID with 1u Raise/Lower keycaps and more:
+
+* https://kbdfans.com/collections/new-arrival/products/mda-big-bang-keycaps-custom-version
+* https://yushakobo.jp/shop/mda-ortho-void
+* https://booth.pm/ja/items/1359717
+
+### Kailh LP
 
 If you prefer chocks, you can buy full sets or concave clear keycaps (flat ones hurt your thumbs):
 
@@ -389,6 +399,4 @@ Note that you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, us
 * https://github.com/joric/qmk/wiki/jorne_ble (nRFMicro firmware in progress)
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
-* https://yushakobo.jp/shop/mda-ortho-void/ (super nice ortho-keycaps)
-* https://kbdfans.com/collections/new-arrival/products/mda-big-bang-keycaps-custom-version
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
