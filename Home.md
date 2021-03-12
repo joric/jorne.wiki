@@ -413,7 +413,7 @@ There are a few solutions aside from tilted/tenting case:
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
 
-* https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucs for the tripod)
+* https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucks for the tripod)
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
 
