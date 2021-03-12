@@ -417,6 +417,10 @@ There are a few solutions aside from tilted/tenting case:
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
 
+* https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
+
+![](https://i.imgur.com/8XDR46h.jpg)
+
 
 ## References
 
