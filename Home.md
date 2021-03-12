@@ -403,19 +403,20 @@ Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so clas
 
 ## Tenting
 
-There are a few solutions aside from tilted/tenting case with lugs:
+There are a few solutions aside from tilted/tenting case:
 
-* https://ergodox-ez.com/products/tilt-tent-kit 
+* https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs)
 
 ![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
 
-* https://splitkb.com/collections/keyboard-parts/products/tenting-puck
+* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile Photo tripod)
+
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
+
+* https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucs for the tripod)
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
 
-* https://splitkb.com/products/manfrotto-pocket-tripod
-
-![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
 
 ## References
 
