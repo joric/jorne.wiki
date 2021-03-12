@@ -40,6 +40,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [Keycaps](#keycaps)
 - [Switches](#switches)
 - [Tenting](#tenting)
+- [Hall of fame](#hall-of-fame)
 - [References](#references)
 
 
@@ -421,6 +422,9 @@ There are a few solutions aside from tilted/tenting case:
 
 ![](https://i.imgur.com/8XDR46h.jpg)
 
+## Hall of fame
+
+![](https://i.imgur.com/fxcWiB4.jpg)
 
 ## References
 
