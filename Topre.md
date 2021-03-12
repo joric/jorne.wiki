@@ -6,7 +6,7 @@ See https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electr
 
 Here's the list:
 
-* Corne ECWL (PCB is closed source): https://nogikes.booth.pm/items/2371017
+* Corne ECWL PCB's: https://nogikes.booth.pm/items/2371017 (PCB only, 12000 JPY ~ $110)
 * Pro Micro (or BLE Micro Pro if you want to try the Bluetooth option)
 * NIZ EC Switches: https://www.nizkeyboard.com/collections/ornaments/products/2019-new-niz-ec-switch
 * Silicon Domes: https://www.nizkeyboard.com/collections/ornaments/products/ec-silicone-domes-35g-45g-55g
