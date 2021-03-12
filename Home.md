@@ -39,6 +39,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [Alternative layouts](#alternative-layouts)
 - [Keycaps](#keycaps)
 - [Switches](#switches)
+- [Tenting](#tenting)
 - [References](#references)
 
 
@@ -399,6 +400,22 @@ Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too 
 * https://kprepublic.com/search?type=product&q=low+profile+switches
 
 Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so classic version only.
+
+## Tenting
+
+There are a few solutions aside from tilted/tenting case with lugs:
+
+* https://ergodox-ez.com/products/tilt-tent-kit 
+
+![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
+
+* https://splitkb.com/collections/keyboard-parts/products/tenting-puck
+
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
+
+* https://splitkb.com/products/manfrotto-pocket-tripod
+
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
 
 ## References
 
