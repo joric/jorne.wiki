@@ -426,6 +426,10 @@ There are a few solutions aside from tilted/tenting case:
 
 ![](https://i.imgur.com/fxcWiB4.jpg)
 
+Also see (always check sizes before cutting, e.g. add outer size of the sheet or add a note that internal cutouts should be 14x14 mm):
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/exoatw/i_ordered_acrylic_cuts_for_3x3_pad_but/
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
