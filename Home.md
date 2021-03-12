@@ -430,6 +430,8 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/exoatw/i_ordered_acrylic_cuts_for_3x3_pad_but/
 
+![](https://preview.redd.it/af3w24h5hie41.jpg)
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
