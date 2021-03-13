@@ -196,6 +196,14 @@ It's cheaper to order 10 reversible PCBs (2.1) than 5 paired ones (Feb 2021):
 
 ![](https://i.imgur.com/2BXaK5M.png)
 
+##### Issues
+
+Since Mar 9 2021 they ocassionally want charge extra $6 for "3 designs", depending of the reviewer:
+
+![](https://i.imgur.com/6TNvPf8.jpg)
+
+Don't pay them! Say there's one design, and they need to look once more, it usually helps. They can't charge money if there are common connections between segments.
+
 #### FR4 plates
 
 You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
