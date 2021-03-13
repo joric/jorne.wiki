@@ -414,7 +414,7 @@ Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so clas
 
 There are a few solutions aside from tilted/tenting case:
 
-* https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs)
+* https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs, they cost $45 + shipping for a set of 6)
 
 ![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
 
