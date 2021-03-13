@@ -459,7 +459,7 @@ You can print adapters to use T12 tips on SH72:
 
 ![](https://ae01.alicdn.com/kf/HTB1RXhnXdW5K1Rjt_XBq6ysuFXae/New-protable-kaisi-8858-Portable-Digital-Hot-Air-Gun-BGA-Rework-Solder-Station-Hot-Air-Blower.jpg)
 
-* https://www.aliexpress.com/item/1005002253807041.html as for larger stations I recommend moving from T12 towards JBS T245, here's a nice $50 station
+* https://www.aliexpress.com/item/1005002253807041.html as for larger stations I recommend moving from T12 towards more powerful and professiona JBS T245 (you could use tips with large thermal mass), here's a nice $50 station
 
 ![](https://ae01.alicdn.com/kf/Hd34eb6e163674482808b125b40a522dfK/T12-Soldering-Station-Infrared-Soldering-Station-Portable-Bga-Rework-Station-With-Soldering-Tips-Welding-Tools.jpg_Q90.jpg_.webp)
 
