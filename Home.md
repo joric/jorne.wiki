@@ -451,7 +451,7 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 ![](https://ae01.alicdn.com/kf/H733d21d22071435a87b9f582120fc620E/SH72-65W-12-24V-220-400-Adjustable-Soldering-Iron-Station-DC5525-SH-K-SH-KU-SH.jpg_Q90.jpg_.webp)
 
-* https://www.aliexpress.com/item/32921622250.html $29 soldering fan, all in one (much better than separated PSU + stand), recommended
+* https://www.aliexpress.com/item/32921622250.html $29 soldering fan, all in one (much better than separate PSU + stand), recommended
 
 ![](https://ae01.alicdn.com/kf/HTB1RXhnXdW5K1Rjt_XBq6ysuFXae/New-protable-kaisi-8858-Portable-Digital-Hot-Air-Gun-BGA-Rework-Solder-Station-Hot-Air-Blower.jpg)
 
