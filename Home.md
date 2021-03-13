@@ -41,6 +41,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [Switches](#switches)
 - [Tenting](#tenting)
 - [Hall of fame](#hall-of-fame)
+- [Soldering](#soldering)
 - [References](#references)
 
 
@@ -443,6 +444,16 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 * https://www.reddit.com/r/MechanicalKeyboards/comments/exoatw/i_ordered_acrylic_cuts_for_3x3_pad_but/
 
 ![](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
+
+## Soldering
+
+* https://www.aliexpress.com/item/1005001868376803.html $11 soldering iron, T13 tips (I recommend T13-K tip, it's the most universal one)
+
+![](https://ae01.alicdn.com/kf/H733d21d22071435a87b9f582120fc620E/SH72-65W-12-24V-220-400-Adjustable-Soldering-Iron-Station-DC5525-SH-K-SH-KU-SH.jpg_Q90.jpg_.webp)
+
+* https://www.aliexpress.com/item/32921622250.html $29 soldering fan, all in one (much better than separated PSU + stand), recommended
+
+![](https://ae01.alicdn.com/kf/HTB1RXhnXdW5K1Rjt_XBq6ysuFXae/New-protable-kaisi-8858-Portable-Digital-Hot-Air-Gun-BGA-Rework-Solder-Station-Hot-Air-Blower.jpg)
 
 ## References
 
