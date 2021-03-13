@@ -418,9 +418,13 @@ There are a few solutions aside from tilted/tenting case:
 
 ![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
 
-* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile Photo tripod)
+* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod)
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
+
+Video:
+
+[![](http://img.youtube.com/vi/5c4P5cO1tKk/hqdefault.jpg)](https://youtu.be/5c4P5cO1tKk)
 
 * https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucks for the tripod)
 
