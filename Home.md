@@ -56,10 +56,6 @@ Precompiled binaries, RGB shortcuts and key placement are in the QMK firmware wi
 All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the hardware repository:
 * https://github.com/joric/jorne
 
-## Video
-
-[![](http://img.youtube.com/vi/OTuLZwuB_zU/hqdefault.jpg)](https://youtu.be/OTuLZwuB_zU)
-
 ## Archive
 
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
@@ -466,6 +462,10 @@ You can print adapters to use T12 tips on SH72:
 * https://www.aliexpress.com/item/1005002253807041.html as for larger stations I recommend moving from T12 towards more powerful and professional JBS T245 (you could use tips with large thermal mass), here's a nice $50 JBC clone:
 
 ![](https://ae01.alicdn.com/kf/Hd34eb6e163674482808b125b40a522dfK/T12-Soldering-Station-Infrared-Soldering-Station-Portable-Bga-Rework-Station-With-Soldering-Tips-Welding-Tools.jpg_Q90.jpg_.webp)
+
+## Videos
+
+[![](http://img.youtube.com/vi/OTuLZwuB_zU/hqdefault.jpg)](https://youtu.be/OTuLZwuB_zU)
 
 ## References
 
