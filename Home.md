@@ -41,7 +41,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [Switches](#switches)
 - [Tenting](#tenting)
 - [Hall of fame](#hall-of-fame)
-- [Soldering](#soldering)
+- [Equipment](#equipment)
 - [References](#references)
 
 
@@ -445,7 +445,7 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 ![](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
 
-## Soldering
+## Equipment
 
 * https://www.aliexpress.com/item/1005001868376803.html $11 soldering iron, needs DC barrel PSU (e.g from the old laptop), I recommend T13-K tip, it's the most universal one
 
