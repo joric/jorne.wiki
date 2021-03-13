@@ -447,7 +447,7 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 ## Soldering
 
-* https://www.aliexpress.com/item/1005001868376803.html $11 soldering iron, T13 tips (I recommend T13-K tip, it's the most universal one)
+* https://www.aliexpress.com/item/1005001868376803.html $11 soldering iron, needs DC barrel PSU (e.g from the old laptop), I recommend T13-K tip, it's the most universal one
 
 ![](https://ae01.alicdn.com/kf/H733d21d22071435a87b9f582120fc620E/SH72-65W-12-24V-220-400-Adjustable-Soldering-Iron-Station-DC5525-SH-K-SH-KU-SH.jpg_Q90.jpg_.webp)
 
