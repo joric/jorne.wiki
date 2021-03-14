@@ -90,7 +90,7 @@ back | front
 T40 trackpoint is about 26x37mm, T400 trackpoint is 30x30 mm.
 T60 might be even better because it can be cut in half to the size of Pro Micro.
 
-You may also try cutting T400 in half, there's no vital traces on the back side, it's the cheapest option:
+You may also try cutting T400 in half, there's no vital traces on the back side, it's the cheapest option (desolder the knob first):
 
 ![](https://i.imgur.com/37y6uub.jpg)
 
