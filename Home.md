@@ -467,6 +467,8 @@ You can print adapters to use T12 tips on SH72:
 
 [![](http://img.youtube.com/vi/OTuLZwuB_zU/hqdefault.jpg)](https://youtu.be/OTuLZwuB_zU)
 
+[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
