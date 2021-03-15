@@ -91,3 +91,4 @@ NIZ 108 ([NIZ x108 White](https://www.nizkeyboard.com/products/niz-2019-new-x108
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard/
 * https://aficionerds.com/en/blog/20210205_crkbd_ec/
+* https://github.com/tomsmalley/custom-topre-guide
