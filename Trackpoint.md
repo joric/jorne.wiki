@@ -180,6 +180,14 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 * https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
 * https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
 
+## Touchpads
+
+You can try making your own touchpad, even build it into the keyboard's pcb, see  https://github.com/sekigon-gonnoc/mtch6102_breakout
+
+You can also try MPR121 sensors from aliexpress organize them into a grid. they are special touchpads sensors but it would need software support for interpolation. I got 4 breakout boards $0.64 a pcs haven't tested yet https://www.aliexpress.com/item/32958216712.html
+
+![](https://i.imgur.com/9H5cdyA.png)
+
 ## References
 
 * https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
