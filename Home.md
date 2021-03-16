@@ -463,6 +463,8 @@ You can print adapters to use T12 tips on SH72:
 
 ![](https://ae01.alicdn.com/kf/Hd34eb6e163674482808b125b40a522dfK/T12-Soldering-Station-Infrared-Soldering-Station-Portable-Bga-Rework-Station-With-Soldering-Tips-Welding-Tools.jpg_Q90.jpg_.webp)
 
+T245 soldering tips start from $9: https://www.aliexpress.com/item/4001275345199.html
+
 ## Videos
 
 [![](http://img.youtube.com/vi/OTuLZwuB_zU/hqdefault.jpg)](https://youtu.be/OTuLZwuB_zU)
