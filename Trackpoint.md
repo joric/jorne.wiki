@@ -184,6 +184,10 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 
 You can try making your own touchpad, even build it into the keyboard's pcb, see  https://github.com/sekigon-gonnoc/mtch6102_breakout
 
+front | back
+---|---
+![](https://i.imgur.com/uNBgI5S.png) | ![](https://i.imgur.com/Plr5qO8.jpg)
+
 You can also try MPR121 sensors from aliexpress organize them into a grid. they are special touchpads sensors but it would need software support for interpolation. I got 4 breakout boards $0.64 a pcs haven't tested yet https://www.aliexpress.com/item/32958216712.html
 
 ![](https://i.imgur.com/9H5cdyA.png)
