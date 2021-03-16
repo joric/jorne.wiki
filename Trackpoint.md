@@ -197,6 +197,8 @@ front | back
 
 You can also try MPR121 sensors from aliexpress organize them into a grid. they are special touchpads sensors but it would need software support for interpolation. I got 4 breakout boards $0.64 a pcs haven't tested yet https://www.aliexpress.com/item/32958216712.html
 
+![](https://ae01.alicdn.com/kf/HTB1XvVKX6LuK1Rjy0Fhq6xpdFXaJ/MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board.jpg)
+
 ![](https://i.imgur.com/9H5cdyA.png)
 
 ## References
