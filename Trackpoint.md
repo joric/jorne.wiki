@@ -181,8 +181,15 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 * https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
 
 ## Touchpads
+You can try buying a PS/2 touchpad, should work about the same as the trackpoint:
 
-You can try making your own touchpad, even build it into the keyboard's pcb, see  https://github.com/sekigon-gonnoc/mtch6102_breakout
+* https://ergonomictouchpad.com/mini_touchpad.php
+
+![](https://ergonomictouchpad.com/images/buy_ps2_mini.jpg)
+
+You can try making your own touchpad, even build it into the keyboard's pcb, see:
+
+* https://github.com/sekigon-gonnoc/mtch6102_breakout
 
 front | back
 ---|---
