@@ -181,11 +181,16 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 * https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
 
 ## Touchpads
+
+### PS/2 Touchpads
+
 You can try buying a PS/2 touchpad, should work about the same as the trackpoint:
 
 * https://ergonomictouchpad.com/mini_touchpad.php
 
 ![](https://ergonomictouchpad.com/images/buy_ps2_mini.jpg)
+
+### MTCH6102-based
 
 You can try making your own touchpad, even build it into the keyboard's pcb, see:
 
@@ -195,7 +200,11 @@ front | back
 ---|---
 ![](https://i.imgur.com/uNBgI5S.png) | ![](https://i.imgur.com/Plr5qO8.jpg)
 
-You can also try MPR121 sensors from aliexpress organize them into a grid. they are special touchpads sensors but it would need software support for interpolation. I got 4 breakout boards $0.64 a pcs haven't tested yet https://www.aliexpress.com/item/32958216712.html
+### MPR121-based
+
+You can also try MPR121 sensors from aliexpress organize them into a grid. they are special touchpads sensors but it would need software support for interpolation. I got 4 breakout boards $0.64 a pcs haven't tested yet
+
+* https://www.aliexpress.com/item/32958216712.html
 
 ![](https://ae01.alicdn.com/kf/HTB1XvVKX6LuK1Rjy0Fhq6xpdFXaJ/MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board.jpg)
 
