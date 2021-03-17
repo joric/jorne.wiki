@@ -196,9 +196,7 @@ You can try making your own touchpad, even build it into the keyboard's pcb, see
 
 * https://github.com/sekigon-gonnoc/mtch6102_breakout
 
-front | back
----|---
-![](https://i.imgur.com/uNBgI5S.png) | ![](https://i.imgur.com/Plr5qO8.jpg)
+![](https://i.imgur.com/Plr5qO8.jpg)
 
 ### MPR121-based
 
