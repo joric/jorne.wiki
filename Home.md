@@ -447,30 +447,7 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 ## Equipment
 
-* https://www.aliexpress.com/item/1005001868376803.html $11 soldering iron, needs DC barrel PSU (e.g from the old laptop), I recommend T13-K tip, it's the most universal one
-
-![](https://ae01.alicdn.com/kf/H733d21d22071435a87b9f582120fc620E/SH72-65W-12-24V-220-400-Adjustable-Soldering-Iron-Station-DC5525-SH-K-SH-KU-SH.jpg_Q90.jpg_.webp)
-
-You can print adapters to use T12 tips on SH72:
-
-[![](http://img.youtube.com/vi/MGnz7gYz3eY/hqdefault.jpg)](https://youtu.be/MGnz7gYz3eY)
-
-* https://www.aliexpress.com/item/32921622250.html $29 soldering fan, all in one (much better than separate PSU + stand), recommended
-
-![](https://ae01.alicdn.com/kf/HTB1RXhnXdW5K1Rjt_XBq6ysuFXae/New-protable-kaisi-8858-Portable-Digital-Hot-Air-Gun-BGA-Rework-Solder-Station-Hot-Air-Blower.jpg)
-
-Or maybe that, it works fine according to reviews, though I haven't tested this one:
-
-* https://www.aliexpress.com/item/32629603875.html
-
-![](https://ae01.alicdn.com/kf/HTB1zaZzkqagSKJjy0Fgq6ARqFXaP/220V-450W-450-Degree-LCD-Adjustable-Electronic-Heat-Hot-Air-Gun-Desoldering-Soldering-Station-IC-SMD.jpg)
-
-
-* https://www.aliexpress.com/item/1005002253807041.html as for larger stations I recommend moving from T12 towards more powerful and professional JBS T245 (you could use tips with large thermal mass), here's a nice $50 JBC clone:
-
-![](https://ae01.alicdn.com/kf/Hd34eb6e163674482808b125b40a522dfK/T12-Soldering-Station-Infrared-Soldering-Station-Portable-Bga-Rework-Station-With-Soldering-Tips-Welding-Tools.jpg_Q90.jpg_.webp)
-
-T245 soldering tips start from $9: https://www.aliexpress.com/item/4001275345199.html
+See https://github.com/joric/nrfmicro/wiki/Soldering
 
 ## Videos
 
