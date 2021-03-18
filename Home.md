@@ -447,7 +447,7 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 ## Equipment
 
-See https://github.com/joric/nrfmicro/wiki/Soldering
+See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 
 ## Videos
 
