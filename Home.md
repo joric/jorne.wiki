@@ -100,8 +100,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 * [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
 * [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
 
-Read more about Pro Micro socketing in the [nRFMicro wiki](https://github.com/joric/nrfmicro/wiki) (in the [Sockets](https://github.com/joric/nrfmicro/wiki/Sockets) article).
-
+Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nrfmicro/wiki/Sockets) article (nRFMicro wiki).
 
 ### Optional (RGB LEDs)
 
