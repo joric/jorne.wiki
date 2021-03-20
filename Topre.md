@@ -63,7 +63,7 @@ I uploaded files here so you don't need to create an account:
 Sensing scheme is very similar to HHKB, not sure why use dedicated multiplexer though.
 
 Components are 74HC4051 multiplexer and LTC6255 operational amplifier, that's, basically, it.
-Mulitiplexers seems unnecessary but it works as a final amplifier and evens all the signals to a digital level (it parses and cleans up analog inputs).
+Mulitiplexers seems unnecessary but it works as a final amplifier and evens all the signals to a digital level (it can parse noisy analog inputs).
 
 ![schematic](https://i.imgur.com/Z4VUR3p.jpg)
 
