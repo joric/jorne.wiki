@@ -152,6 +152,8 @@ It's implied that countersink screws are the same length as non-countersink scre
 * Nylon standoffs are too thick for the PCB holes, don't buy nylon!
 * Kailh LP swiches don't need the top plate but if anything it's 2 mm max (1.2 mm to snap in).
 
+PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
+
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
 
 * **Use 1.5mm plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
