@@ -210,7 +210,10 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 ## Wireless version
 
-See https://github.com/joric/nrfmicro/wiki/ZMK
+I don't know of wireless implementation so far. It's probably possible with standard Pro Micro and UART wireless module but not on Split keyboards.
+I'll post updates here:
+
+* https://github.com/joric/nrfmicro/wiki/ZMK
 
 ## References
 
