@@ -208,6 +208,10 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 ![](https://i.imgur.com/9H5cdyA.png)
 
+## Wireless version
+
+See https://github.com/joric/nrfmicro/wiki/ZMK
+
 ## References
 
 * https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
