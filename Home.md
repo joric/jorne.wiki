@@ -145,7 +145,7 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 Notes
 
 * It's implied that countersink screws are the same length as non-countersink screws.
-* Large 16mm tilting/tenting bolts sit flush with the case (you only need to tilt one side).
+* Tilting/tenting bolts are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
 * 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
