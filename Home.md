@@ -142,7 +142,11 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
 
-It's implied that countersink screws are the same length as non-countersink screws. 16mm tilting/tenting screws sit flush with the case (you only need to tilt one side). 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
+Notes
+
+* It's implied that countersink screws are the same length as non-countersink screws.
+* Large 16mm tilting/tenting bolts sit flush with the case (you only need to tilt one side).
+* 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
