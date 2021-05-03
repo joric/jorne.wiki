@@ -10,6 +10,11 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
+Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless controllers and ZMK, namely:
+
+* https://github.com/Bastardkb/TBK-Mini (wireless version on reddit: https://redd.it/mkibr1)
+* https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
+
 ## TL;DR
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to JLCPCB here: https://cart.jlcpcb.com/quote (select 5 pcs, black mask, do not change anything else). Pay whatever they ask for it. Read this wiki for two weeks. Get your PCBs in the mail. 
