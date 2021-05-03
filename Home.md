@@ -477,4 +477,4 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
-* [Сборка клавиатуры Jorne](https://likipiki.gitlab.io/posts/jornebuild/) (russian)
+* [Сборка клавиатуры Jorne](https://likipiki.gitlab.io/posts/jornebuild/) (Russian)
