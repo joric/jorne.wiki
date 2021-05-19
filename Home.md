@@ -366,6 +366,7 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne:
 
 
+* https://github.com/aroum/Watchman-layouts
 * http://www.keyboard-layout-editor.com/#/gists/ac3aeb8844fee4f92e167979eb98936a
 * http://www.keyboard-layout-editor.com/#/gists/d5593906579fe6564cd1701fccca1e62
 * http://www.keyboard-layout-editor.com/#/gists/246772cb72fa2de02354d5cb1add6b2b
