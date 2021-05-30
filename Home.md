@@ -42,6 +42,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [Tenting](#tenting)
 - [Hall of fame](#hall-of-fame)
 - [Equipment](#equipment)
+- [Videos](#videos)
 - [References](#references)
 
 
@@ -463,6 +464,8 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 [![](http://img.youtube.com/vi/OTuLZwuB_zU/hqdefault.jpg)](https://youtu.be/OTuLZwuB_zU)
 
 [![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
+[![](http://img.youtube.com/vi/sW6M2Bu6Anc/hqdefault.jpg)](https://youtu.be/sW6M2Bu6Anc)
 
 ## References
 
