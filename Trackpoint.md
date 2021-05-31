@@ -200,7 +200,7 @@ You can try making your own touchpad, even build it into the keyboard's pcb, see
 
 ### MPR121-based
 
-You can also try MPR121 sensors from aliexpress organize them into a grid. they are special touchpads sensors but it would need software support for interpolation. I got 4 breakout boards $0.64 a pcs haven't tested yet
+You can also try MPR121 sensors from aliexpress organize them into a grid. they are special touchpads sensors but it would need software support for interpolation. I got 4 breakout boards $0.64 a pcs haven't tested yet. Those sensors have 12 active channels that you can use for 5x7 or 6x6 grid.
 
 * https://www.aliexpress.com/item/32958216712.html
 
