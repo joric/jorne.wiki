@@ -137,6 +137,15 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 
 ![](https://i.imgur.com/urkBRZl.png)
 
+You can't really use SK6812 instead of top mount WS2812 because pinout is rotated by 90 and pins don't reach the pads in this position:
+
+![image](https://user-images.githubusercontent.com/852547/120986104-ac515d00-c795-11eb-93a5-83149484aa41.png)
+
+You may try replacing WS2812 with reverse-mount WS2812-MINI-E but you'd need a lot of solder because there's about 1 mm gap to the board.
+
+![image](https://user-images.githubusercontent.com/852547/120986148-b6735b80-c795-11eb-88cb-803d50c6d19d.png)
+
+
 ### Optional (standoffs and screws)
 
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm or 6mm - 10 pcs, 10mm - 4 pcs), same seller
