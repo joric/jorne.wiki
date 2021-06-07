@@ -137,7 +137,7 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 
 ![](https://i.imgur.com/urkBRZl.png)
 
-Don't overheat top-mount WS2812 if you're using a fan either, or you end up with something like this:
+Don't overheat top-mount WS2812 if you're using a fan either, or you end up with something like this (it still works, but it doesn't look too well):
 
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
 
