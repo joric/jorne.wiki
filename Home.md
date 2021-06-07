@@ -145,7 +145,7 @@ You can't replace WS2812 with top-mount SK6812 because pinout is rotated by 90 a
 
 ![image](https://user-images.githubusercontent.com/852547/120986104-ac515d00-c795-11eb-93a5-83149484aa41.png)
 
-You may try replacing WS2812 with reverse-mount WS2812-MINI-E but you'd need a lot of solder because there's about 1 mm gap to the board.
+You may try replacing WS2812 with reverse-mount WS2812-MINI-E but you'd need a lot of solder because there's about 1 mm gap from the pins to the board.
 
 ![image](https://user-images.githubusercontent.com/852547/120986148-b6735b80-c795-11eb-88cb-803d50c6d19d.png)
 
