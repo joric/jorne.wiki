@@ -111,7 +111,7 @@ Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nr
 
 #### SK6812MINI
 
-Jorne V2.1 (Recommended! Symmetrical reversible PCBs are much cheaper than 2 different PCBs for V3).
+Jorne V2.1 only. Note reversible PCBs are much cheaper than 2 different PCBs for V3.
 
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) 3.5mm LEDs, 12 (6 per half) for ambient, 56 for full RGB ($9.74 for 100 pcs)
 
