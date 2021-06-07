@@ -141,7 +141,7 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
 
-You can't replace WS2812 with top-mount SK6812 because pinout is rotated by 90 and pins don't reach the pads in this position (this LED is upside down so you can see the pins):
+You can't replace WS2812 with top-mount SK6812 because pinout is rotated by 90 and pins don't reach the pads in this position (this LED is upside down so you can see the pins, imagine it's flipped):
 
 ![image](https://user-images.githubusercontent.com/852547/120986104-ac515d00-c795-11eb-93a5-83149484aa41.png)
 
