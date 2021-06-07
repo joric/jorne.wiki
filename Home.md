@@ -115,15 +115,21 @@ Jorne V2.1 (Recommended! Symmetrical reversible PCBs are much cheaper than 2 dif
 
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) 3.5mm LEDs, 12 (6 per half) for ambient, 56 for full RGB ($9.74 for 100 pcs)
 
+![](https://i.imgur.com/I8zzeaQ.png)
+
 #### SK6812MINI-E
 
 Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/collections/new-products/products/corne-mx-hotswap-pcb-kit-v3), left and right, laid out on a large sheet). 
 
 * [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) Reverse-mount LEDs for switches, need 44 (Jorne V3 only)
 
+![](https://i.imgur.com/urkBRZl.png)
+
 #### WS2812B
 
 * [WS2812B](https://www.aliexpress.com/item/32623583544.html) large 5mm LEDs for ambient, need 12 (Jorne V3 only)
+
+![](https://i.imgur.com/5BnLvYh.png)
 
 LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key, LED mapping:
 
@@ -134,18 +140,6 @@ Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
 [![](https://img.youtube.com/vi/aRs_QNY3y_8/0.jpg)](https://youtu.be/aRs_QNY3y_8?t=38)
 
 There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on Jorne 2.x. You WILL however need them for [Jorne V3](https://github.com/joric/jorne/tree/jorne/corne-cherry/pcb_v3) (the version with two non-symmetrical PCBs laid out on a single sheet). Also Jorne V3 needs large planar 2812B LEDs for backlighting.
-
-SK6812-MINI for V2 (incompatible both with SK6812MINI-E and WS2812B so you can't use them on V3 at all):
-
-![](https://i.imgur.com/I8zzeaQ.png)
-
-Large 5050 LEDs (ambient WS2812B for V3):
-
-![](https://i.imgur.com/5BnLvYh.png)
-
-Reverse mount LEDs (per-key SK6812MINI-E for v3)
-
-![](https://i.imgur.com/urkBRZl.png)
 
 Don't overheat top-mount WS2812 if you're using a fan either, or you end up with something like this (it still works, but it doesn't look too well, maybe just use an iron, pins stick out a little bit):
 
