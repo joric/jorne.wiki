@@ -137,7 +137,7 @@ Reverse mount LEDs (per-key SK6812MINI-E for v3)
 
 ![](https://i.imgur.com/urkBRZl.png)
 
-You can't really use SK6812 instead of top mount WS2812 because pinout is rotated by 90 and pins don't reach the pads in this position (this LED is upside down for clarity):
+You can't really use SK6812 instead of top mount WS2812 because pinout is rotated by 90 and pins don't reach the pads in this position (this LED is upside down so you can see the pins):
 
 ![image](https://user-images.githubusercontent.com/852547/120986104-ac515d00-c795-11eb-93a5-83149484aa41.png)
 
