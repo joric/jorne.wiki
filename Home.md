@@ -1,6 +1,6 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
+Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts (44 keys instead of 42).
 
 ## Disclaimer
 
