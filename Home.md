@@ -429,6 +429,7 @@ Cheapest silent switches, I recommend linear Outemu Silent White (grey are tacti
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
 * https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
 * https://www.aliexpress.com/item/4000778436304.html (same on Aliexpress)
+* https://www.aliexpress.com/item/4000903885289.html (even cheaper)
 
 ### Kailh LP Switches
 
