@@ -8,7 +8,6 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd), but with an extr
 - [Firmware](#firmware)
 - [Hardware](#hardware)
 - [Archive](#archive)
-- [Testimonials](#testimonials)
 - [Build guide](#build-guide)
 - [Bill of Materials](#bill-of-materials)
   * [Required](#required)
@@ -31,6 +30,7 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd), but with an extr
 - [Keycaps](#keycaps)
 - [Switches](#switches)
 - [Tenting](#tenting)
+- [Testimonials](#testimonials)
 - [Hall of fame](#hall-of-fame)
 - [Equipment](#equipment)
 - [Videos](#videos)
@@ -68,12 +68,6 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 ## Archive
 
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
-
-## Testimonials
-
-* http://xahlee.info/kbd/corne_jorne_keyboard.html
-* https://github.com/BenRoe/awesome-mechanical-keyboard
-* https://habr.com/ru/post/526338/
 
 ## Build guide
 
@@ -466,6 +460,12 @@ Video:
 * https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
 
 ![](https://i.imgur.com/8XDR46h.jpg)
+
+## Testimonials
+
+* http://xahlee.info/kbd/corne_jorne_keyboard.html
+* https://github.com/BenRoe/awesome-mechanical-keyboard
+* https://habr.com/ru/post/526338/
 
 ## Hall of fame
 
