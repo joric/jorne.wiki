@@ -2,6 +2,9 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd), but with an extra keys for brackets and international layouts (44 total keys instead of 42 as on Corne).
 
+![image](https://user-images.githubusercontent.com/852547/122654192-28b74900-d163-11eb-99f0-500f0ee5597d.png)
+
+
 **Contents**
 - [Disclaimer](#disclaimer)
 - [TL;DR](#tldr)
