@@ -214,6 +214,14 @@ I don't know of wireless implementation so far. It's probably possible with stan
 
 * https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
 
+## Trackballs
+
+New! Pressure molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756): 
+
+* https://github.com/Yowkees/keyball/blob/main/keyball46/doc/rev1/buildguide_jp.md
+
+![image](https://user-images.githubusercontent.com/852547/123704288-f30b1200-d87e-11eb-9f53-375fbd25bca1.png)
+
 ## References
 
 * https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
