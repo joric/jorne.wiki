@@ -220,7 +220,7 @@ New! Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/
 
 * https://github.com/Yowkees/keyball/blob/main/keyball46/doc/rev1/buildguide_jp.md
 
-![image](https://user-images.githubusercontent.com/852547/123704288-f30b1200-d87e-11eb-9f53-375fbd25bca1.png)
+![image](https://user-images.githubusercontent.com/852547/123711276-a973f480-d889-11eb-945b-babc024f31fe.png)
 
 ## References
 
