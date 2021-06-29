@@ -216,7 +216,7 @@ I don't know of wireless implementation so far. It's probably possible with stan
 
 ## Trackballs
 
-New! Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756) (breakout PCB is closed source, needs special keyboard, uses PMW3360DM-T2QU sensor, same as in [Ploopy mouse](https://github.com/ploopyco/classic-trackball/wiki/1.-Introduction)):
+New! Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756) (breakout PCB is closed source, needs special keyboard, uses [PMW3360DM-T2QU](https://www.aliexpress.com/af/PMW3360DM%25252dT2QU.html) sensor, same as in [Ploopy mouse](https://github.com/ploopyco/classic-trackball/wiki/1.-Introduction)):
 
 * https://github.com/Yowkees/keyball/blob/main/keyball46/doc/rev1/buildguide_jp.md
 
