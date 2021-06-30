@@ -266,6 +266,8 @@ Plated cutouts are much more durable than exposed FR4 and generally look nicer.
 
 It's been confirmed a few times that it works with JLCPCB. You'd still have to break off the tabs though.
 
+**Upd**. It doesn't work anymore. They want slots to be 6 mm max, it's 13 mm. Don't even want to charge extra.
+
 ![](https://i.imgur.com/k9D6qiE.jpg)
 
 ### Elecrow
