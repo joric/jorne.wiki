@@ -17,22 +17,23 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
       * [SK6812MINI-E](#sk6812mini-e)
       * [WS2812B](#ws2812b)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
-- [PCB Manufacturers and Laser Cutting Services](#pcb-manufacturers-and-laser-cutting-services)
+- [PCB Manufacturers](#pcb-manufacturers)
   * [JLCPCB](#jlcpcb)
+- [Cases](#cases)
   * [Elecrow](#elecrow)
   * [AllPCB](#allpcb)
   * [GDCTECH](#gdctech)
   * [Ponoko](#ponoko)
   * [Laserboost](#laserboost)
   * [Bestcreating](#bestcreating)
+  * [Ready Made Cases](#ready-made-cases)
+  * [3D Printed Cases](#3d-printed-cases)  
 - [Switches and Keycaps](#switches-and-keycaps)
   * [Cherry MX Keycaps](#cherry-mx-keycaps)
   * [Kailh LP Keycaps](#kailh-lp-keycaps)
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
-- [Cases](#cases)
-  * [Factory Made Cases](#factory-made-cases)
-  * [3D Printed Cases](#3d-printed-cases)
+
 - [Alternative layouts](#alternative-layouts)
 - [Tenting](#tenting)
 - [Testimonials](#testimonials)
@@ -332,57 +333,7 @@ Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clon
 
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
 
-## Switches and Keycaps
-
-### Cherry MX Keycaps
-
-Cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
-
-* https://aliexpress.ru/item/33015029067.html
-
-Relatively cheap DSA 1u PBT blank keycaps:
-
-* https://www.aliexpress.com/item/32830177884.html (many colors including translucent black, ~$0.18 a cap)
-* https://www.aliexpress.com/item/32832417476.html ("cool jazz" opaque black ones, ~$0.18 a cap)
-
-Expensive MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards:
-
-* https://yushakobo.jp/shop/mda-ortho-void
-* https://booth.pm/ja/items/1359717
-
-### Kailh LP Keycaps
-
-Cheap Kailh LP Keycaps from Kailh, they sell in bulks:
-
-* https://aliexpress.com/item/32979973961.html (60 pcs/lot, concave clear keycaps are the best)
-* https://aliexpress.com/item/32915900901.html (backlit set, flat top, hurt your thumbs)
-
-Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them):
-
-* https://splitkb.com/products/mbk-choc-low-profile-keycaps
-* https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
-* https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918
-
-### Cherry MX Switches
-
-Cheapest silent switches, I recommend linear Outemu Silent White (grey are tactiles, yellow are stiff linears):
-
-* https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
-* https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
-* https://www.aliexpress.com/item/4000778436304.html (same on Aliexpress)
-* https://www.aliexpress.com/item/4000903885289.html (even cheaper)
-
-### Kailh LP Switches
-
-Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too short).
-
-* https://kprepublic.com/search?type=product&q=low+profile+switches
-
-Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so dead soldering only.
-
-## Cases
-
-### Factory Made Cases
+### Ready Made Cases
 
 **If you break extra keys off you get 100% original Corne** (it can use Corne cases from [littlekeyboards](https://www.littlekeyboards.com/collections/corne-cases), [keyhive](https://keyhive.xyz/corne) or [beekeeb](https://shop.beekeeb.com/product-category/case-plate/)). It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
 
@@ -436,6 +387,55 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 
 * https://github.com/Bastardkb/TBK-Mini (wireless: https://redd.it/mkibr1), PCBs are NOT opensouce https://bastardkb.com
 * https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
+
+
+## Switches and Keycaps
+
+### Cherry MX Keycaps
+
+Cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
+
+* https://aliexpress.ru/item/33015029067.html
+
+Relatively cheap DSA 1u PBT blank keycaps:
+
+* https://www.aliexpress.com/item/32830177884.html (many colors including translucent black, ~$0.18 a cap)
+* https://www.aliexpress.com/item/32832417476.html ("cool jazz" opaque black ones, ~$0.18 a cap)
+
+Expensive MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards:
+
+* https://yushakobo.jp/shop/mda-ortho-void
+* https://booth.pm/ja/items/1359717
+
+### Kailh LP Keycaps
+
+Cheap Kailh LP Keycaps from Kailh, they sell in bulks:
+
+* https://aliexpress.com/item/32979973961.html (60 pcs/lot, concave clear keycaps are the best)
+* https://aliexpress.com/item/32915900901.html (backlit set, flat top, hurt your thumbs)
+
+Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them):
+
+* https://splitkb.com/products/mbk-choc-low-profile-keycaps
+* https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
+* https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918
+
+### Cherry MX Switches
+
+Cheapest silent switches, I recommend linear Outemu Silent White (grey are tactiles, yellow are stiff linears):
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
+* https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
+* https://www.aliexpress.com/item/4000778436304.html (same on Aliexpress)
+* https://www.aliexpress.com/item/4000903885289.html (even cheaper)
+
+### Kailh LP Switches
+
+Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too short).
+
+* https://kprepublic.com/search?type=product&q=low+profile+switches
+
+Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so dead soldering only.
 
 
 ## Alternative layouts
