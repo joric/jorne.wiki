@@ -276,6 +276,10 @@ It's been confirmed a few times that it works with JLCPCB. You'd still have to b
 
 Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a quote).
 
+You can also buy glass screen protectors separately on Keyhive (there are LOTS of them!):
+
+* https://keyhive.xyz/shop/corne-helidox-oled-acrylic-covers
+
 You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html (color 502 is opaque black, so add comment about black translucent).
 
 * 5 full sets ([tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai), 289x198mm) costed $30 + $5.16 shipping (26 Aug 2019)
