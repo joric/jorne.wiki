@@ -33,7 +33,6 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
   * [Kailh LP Keycaps](#kailh-lp-keycaps)
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
-
 - [Alternative layouts](#alternative-layouts)
 - [Tenting](#tenting)
 - [Testimonials](#testimonials)
