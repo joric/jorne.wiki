@@ -17,11 +17,10 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
       * [SK6812MINI-E](#sk6812mini-e)
       * [WS2812B](#ws2812b)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
-- [PCB Manufacturers](#pcb-manufacturers)
+- [PCB Manufacturers and Laser Cutting Services](#pcb-manufacturers-and-laser-cutting-services)
   * [JLCPCB](#jlcpcb)
   * [Elecrow](#elecrow)
   * [AllPCB](#allpcb)
-- [Laser Cutting Services](#laser-cutting-services)
   * [GDCTECH](#gdctech)
   * [Ponoko](#ponoko)
   * [Laserboost](#laserboost)
@@ -181,7 +180,7 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 * **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
-## PCB Manufacturers
+## PCB Manufacturers and Laser Cutting Services
 
 ### JLCPCB
 
@@ -266,8 +265,6 @@ It's been confirmed a few times that it works with JLCPCB. You'd still have to b
 **Upd**. It doesn't work anymore. They want slots to be 6 mm max, it's 13 mm. They don't even want to charge extra.
 
 ![](https://i.imgur.com/k9D6qiE.jpg)
-
-## Laser Cutting Services
 
 ### Elecrow
 
