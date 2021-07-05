@@ -27,14 +27,14 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
   * [Laserboost](#laserboost)
   * [Bestcreating](#bestcreating)
   * [Ready Made Cases](#ready-made-cases)
-  * [3D Printed Cases](#3d-printed-cases)  
+  * [3D Printed Cases](#3d-printed-cases)
+  * [Tenting](#tenting)
 - [Switches and Keycaps](#switches-and-keycaps)
   * [Cherry MX Keycaps](#cherry-mx-keycaps)
   * [Kailh LP Keycaps](#kailh-lp-keycaps)
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
 - [Alternative layouts](#alternative-layouts)
-- [Tenting](#tenting)
 - [Testimonials](#testimonials)
 - [Hall of fame](#hall-of-fame)
 - [Equipment](#equipment)
@@ -387,6 +387,29 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 * https://github.com/Bastardkb/TBK-Mini (wireless: https://redd.it/mkibr1), PCBs are NOT opensouce https://bastardkb.com
 * https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
 
+### Tenting
+
+There are a few solutions aside from tilted/tenting case:
+
+* https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs, they cost $45 + shipping for a set of 6)
+
+![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
+
+* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod)
+
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
+
+Video:
+
+[![](http://img.youtube.com/vi/5c4P5cO1tKk/hqdefault.jpg)](https://youtu.be/5c4P5cO1tKk)
+
+* https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucks for the tripod)
+
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
+
+* https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
+
+![](https://i.imgur.com/8XDR46h.jpg)
 
 ## Switches and Keycaps
 
@@ -445,30 +468,6 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 * https://github.com/aroum/Watchman-layouts
 
 ![](https://i.imgur.com/lEEkaxx.png)
-
-## Tenting
-
-There are a few solutions aside from tilted/tenting case:
-
-* https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs, they cost $45 + shipping for a set of 6)
-
-![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
-
-* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod)
-
-![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
-
-Video:
-
-[![](http://img.youtube.com/vi/5c4P5cO1tKk/hqdefault.jpg)](https://youtu.be/5c4P5cO1tKk)
-
-* https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucks for the tripod)
-
-![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
-
-* https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
-
-![](https://i.imgur.com/8XDR46h.jpg)
 
 ## Testimonials
 
