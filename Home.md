@@ -17,10 +17,11 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
       * [SK6812MINI-E](#sk6812mini-e)
       * [WS2812B](#ws2812b)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
-- [PCB Manufacturers and laser cutting services](#pcb-manufacturers-and-laser-cutting-services)
+- [PCB Manufacturers](#pcb-manufacturers)
   * [JLCPCB](#jlcpcb)
   * [Elecrow](#elecrow)
   * [AllPCB](#allpcb)
+- [Laser Cutting Services](#laser-cutting-services)
   * [GDCTECH](#gdctech)
   * [Ponoko](#ponoko)
   * [Laserboost](#laserboost)
@@ -30,7 +31,9 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
   * [Kailh LP Keycaps](#kailh-lp-keycaps)
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
-- [3D Printing](#3d-printing)
+- [Cases](#cases)
+  * [Factory Made Cases](#factory-made-cases)
+  * [3D Printed Cases](#3d-printed-cases)
 - [Alternative layouts](#alternative-layouts)
 - [Tenting](#tenting)
 - [Testimonials](#testimonials)
@@ -51,11 +54,6 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 ## TL;DR
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to JLCPCB here: https://cart.jlcpcb.com/quote (select 5 pcs, black mask, do not change anything else). Pay whatever they ask for it. Read this wiki for two weeks. Get your PCBs in the mail. 
-
-**If you break extra keys off you get 100% original Corne** (it can use Corne cases from [littlekeyboards](https://www.littlekeyboards.com/collections/corne-cases), [keyhive](https://keyhive.xyz/corne) or [beekeeb](https://shop.beekeeb.com/product-category/case-plate/)). It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
-
-
-
 
 ## Firmware
 
@@ -154,7 +152,6 @@ You may try replacing WS2812 with reverse-mount WS2812-MINI-E but you'd need a l
 
 ![image](https://user-images.githubusercontent.com/852547/120986148-b6735b80-c795-11eb-88cb-803d50c6d19d.png)
 
-
 ### Optional (standoffs and screws)
 
 * [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm or 6mm - 10 pcs, 10mm - 4 pcs), same seller
@@ -184,7 +181,7 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 * **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
-## PCB Manufacturers and laser cutting services
+## PCB Manufacturers
 
 ### JLCPCB
 
@@ -270,15 +267,13 @@ It's been confirmed a few times that it works with JLCPCB. You'd still have to b
 
 ![](https://i.imgur.com/k9D6qiE.jpg)
 
+## Laser Cutting Services
+
 ### Elecrow
 
 * https://www.elecrow.com
 
 Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a quote).
-
-You can also buy glass screen protectors separately on Keyhive (there are LOTS of them!):
-
-* https://keyhive.xyz/shop/corne-helidox-oled-acrylic-covers
 
 You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html (color 502 is opaque black, so add comment about black translucent).
 
@@ -340,8 +335,6 @@ Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clon
 
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
 
-
-
 ## Switches and Keycaps
 
 ### Cherry MX Keycaps
@@ -390,7 +383,24 @@ Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too 
 
 Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so dead soldering only.
 
-## 3D Printing
+
+## Cases
+
+### Shops
+
+## Cases
+
+### Factory Made Cases
+
+**If you break extra keys off you get 100% original Corne** (it can use Corne cases from [littlekeyboards](https://www.littlekeyboards.com/collections/corne-cases), [keyhive](https://keyhive.xyz/corne) or [beekeeb](https://shop.beekeeb.com/product-category/case-plate/)). It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
+
+You can also buy glass screen protectors separately on Keyhive (there are LOTS of them!):
+
+* https://keyhive.xyz/shop/corne-helidox-oled-acrylic-covers
+
+![image](https://user-images.githubusercontent.com/852547/124509587-b47bd700-ddeb-11eb-9e95-4dff5b326c07.png)
+
+### 3D Printed Cases
 
 There is also 3D case on thingiverse, check it out:
 
