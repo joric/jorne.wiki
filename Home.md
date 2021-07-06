@@ -107,6 +107,16 @@ Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nr
 
 ### Optional (RGB LEDs)
 
+LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key, LED mapping:
+
+[![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
+
+Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
+
+[![](https://img.youtube.com/vi/aRs_QNY3y_8/0.jpg)](https://youtu.be/aRs_QNY3y_8?t=38)
+
+There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on Jorne 2.x. You WILL however need them for [Jorne V3](https://github.com/joric/jorne/tree/jorne/corne-cherry/pcb_v3) (the version with two non-symmetrical PCBs laid out on a single sheet). Also Jorne V3 needs large planar 2812B LEDs for backlighting.
+
 #### SK6812MINI
 
 Jorne V2.1 only. Note reversible PCBs are much cheaper than 2 different PCBs for V3.
@@ -140,18 +150,6 @@ You may also try replacing WS2812 with reverse-mount WS2812-MINI-E but you'd nee
 Don't overheat top-mount WS2812 if you're using a fan either, or you end up with something like this (it still works, but it doesn't look too well, maybe just use an iron, pins stick out a little bit).
 
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
-
-#### Soldering LEDs
-
-LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key, LED mapping:
-
-[![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
-
-Use 220-230C for soldering or you overheat and kill the LEDs. Educational video:
-
-[![](https://img.youtube.com/vi/aRs_QNY3y_8/0.jpg)](https://youtu.be/aRs_QNY3y_8?t=38)
-
-There are also reverse mount [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) (with E) - they are easier to solder but they won't work on Jorne 2.x. You WILL however need them for [Jorne V3](https://github.com/joric/jorne/tree/jorne/corne-cherry/pcb_v3) (the version with two non-symmetrical PCBs laid out on a single sheet). Also Jorne V3 needs large planar 2812B LEDs for backlighting.
 
 ### Optional (standoffs and screws)
 
