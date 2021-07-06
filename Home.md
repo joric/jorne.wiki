@@ -113,17 +113,15 @@ Jorne V2.1 only. Note reversible PCBs are much cheaper than 2 different PCBs for
 
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) 3.5mm LEDs, 12 (6 per half) for ambient, 56 for full RGB ($9.74 for 100 pcs)
 
-![image](https://user-images.githubusercontent.com/852547/120986104-ac515d00-c795-11eb-93a5-83149484aa41.png)
-
 ![](https://i.imgur.com/I8zzeaQ.png)
 
 You can't replace WS2812 with top-mount SK6812 because pinout is rotated by 90 and pins don't reach the pads in this position (this LED is upside down so you can see the pins, imagine it's flipped).
 
+![image](https://user-images.githubusercontent.com/852547/120986104-ac515d00-c795-11eb-93a5-83149484aa41.png)
+
 #### SK6812MINI-E
 
 Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/collections/new-products/products/corne-mx-hotswap-pcb-kit-v3), left and right, laid out on a large sheet). 
-
-![image](https://user-images.githubusercontent.com/852547/120986148-b6735b80-c795-11eb-88cb-803d50c6d19d.png)
 
 * [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) Reverse-mount LEDs for switches, need 44 (Jorne V3 only)
 
@@ -131,15 +129,17 @@ Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/c
 
 You may also try replacing WS2812 with reverse-mount WS2812-MINI-E but you'd need a lot of solder because there's about 1 mm gap from the pins to the board.
 
+![image](https://user-images.githubusercontent.com/852547/120986148-b6735b80-c795-11eb-88cb-803d50c6d19d.png)
+
 #### WS2812B
 
 * [WS2812B](https://www.aliexpress.com/item/32623583544.html) large 5mm LEDs for ambient, need 12 (Jorne V3 only)
 
-![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
+![](https://i.imgur.com/5BnLvYh.png)
 
 Don't overheat top-mount WS2812 if you're using a fan either, or you end up with something like this (it still works, but it doesn't look too well, maybe just use an iron, pins stick out a little bit).
 
-![](https://i.imgur.com/5BnLvYh.png)
+![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
 
 #### Soldering LEDs
 
