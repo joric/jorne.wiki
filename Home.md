@@ -125,7 +125,7 @@ Jorne V2.1 only. Note reversible PCBs are much cheaper than 2 different PCBs for
 
 ![](https://i.imgur.com/I8zzeaQ.png)
 
-You can't replace WS2812 with top-mount SK6812 because pinout is rotated by 90 and pins don't reach the pads in this position (this LED is upside down so you can see the pins, imagine it's flipped).
+SK6812MINI pinout is different from WS2812, it's rotated by 90 and pins don't reach the pads in this position. So you can't replace WS2812 with top-mount SK6812MINI. That's how it SK6812MINI looks on a WS2812 footprint (it is upside down so you can see the pins, imagine it's flipped):
 
 ![image](https://user-images.githubusercontent.com/852547/120986104-ac515d00-c795-11eb-93a5-83149484aa41.png)
 
@@ -137,7 +137,7 @@ Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/c
 
 ![](https://i.imgur.com/urkBRZl.png)
 
-You may also try replacing WS2812 with reverse-mount WS2812-MINI-E but you'd need a lot of solder because there's about 1 mm gap from the pins to the board.
+You may also use SK68128MINI-E to replace large WS2812s but you'd need a lot of solder because there's about 1 mm gap from the pins to the board:
 
 ![image](https://user-images.githubusercontent.com/852547/120986148-b6735b80-c795-11eb-88cb-803d50c6d19d.png)
 
