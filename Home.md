@@ -107,7 +107,7 @@ Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nr
 
 ### Optional (RGB LEDs)
 
-You would need different LEDs for different Jorne versions (you need to solder ambient LEDs for per-key to work):
+You need different LEDs for different versions (you have to solder ambient LEDs first, they use the same strip):
 
 * Jorne V2.1: all leds are the same, 56 SK6812MINI (12 ambient + 44 per-key).
 * Jorne V3: 2 types of LEDs: 12 WS2812B (ambient) + 44 SK6812MINI-E (per-key)
