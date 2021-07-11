@@ -107,6 +107,11 @@ Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nr
 
 ### Optional (RGB LEDs)
 
+You would need different LEDs for different Jorne versions:
+
+* Jorne V2.1: all leds are the same, 56 SK6812MINI (12 ambient + 44 per-key optional LEDs).
+* Jorne V3: 2 types of LEDs: 12 WS2812B for ambient + 44 per-key optional SK6812MINI-E LEDs.
+
 LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key, LED mapping:
 
 [![](https://i.imgur.com/wLeU6Vn.jpg)](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md)
