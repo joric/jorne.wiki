@@ -131,6 +131,8 @@ SK6812MINI pinout is different from WS2812, it's rotated by 90 and pins don't re
 
 #### SK6812MINI-E
 
+SK6812MINI-E is much closer to WS2812B than SK6812MINI, the pinout is the same, there's no 90 degree rotation.
+
 Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/collections/new-products/products/corne-mx-hotswap-pcb-kit-v3), left and right, laid out on a large sheet). 
 
 * [SK6812MINI-E](https://www.aliexpress.com/item/4000475685852.html) Reverse-mount LEDs for switches, need 44 (Jorne V3 only)
