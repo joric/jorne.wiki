@@ -233,6 +233,7 @@ Panasonic barrel encoder, EVQWGD001, pretty popular lately, sells on Aliexpres:
 Examples:
 
 * https://kbd.news/A-low-profile-portable-BLE-design-564.html
+
 ![](https://kbd.news/pic/2021/24/564.jpg)
 
 * https://kbd.news/Rollow-with-thumb-encoders-627.html
