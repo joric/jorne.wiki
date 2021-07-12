@@ -1,15 +1,8 @@
 Related (New!): [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point) and https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 
-## Video
-
-[![](http://img.youtube.com/vi/n0glg52_nSw/0.jpg)](https://youtu.be/n0glg52_nSw)
-
-You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
-
-There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are input for PS/2), so just define left and right mouse buttons in your layout.
-
 **Contents**
 
+- [Video](#video)
 - [Alternatives](#alternatives)
 - [Trackpoints](#trackpoints)
   * [Where to buy](#where-to-buy)
@@ -33,6 +26,15 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 - [Encoders](#encoders)
   * [EVQWGD001](#evqwgd001)
 - [References](#references)
+
+
+## Video
+
+[![](http://img.youtube.com/vi/n0glg52_nSw/0.jpg)](https://youtu.be/n0glg52_nSw)
+
+You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
+
+There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are input for PS/2), so just define left and right mouse buttons in your layout.
 
 
 ## Alternatives
