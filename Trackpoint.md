@@ -222,6 +222,23 @@ New! Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/
 
 ![image](https://user-images.githubusercontent.com/852547/123711276-a973f480-d889-11eb-945b-babc024f31fe.png)
 
+## Encoders
+
+### EVQWGD001
+
+Panasonic barrel encoder, EVQWGD001, pretty popular lately, sells on Aliexpres:
+
+* https://www.aliexpress.com/item/32990950196.html
+
+Examples:
+
+* https://kbd.news/A-low-profile-portable-BLE-design-564.html
+![](https://kbd.news/pic/2021/24/564.jpg)
+
+* https://kbd.news/Rollow-with-thumb-encoders-627.html
+
+![](https://kbd.news/pic/2021/26/627.jpg)
+
 ## References
 
 * https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
