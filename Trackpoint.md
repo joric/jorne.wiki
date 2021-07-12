@@ -1,5 +1,32 @@
 Related (New!): [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point) and https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 
+**Contents**
+
+- [Video](#video)
+- [Alternatives](#alternatives)
+- [Trackpoints](#trackpoints)
+  * [Where to buy](#where-to-buy)
+  * [T60/T400 Trackpoint](#t60-t400-trackpoint)
+  * [T40/R40 Trackpoint](#t40-r40-trackpoint)
+  * [R61 Trackpoint](#r61-trackpoint)
+  * [Size comparison](#size-comparison)
+  * [Firmware changes](#firmware-changes)
+- [Other trackpoints](#other-trackpoints)
+  * [Flexpoint module](#flexpoint-module)
+  * [SK8707](#sk8707)
+  * [Namando K9](#namando-k9)
+  * [ARM support](#arm-support)
+- [Touchpads](#touchpads)
+  * [PS/2 Touchpads](#ps-2-touchpads)
+  * [MTCH6102-based](#mtch6102-based)
+  * [MPR121-based](#mpr121-based)
+- [Wireless version](#wireless-version)
+- [Trackballs](#trackballs)
+  * [PMW3360DM-T2QU](#pmw3360dm-t2qu)
+- [Encoders](#encoders)
+  * [EVQWGD001](#evqwgd001)
+- [References](#references)
+
 ## Video
 
 [![](http://img.youtube.com/vi/n0glg52_nSw/0.jpg)](https://youtu.be/n0glg52_nSw)
@@ -215,6 +242,8 @@ I don't know of wireless implementation so far. It's probably possible with stan
 * https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
 
 ## Trackballs
+
+### PMW3360DM-T2QU
 
 New! Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756) (breakout PCB is closed source, needs special keyboard, uses [PMW3360DM-T2QU](https://www.aliexpress.com/af/PMW3360DM%25252dT2QU.html) sensor, same as in [Ploopy mouse](https://github.com/ploopyco/classic-trackball/wiki/1.-Introduction)):
 
