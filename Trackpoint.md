@@ -214,7 +214,7 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 
 ### PS/2 Touchpads
 
-You can try buying a PS/2 touchpad, should work about the same as the trackpoint:
+You can try PS/2 touchpad, should work with the same hardware driver as all the PS/2 lenovo trackpoints:
 
 * https://ergonomictouchpad.com/mini_touchpad.php
 
