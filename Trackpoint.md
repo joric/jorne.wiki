@@ -1,5 +1,3 @@
-Related (New!): [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point) and https://github.com/manna-harbour/crkbd/tree/master/trackpoint
-
 **Contents**
 
 - [Video](#video)
@@ -83,6 +81,9 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 ![t40](https://i.imgur.com/SlLxLln.jpg)
 
 ### R61 Trackpoint
+
+* [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point)
+* https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 
 Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it needs to be cut in half, this one is already split):
 
