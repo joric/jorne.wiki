@@ -1,8 +1,10 @@
 ### ALLPCB.com
 
-Totally free PCBs on https://allpcb.com (free shipping also). 100x150mm 5 pcs allowed (5 x 0.015 m^2), enough for 5 Jorne v2.1.
+100x150mm 5 pcs allowed (5 x 0.015 m^2), enough for 5 Jorne v2.1.
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
+
+**It's totally free, free shipping also. You pay nothing!**
 
 Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large).
 
@@ -17,7 +19,7 @@ Go to https://allpcb.com use given dimensions, 5 pcs, click "Quote" it should br
 
 * In the comment form write something like "do not add extra metallization, cut over PTH"
 * When you add the order to the basket you can upload gerbers.
-* Audit takes about a hour. You pay nothing! They sometimes even put +1..2 extra PCBs.
+* Audit takes about a hour. They sometimes even put +1..2 extra PCBs.
 
 **Issues**
 
