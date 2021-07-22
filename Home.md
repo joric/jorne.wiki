@@ -302,6 +302,8 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 
 ### AllPCB
 
+**New!** You can now order free PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.
+
 * https://www.allpcb.com/online_pcb_quote.html
 
 Makes aluminum plates for cheap ($1.7 a pcs plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
