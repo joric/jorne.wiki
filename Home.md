@@ -10,7 +10,7 @@ How to order: download [jorne-classic-2.1-gerbers.zip](https://github.com/joric/
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
-When you add the order to the basket you can upload gerbers, in the comment form write something like "do not add extra metallization, cut over PTH", audit takes about a hour, fabrication takes about a day.
+When you add the order to the basket you can upload gerbers, in the comment form write something like "do not add extra metallization, cut over PTH", audit takes about a hour, fabrication takes about a day. You pay nothing!
 
 Issues:
 
