@@ -4,7 +4,7 @@
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
-Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large).
+Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
 
 (You upload gerbers in the very end when you add the order to the basket.)
 
