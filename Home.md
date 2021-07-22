@@ -1,5 +1,7 @@
 Welcome to the Jorne keyboard hardware wiki!
 
+Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
+
 ### Free PCBs on ALLPCB.com
 
 * **New!** [Free PCBs](https://www.allpcb.com/activity/free-pcb-prototype-2021.html) on allpcb.com (free shipping also). 100x150 5 pcs allowed, enough for 5 free Jorne v2.1 PCBs. How to order free PCBs: download [2.1 gerbers]([jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip)), go to https://allpcb.com use dimensions 93 x 154 mm, 5 pcs, click "Quote" it should bring you to the "order now button (you can choose mask also but it is limited to white or green color only):
@@ -8,7 +10,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 When you add the order to the basket you can upload gerbers, in the comment form write something like "do not add extra metallization, cut over PTH", audit takes about a hour, fabrication takes about a day. They even put extra PCBs so you may get 6-7 instead of 5!
 
-Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
+
 
 **Contents**
 - [Disclaimer](#disclaimer)
