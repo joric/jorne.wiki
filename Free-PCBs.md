@@ -15,7 +15,7 @@ How to order: download [jorne-classic-2.1-gerbers.zip](https://github.com/joric/
 Issues:
 
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
-* "The hole is on the slot. Should we make as PTH or NPTH?", say you don't need extra metallization, OK to cut over PTH.
+* "The hole is on the slot. Should we make as PTH or NPTH?", say "do not add extra metallization, cut over PTH".
 
 The reason they ask for extra metallization is this, you can assure them it's okay to cut over the PTH (Plated) hole and leave
 slots as is (Non-Plated, NPTH):
