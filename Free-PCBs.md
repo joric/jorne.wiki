@@ -17,6 +17,7 @@ Issues:
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
 * "The hole is on the slot. Should we make as PTH or NPTH?", say you don't need extra metallization, OK to cut over PTH.
 
-The reason they ask for extra metallization is this, you can assure them it's okay to cut over the PTH (Plated) hole:
+The reason they ask for extra metallization is this, you can assure them it's okay to cut over the PTH (Plated) hole and leave
+slots as is (Non-Plated, NPTH):
 
 ![image](https://user-images.githubusercontent.com/852547/126597297-4ef687d4-2548-4725-8cc8-8693a39eff96.png)
