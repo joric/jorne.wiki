@@ -290,6 +290,8 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
+## Cases
+
 ### Elecrow
 
 * https://www.elecrow.com
