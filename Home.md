@@ -4,6 +4,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
+When you add the order to the basket you can upload gerbers, in the comment form write something like "do not add extra metallization, cut over PTH", audit takes about a hour, fabrication takes about a day. They even put extra PCBs so you may get 6-7 instead of 5!
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
