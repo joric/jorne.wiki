@@ -19,9 +19,7 @@ Go to https://allpcb.com use given dimensions, 5 pcs, click "Quote" it should br
 * When you add the order to the basket you can upload gerbers.
 * Audit takes about a hour. You pay nothing! They sometimes even put +1..2 extra PCBs.
 
-
-
-Issues:
+**Issues**
 
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
 * "The hole is on the slot. Should we make as PTH or NPTH?", say "do not add extra metallization, cut over PTH".
