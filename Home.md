@@ -1,6 +1,6 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-* **New!** [Free PCBs](https://www.allpcb.com/activity/free-pcb-prototype-2021.html) on allpcb.com (totally free). Maximum 100x150 5 pcs allowed, so you can order 5 jorne v2.1 PCBs for free.
+* **New!** [Free PCBs](https://www.allpcb.com/activity/free-pcb-prototype-2021.html) on allpcb.com (free shipping also). 100x150 5 pcs allowed, enough for 5 free Jorne v2.1 PCBs.
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
