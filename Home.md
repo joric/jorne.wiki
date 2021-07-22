@@ -14,8 +14,8 @@ When you add the order to the basket you can upload gerbers, in the comment form
 
 Issues:
 
-* They may not allow the same mass produced PCBs so you might need to modify/rename files.
-* They may ask about metallization in slots, say you don't need it, it's okay to cut over PTH.
+* "Upload failed, please do not split same PCB design into two orders" - repack/rename gerber files.
+* "The hole is on the slot. Should we make as PTH or NPTH?", say you don't need extra metallization, cut over PTH.
 
 **Contents**
 - [Disclaimer](#disclaimer)
