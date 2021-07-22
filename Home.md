@@ -14,7 +14,7 @@ When you add the order to the basket you can upload gerbers, in the comment form
 
 Issues:
 
-* "Upload failed, please do not split same PCB design into two orders" - repack/rename gerber files.
+* "Upload failed, please do not split same PCB design into two orders" - try to repack/rename gerber file(s).
 * "The hole is on the slot. Should we make as PTH or NPTH?", say you don't need extra metallization, cut over PTH.
 
 **Contents**
