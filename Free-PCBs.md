@@ -12,7 +12,7 @@ How to order: download [jorne-classic-2.1-gerbers.zip](https://github.com/joric/
 * When you add the order to the basket you can upload gerbers.
 * Audit takes about a hour. You pay nothing! They sometimes even put +1..2 extra PCBs.
 
-You can also order Corne PCBs from here https://github.com/foostan/crkbd/releases/tag/corne-cherry-v2.1.0 (dimensions are 92 x 134 mm).
+You can also order Corne 2.1 PCBs from the [releases](https://github.com/foostan/crkbd/releases/tag/corne-cherry-v2.1.0) section, (dimensions are 92 x 134 mm).
 
 Issues:
 
