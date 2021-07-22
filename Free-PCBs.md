@@ -13,7 +13,7 @@ Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too larg
 * [corne-classic-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-classic-v2.0.0/corne-classic-gerber.zip), (Corne classic 2.1, 92 x 134 mm)
 * [corne-cherry-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-cherry-v2.1.0/corne-cherry-gerber.zip), (Corne hotswap 2.1 92 x 134 mm)
 
-Use given dimensions, 5 pcs, click "Quote" it should bring you to the "order now" button (you can choose mask first but it's limited to white or green color only):
+Go to https://allpcb.com, use given dimensions, 5 pcs, click "Quote" it should bring you to the "order now" button (you can choose mask first but it's limited to white or green color only):
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
