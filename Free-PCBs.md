@@ -9,11 +9,14 @@ How to order: download [jorne-classic-2.1-gerbers.zip](https://github.com/joric/
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
 * When you add the order to the basket you can upload gerbers.
-* In the comment form write something like "do not add extra metallization, cut over PTH" (see [image](https://user-images.githubusercontent.com/852547/126597297-4ef687d4-2548-4725-8cc8-8693a39eff96.png))
-
+* In the comment form write something like "do not add extra metallization, cut over PTH"
 * Audit takes about a hour. You pay nothing! They sometimes even put +1..2 extra PCBs.
 
 Issues:
 
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
 * "The hole is on the slot. Should we make as PTH or NPTH?", say you don't need extra metallization, OK to cut over PTH.
+
+The reason they ask for extra metallization is this (you can assure the it's okay to cut over):
+
+![image](https://user-images.githubusercontent.com/852547/126597297-4ef687d4-2548-4725-8cc8-8693a39eff96.png)
