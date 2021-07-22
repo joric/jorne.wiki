@@ -1,6 +1,8 @@
 ### ALLPCB.com
 
-[Free PCBs](https://www.allpcb.com/activity/free-pcb-prototype-2021.html) on allpcb.com (free shipping also). 100x150 5 pcs allowed, enough for 5 free Jorne v2.1 PCBs.
+Free PCBs on https://allpcb.com (free shipping also). 100x150 5 pcs allowed, enough for 5 free Jorne v2.1 PCBs.
+
+* https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
 How to order: download [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip), go to https://allpcb.com use dimensions 93 x 154 mm, 5 pcs, click "Quote" it should bring you to the "order now" button (you can choose mask also but it is limited to white or green color only):
 
