@@ -18,6 +18,7 @@ Go to https://allpcb.com, use given dimensions, 5 pcs, click "Quote" it should b
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
 * In the comment form write something like "do not add extra metallization, cut over PTH"
+* Use HK shipping, DHL shipping sometimes fails. Try VPN if you're not getting free stuff.
 * Audit takes about a hour. They sometimes even put +1..2 extra PCBs.
 
 **Issues**
