@@ -15,18 +15,18 @@ Trackpoints are the best option if you need mouse control. Unlike joysticks they
   * [Flexpoint module](#flexpoint-module)
   * [SK8707](#sk8707)
   * [Namando K9](#namando-k9)
-  * [ARM support](#arm-support)
+  * [AS5013](#as5013)
 - [Touchpads](#touchpads)
   * [PS/2 Touchpads](#ps-2-touchpads)
   * [MTCH6102-based](#mtch6102-based)
   * [MPR121-based](#mpr121-based)
-- [Wireless version](#wireless-version)
 - [Trackballs](#trackballs)
   * [PMW3360DM-T2QU](#pmw3360dm-t2qu)
 - [Encoders](#encoders)
   * [EVQWGD001](#evqwgd001)
+- [Wireless version](#wireless-version)
+- [ARM support](#arm-support)
 - [References](#references)
-
 
 ## Video
 
@@ -200,17 +200,13 @@ Sells for $10 in small batches, $7 in bulks.
 
 ![](https://sc01.alicdn.com/kf/H96083b64bd5340628b6c94f7f6a12b3dW.jpg)
 
-### ARM support
+### AS5013
 
-PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
+* https://ams.com/as5013adapterboard
 
-_Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
+The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contactless miniature joystick. By moving the EasyPoint module on the front side of the board it is possible to check the functionality of the AS5013. To connect the AS5013 on the adapter board to a microcontroller the single row 2.54mm 8-pin header is used. The adapter board can be easily connected to an existing application.
 
-* https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
-* https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
-* https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
-* https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
-* https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
+![](https://cdnamscom.azureedge.net/o/imageoptim/resize/documents/20143/36005/AS5013_IM000186_1-00.png)
 
 ## Touchpads
 
@@ -240,12 +236,6 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 ![](https://i.imgur.com/9H5cdyA.png)
 
-## Wireless version
-
-I don't know of wireless implementation so far. It's probably possible with standard Pro Micro and UART wireless module but haven't been done on nRF52840-based keyboards just yet. I'll post updates here:
-
-* https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
-
 ## Trackballs
 
 ### PMW3360DM-T2QU
@@ -273,6 +263,24 @@ Examples:
 * https://kbd.news/Rollow-with-thumb-encoders-627.html
 
 ![](https://kbd.news/pic/2021/26/627.jpg)
+
+## Wireless version
+
+I don't know of wireless implementation so far. It's probably possible with standard Pro Micro and UART wireless module but haven't been done on nRF52840-based keyboards just yet. I'll post updates here:
+
+* https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
+
+## ARM support
+
+PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
+
+_Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
+
+* https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
+* https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
+* https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
+* https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
+* https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
 
 ## References
 
