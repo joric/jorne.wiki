@@ -1,3 +1,5 @@
+Trackpoint is the best option if you need mouse control. It's been confirmed that it works at 3.3V, see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article.
+
 **Contents**
 
 - [Video](#video)
