@@ -206,6 +206,8 @@ Sells for $10 in small batches, $7 in bulks.
 
 The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contactless miniature joystick. By moving the EasyPoint module on the front side of the board it is possible to check the functionality of the AS5013. To connect the AS5013 on the adapter board to a microcontroller the single row 2.54mm 8-pin header is used. The adapter board can be easily connected to an existing application.
 
+* https://youtu.be/CYoGwlWlGyo The waterproof EasyPoint™ presented by austriamicrosystems
+
 ![](https://cdnamscom.azureedge.net/o/imageoptim/resize/documents/20143/36005/AS5013_IM000186_1-00.png)
 
 ## Touchpads
