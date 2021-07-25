@@ -74,7 +74,7 @@ Miniature blackberry trackballs are the worst. [Germ | gboards.ca](https://disco
 
 ![t60](https://i.imgur.com/SoFCdMr.jpg)
 
-The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way). They work from 5V but they can use 3.3V also.
+The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way). They are 5V tolerant.
 
 ### T40/R40 Trackpoint
 
