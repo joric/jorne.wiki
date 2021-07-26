@@ -3,7 +3,7 @@ Welcome to the Jorne keyboard hardware wiki!
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
 * **New!** You can now order free PCBs (totally free, free shipping also)! See [[Free PCBs]] article.
-ca
+
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 **Contents**
@@ -121,7 +121,6 @@ Notes
 * It's implied that countersink screws are the same length as non-countersink screws.
 * Tilting/tenting bolts are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
 * 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
-
 * Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
 * Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
 * Use 8mm brass standoffs for 1.5mm steel or aluminum or FR4 plates
