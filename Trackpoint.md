@@ -249,7 +249,7 @@ Aka The Ploopy Trackball, released under GPLv3.
 * https://github.com/ploopyco/classic-trackball
 * https://github.com/ploopyco/classic-trackball/wiki
 
-![image](https://user-images.githubusercontent.com/852547/126976591-7d2c1674-2c75-49c9-9589-a3e1d08c56b8.png)
+[![image](https://user-images.githubusercontent.com/852547/126976591-7d2c1674-2c75-49c9-9589-a3e1d08c56b8.png)](https://github.com/ploopyco/classic-trackball/wiki/3.-Enclosure-assembly#step-22-all-done)
 
 #### Keyball46
 
