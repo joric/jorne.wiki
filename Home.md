@@ -109,7 +109,10 @@ Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nr
 
 ### Optional (standoffs and screws)
 
-* [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm or 6mm - 10 pcs, 10mm - 4 pcs), same seller
+Most of screws and standoffs here are from the same seller (Nainine), use Aliexpres Saver Shipping everywhere.
+
+* [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs)
+* [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm or 6mm - 10 pcs, 10mm - 4 pcs)
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), same seller
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
