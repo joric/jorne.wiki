@@ -122,6 +122,21 @@ Notes
 * Tilting/tenting bolts are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
 * 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
 
+* Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
+* Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
+* Use 8mm brass standoffs for 1.5mm steel or aluminum or FR4 plates
+* Nylon standoffs are too thick for the PCB holes, don't buy nylon!
+* Kailh LP swiches don't need the top plate but if anything it's 2 mm max (1.2 mm to snap in).
+
+PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
+
+![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
+
+* **Use 1.5mm plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
+* **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
+* **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
+
+
 ### Optional (RGB LEDs)
 
 You need different LEDs for different versions (you have to solder ambient LEDs first, they use the same strip):
@@ -176,20 +191,6 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
-
-* Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
-* Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
-* Use 8mm brass standoffs for 1.5mm steel or aluminum or FR4 plates
-* Nylon standoffs are too thick for the PCB holes, don't buy nylon!
-* Kailh LP swiches don't need the top plate but if anything it's 2 mm max (1.2 mm to snap in).
-
-PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
-
-![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
-
-* **Use 1.5mm plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
-* **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
-* **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
 ## PCB Manufacturers and Laser Cutting Services
 
