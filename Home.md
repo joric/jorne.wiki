@@ -16,11 +16,11 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 - [Bill of Materials](#bill-of-materials)
   * [Required](#required)
   * [Optional (sockets, etc)](#optional-sockets-etc)
+  * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
   * [Optional (RGB LEDs)](#optional-rgb-leds)
       * [SK6812MINI](#sk6812mini)
       * [SK6812MINI-E](#sk6812mini-e)
       * [WS2812B](#ws2812b)
-  * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
 - [PCB Manufacturers](#pcb-manufacturers)
   * [JLCPCB](#jlcpcb)
   * [AllPCB](#allpcb)
@@ -107,6 +107,21 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 
 Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nrfmicro/wiki/Sockets) article (nRFMicro wiki).
 
+### Optional (standoffs and screws)
+
+* [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm or 6mm - 10 pcs, 10mm - 4 pcs), same seller
+* [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), same seller
+* [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
+* [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
+* [(Optional) M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2x10mm), they are just nice.
+* [(Optional) M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
+
+Notes
+
+* It's implied that countersink screws are the same length as non-countersink screws.
+* Tilting/tenting bolts are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
+* 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
+
 ### Optional (RGB LEDs)
 
 You need different LEDs for different versions (you have to solder ambient LEDs first, they use the same strip):
@@ -159,21 +174,6 @@ You may also use SK68128MINI-E to replace large WS2812s but you'd need a lot of 
 Don't overheat top-mount WS2812 if you're using a fan either, or you end up with something like this (it still works, but it doesn't look too well, maybe just use an iron, pins stick out a little bit).
 
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
-
-### Optional (standoffs and screws)
-
-* [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm or 6mm - 10 pcs, 10mm - 4 pcs), same seller
-* [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), same seller
-* [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
-* [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
-* [(Optional) M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2x10mm), they are just nice.
-* [(Optional) M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
-
-Notes
-
-* It's implied that countersink screws are the same length as non-countersink screws.
-* Tilting/tenting bolts are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
-* 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
