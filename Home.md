@@ -167,6 +167,7 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
 * [(Optional) M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2x10mm), they are just nice.
+* [(Optional) M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
 Notes
 
