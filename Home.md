@@ -3,7 +3,7 @@ Welcome to the Jorne keyboard hardware wiki!
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
 * **New!** You can now order free PCBs (totally free, free shipping also)! See [[Free PCBs]] article.
-
+ca
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 **Contents**
@@ -166,6 +166,7 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 * [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), same seller
 * [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
+* [(Optional) M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2x10mm), they are just nice.
 
 Notes
 
