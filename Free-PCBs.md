@@ -12,11 +12,11 @@ Go to this address:
 
 Use given dimensions (see gerbers below), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
 
-Click "Quote" it should bring you to the "order now" button with the "free" label before it. 
+Click "Quote" it should bring you to the "order now" button with the "free" label before it. Click the button.
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
-Click the button. You upload gerbers in the very end when you add the order to the basket.
+You upload gerbers in the very end when you add the order to the basket.
 
 * In the comment form write something like "do not add extra metallization, cut over PTH"
 * Use HK shipping, DHL shipping sometimes fails. Try VPN if you're not getting free stuff.
