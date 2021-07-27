@@ -16,7 +16,11 @@ Click "Quote" it should bring you to the "order now" button with the "free" labe
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
-Click the button, open the basket. You upload gerbers in the very end when you add the order to the basket.
+Click the button. You upload gerbers in the very end when you add the order to the basket.
+
+* In the comment form write something like "do not add extra metallization, cut over PTH"
+* Use HK shipping, DHL shipping sometimes fails. Try VPN if you're not getting free stuff.
+* Audit takes about a hour. They sometimes even put +1..2 extra PCBs.
 
 Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
 
@@ -24,12 +28,6 @@ Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too larg
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) Jorne-hotswap 2.1 (93 x 154 mm)
 * [corne-classic-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-classic-v2.0.0/corne-classic-gerber.zip), Corne-classic 2.1 (93 x 134 mm)
 * [corne-cherry-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-cherry-v2.1.0/corne-cherry-gerber.zip), Corne-hotswap 2.1 (93 x 134 mm)
-
-Misc:
-
-* In the comment form write something like "do not add extra metallization, cut over PTH"
-* Use HK shipping, DHL shipping sometimes fails. Try VPN if you're not getting free stuff.
-* Audit takes about a hour. They sometimes even put +1..2 extra PCBs.
 
 **Issues**
 
