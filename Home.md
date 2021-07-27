@@ -471,7 +471,7 @@ Cheapest silent switches:
 * https://www.aliexpress.com/item/4000778436304.html (same on Aliexpress)
 * https://www.aliexpress.com/item/4000903885289.html (even cheaper)
 
-White switches are linear (similar to cherry silent red), grey are tactile (similar to gateron silent brown).
+I recommend white switches, they are linear (similar to cherry silent red), grey are tactile (similar to gateron silent brown).
 
 ### Kailh LP Switches
 
