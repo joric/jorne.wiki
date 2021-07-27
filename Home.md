@@ -489,6 +489,7 @@ All keyboards except ~2% use Hi-Tek 725 Space Invaders switches, (2 and 3 genera
 You can try joining discord and buying out a keyboard for switches (would need modified PCB).
 
 * https://deskthority.net/viewtopic.php?f=2&t=25763
+* https://discord.gg/9FTQhfV7uq
 
 ## Alternative layouts
 
