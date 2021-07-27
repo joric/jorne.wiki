@@ -10,7 +10,7 @@ Go to this address:
 
 Use given dimensions (see gerbers below), 5 pcs, choose mask color (limited to "Cold white" and "green" only).
 
-Click "Quote" it should bring you to the "order now" button. Click the order now, open the basket.
+Click "Quote" it should bring you to the "order now" button with the "free" label before it. Click the button, open the basket.
 
 You upload gerbers in the very end when you add the order to the basket.
 
