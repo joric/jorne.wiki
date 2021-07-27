@@ -38,6 +38,7 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
   * [Kailh LP Keycaps](#kailh-lp-keycaps)
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
+  * [Alternative Switches](#alternative-switches)
 - [Alternative layouts](#alternative-layouts)
 - [Testimonials](#testimonials)
 - [Hall of fame](#hall-of-fame)
@@ -481,6 +482,13 @@ Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too 
 
 Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so dead soldering only.
 
+### Alternative Switches
+
+Someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur.
+All keyboards except ~2% use Hi-Tek 725 Space Invaders switches, (2 and 3 generation).
+You can try joining discord and buying out a keyboard for switches (would need modified PCB).
+
+* https://deskthority.net/viewtopic.php?f=2&t=25763
 
 ## Alternative layouts
 
