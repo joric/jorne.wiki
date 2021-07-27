@@ -6,7 +6,7 @@
 
 Go to https://allpcb.com, use given dimensions, 5 pcs, click "Quote" it should bring you to the "order now" button.
 
-You can choose mask before that but it's limited to **white** or **green** color only.
+You can choose mask in the large form above the "order now" button but it's limited to **white** or **green** color only.
 
 You upload gerbers in the very end when you add the order to the basket.
 
