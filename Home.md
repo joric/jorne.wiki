@@ -464,7 +464,7 @@ Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them):
 
 ### Cherry MX Switches
 
-Cheapest silent switches:
+Cheapest silent switches by Outemu:
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
 * https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
