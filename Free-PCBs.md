@@ -4,9 +4,13 @@
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
-Go to https://allpcb.com, use given dimensions, 5 pcs, click "Quote" it should bring you to the "order now" button.
+Go to this address:
 
-You can choose mask in the large form above the "order now" button but it's limited to **white** or **green** color only.
+* https://allpcb.com/online_pcb_quote_new.html
+
+Use given dimensions (see gerbers below), 5 pcs, choose mask color (limited to "Cold white" and "green" only).
+
+Click "Quote" it should bring you to the "order now" button. Click the order now, open the basket.
 
 You upload gerbers in the very end when you add the order to the basket.
 
