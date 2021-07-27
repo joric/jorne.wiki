@@ -123,7 +123,7 @@ Most of screws and standoffs here are from the same seller (Nainine), use Aliexp
 Notes
 
 * It's implied that countersink screws are the same length as non-countersink screws.
-* Tilting/tenting bolts are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
+* Large M5 tilting/tenting screws are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
 * 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
 * Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
 * Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
