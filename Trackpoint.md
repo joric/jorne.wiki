@@ -9,9 +9,6 @@ Trackpoints are the best option if you need mouse control. Unlike joysticks they
   * [T60/T400 Trackpoint](#t60-t400-trackpoint)
   * [T40/R40 Trackpoint](#t40-r40-trackpoint)
   * [R61 Trackpoint](#r61-trackpoint)
-  * [Size comparison](#size-comparison)
-  * [Firmware changes](#firmware-changes)
-- [Other trackpoints](#other-trackpoints)
   * [Flexpoint module](#flexpoint-module)
   * [SK8707](#sk8707)
   * [Namando K9](#namando-k9)
@@ -25,6 +22,7 @@ Trackpoints are the best option if you need mouse control. Unlike joysticks they
 - [Encoders](#encoders)
   * [EVQWGD001](#evqwgd001)
 - [Wireless version](#wireless-version)
+- [Firmware changes](#firmware-changes)
 - [ARM support](#arm-support)
 - [References](#references)
 
@@ -115,7 +113,7 @@ back | front
 
 * Album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
-### Size comparison
+Size comparison
 
 ![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
 
@@ -125,54 +123,6 @@ T60 might be even better because it can be cut in half to the size of Pro Micro.
 You may also try cutting T400 in half, there's no vital traces on the back side, it's the cheapest option (desolder the knob first):
 
 ![](https://i.imgur.com/37y6uub.jpg)
-
-### Firmware changes
-
-I only was able to run busywait mode, interrupt mode didn't work for some reason.
-There's an interrupt version here: https://github.com/okke-formsma/qmk_firmware/tree/master/keyboards/handwired/test but it uses pd2 and pd3 pins that are reserved for LEDs and TRRS connection on Corne and the matrix scan frequency is still only 100 (same as busywait).
-
-Busywait version:
-
-rules.mk:
-```conf
-PS2_MOUSE_ENABLE = yes
-PS2_USE_BUSYWAIT = yes
-```
-
-config.h:
-```cpp
-//#define SSD1306OLED // no display (in favor of trackpoint)
-
-#ifdef PS2_USE_BUSYWAIT
-#   define PS2_CLOCK_PORT  PORTD
-#   define PS2_CLOCK_PIN   PIND
-#   define PS2_CLOCK_DDR   DDRD
-#   define PS2_CLOCK_BIT   0
-#   define PS2_DATA_PORT   PORTD
-#   define PS2_DATA_PIN    PIND
-#   define PS2_DATA_DDR    DDRD
-#   define PS2_DATA_BIT    1
-#endif
-
-#define PS2_MOUSE_INVERT_Y
-#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
-```
-
-ps2_mouse.c:
-```cpp
-static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report) {
-...
-#ifdef PS2_MOUSE_SWAP_XY
-    uint8_t tmp = mouse_report->x;
-    mouse_report->x = mouse_report->y;
-    mouse_report->y = tmp;
-#endif
-}
-```
-
-![](https://i.imgur.com/O1XTOhJ.jpg)
-
-## Other trackpoints
 
 There are also other modules you can buy in bulks. They don't look much smaller or cheaper or easier to get than thinkpad modules.
 
@@ -282,6 +232,56 @@ Examples:
 I don't know of wireless implementation so far. It's probably possible with standard Pro Micro and UART wireless module but haven't been done on nRF52840-based keyboards just yet. I'll post updates here:
 
 * https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
+
+## Firmware changes
+
+### Firmware changes
+
+I only was able to run busywait mode, interrupt mode didn't work for some reason.
+There's an interrupt version here: https://github.com/okke-formsma/qmk_firmware/tree/master/keyboards/handwired/test but it uses pd2 and pd3 pins that are reserved for LEDs and TRRS connection on Corne and the matrix scan frequency is still only 100 (same as busywait).
+
+Busywait version:
+
+rules.mk:
+```conf
+PS2_MOUSE_ENABLE = yes
+PS2_USE_BUSYWAIT = yes
+```
+
+config.h:
+```cpp
+//#define SSD1306OLED // no display (in favor of trackpoint)
+
+#ifdef PS2_USE_BUSYWAIT
+#   define PS2_CLOCK_PORT  PORTD
+#   define PS2_CLOCK_PIN   PIND
+#   define PS2_CLOCK_DDR   DDRD
+#   define PS2_CLOCK_BIT   0
+#   define PS2_DATA_PORT   PORTD
+#   define PS2_DATA_PIN    PIND
+#   define PS2_DATA_DDR    DDRD
+#   define PS2_DATA_BIT    1
+#endif
+
+#define PS2_MOUSE_INVERT_Y
+#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
+```
+
+ps2_mouse.c:
+```cpp
+static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report) {
+...
+#ifdef PS2_MOUSE_SWAP_XY
+    uint8_t tmp = mouse_report->x;
+    mouse_report->x = mouse_report->y;
+    mouse_report->y = tmp;
+#endif
+}
+```
+
+![](https://i.imgur.com/O1XTOhJ.jpg)
+
+
 
 ## ARM support
 
