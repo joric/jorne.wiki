@@ -439,7 +439,7 @@ Video:
 
 Cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
 
-* https://aliexpress.ru/item/33015029067.html
+* https://aliexpress.com/item/33015029067.html
 
 Relatively cheap DSA 1u PBT blank keycaps:
 
