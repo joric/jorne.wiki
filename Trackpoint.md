@@ -14,6 +14,7 @@ Trackpoints are the best option if you need mouse control. Unlike joysticks they
   * [Namando K9](#namando-k9)
   * [AS5013](#as5013)
 - [Touchpads](#touchpads)
+  * [Blackberry trackpad](#blackberry-trackpad)
   * [PS/2 Touchpads](#ps-2-touchpads)
   * [MTCH6102-based](#mtch6102-based)
   * [MPR121-based](#mpr121-based)
@@ -161,6 +162,14 @@ The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contac
 ![](https://cdnamscom.azureedge.net/o/imageoptim/resize/documents/20143/36005/AS5013_IM000186_1-00.png)
 
 ## Touchpads
+
+## Blackberry trackpad
+
+* https://github.com/vlukash/corne-trackpad
+
+Video:
+
+[![](http://img.youtube.com/vi/eY_9cieYMEQ/0.jpg)](https://youtu.be/eY_9cieYMEQ)
 
 ### PS/2 Touchpads
 
