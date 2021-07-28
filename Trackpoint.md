@@ -165,6 +165,8 @@ The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contac
 
 ### Blackberry trackpad
 
+Needs relatively complex adapter with exact 2.85V power source and other parts (level converter and trackpad connector):
+
 * https://github.com/vlukash/corne-trackpad
 
 Video by Volodymyr Lukashevych:
