@@ -33,9 +33,10 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
   * [Ready Made Cases](#ready-made-cases)
   * [3D Printed Cases](#3d-printed-cases)
   * [Tenting](#tenting)
-- [Switches and Keycaps](#switches-and-keycaps)
+- [Keycaps]
   * [Cherry MX Keycaps](#cherry-mx-keycaps)
   * [Kailh LP Keycaps](#kailh-lp-keycaps)
+- [Switches]
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
   * [Alternative Switches](#alternative-switches)
@@ -432,7 +433,7 @@ Video:
 
 ![](https://i.imgur.com/8XDR46h.jpg)
 
-## Switches and Keycaps
+## Keycaps
 
 ### Cherry MX Keycaps
 
@@ -462,6 +463,8 @@ Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them):
 * https://splitkb.com/products/mbk-choc-low-profile-keycaps
 * https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
 * https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918
+
+## Switches
 
 ### Cherry MX Switches
 
