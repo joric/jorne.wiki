@@ -33,10 +33,10 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
   * [Ready Made Cases](#ready-made-cases)
   * [3D Printed Cases](#3d-printed-cases)
   * [Tenting](#tenting)
-- [Keycaps]
+- [Keycaps](#keycaps)
   * [Cherry MX Keycaps](#cherry-mx-keycaps)
   * [Kailh LP Keycaps](#kailh-lp-keycaps)
-- [Switches]
+- [Switches](#switches)
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
   * [Alternative Switches](#alternative-switches)
