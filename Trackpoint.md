@@ -163,7 +163,7 @@ The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contac
 
 ## Touchpads
 
-## Blackberry trackpad
+### Blackberry trackpad
 
 * https://github.com/vlukash/corne-trackpad
 
