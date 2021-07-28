@@ -19,6 +19,7 @@ Trackpoints are the best option if you need mouse control. Unlike joysticks they
   * [MTCH6102-based](#mtch6102-based)
   * [MPR121-based](#mpr121-based)
 - [Trackballs](#trackballs)
+  * [Blackberry trackball](#blackberry-trackball)
   * [PMW3360DM-T2QU](#pmw3360dm-t2qu)
 - [Encoders](#encoders)
   * [EVQWGD001](#evqwgd001)
@@ -200,6 +201,16 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 ![](https://i.imgur.com/9H5cdyA.png)
 
 ## Trackballs
+
+### Blackberry trackball
+
+Miniature blackberry trackballs are the worst. [Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): _due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)._
+
+* https://github.com/germ/gergo-trackball
+
+Video by Germ @ gboards.ca:
+
+[![](http://img.youtube.com/vi/Q4Fka2BuQ8c/0.jpg)](https://youtu.be/Q4Fka2BuQ8c)
 
 ### PMW3360DM-T2QU
 
