@@ -167,7 +167,7 @@ The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contac
 
 * https://github.com/vlukash/corne-trackpad
 
-Video:
+Video by Volodymyr Lukashevych:
 
 [![](http://img.youtube.com/vi/eY_9cieYMEQ/0.jpg)](https://youtu.be/eY_9cieYMEQ)
 
