@@ -13,6 +13,7 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 - [Hardware](#hardware)
 - [Archive](#archive)
 - [Build guide](#build-guide)
+- [3.0 vs 2.1](#3-0-vs-2-1)
 - [Bill of Materials](#bill-of-materials)
   * [Required](#required)
   * [Optional (sockets, etc)](#optional-sockets-etc)
@@ -87,6 +88,16 @@ TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row o
 Remember, desoldering is much harder than soldering, so think twice before you solder something!
 
 [![](https://preview.redd.it/l7c9dtzs75d61.jpg?width=640&auto=webp&s=e185f484b3ce8a530482d02943e4e5d9b2ee0375)](https://www.reddit.com/r/MechanicalKeyboards/comments/l3jy5m/recent_experience/)
+
+## 3.0 vs 2.1
+
+3.0 was introduced by foostan. I don't really like 3.0, and it's more expensive. You can order free 2.1 PCBs on allpcb.com but not 3.0 (they are too large). Free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs
+
+SK6812MINI-E are easier to solder, yes, but not by much. Note 3.0 needs two LED types which may be less convenient.
+
+South facing switches are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps on an RGB keyboard is stupid (they block 90% of the light). Side printed RGB work, but they are pretty rare.
+
+3.0 was added as a courtesy to foostan just to have an option.
 
 ## Bill of Materials
 
