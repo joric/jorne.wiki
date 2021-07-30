@@ -12,7 +12,7 @@ Go to this address:
 
 Use given dimensions (see gerbers below), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
 
-5 pcs is fine, people report they sometimes get +1 or +2 extra PCBs as a bonus (you may ask for 1 extra PCB probably).
+5 pcs is fine, people report they randomly get +1 or +2 extra PCBs as a bonus (you may ask for 1 extra PCB probably).
 
 Click "Quote" it should bring you to the "order now" button with the "free" label before it. Click the button.
 
