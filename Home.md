@@ -479,7 +479,7 @@ I recommend white switches, they are linear (similar to cherry silent red), grey
 
 ### Kailh LP Switches
 
-Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too dead-octopus'y).
+Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too scratchy considering reduced travel).
 
 * https://kprepublic.com/search?type=product&q=low+profile+switches
 
