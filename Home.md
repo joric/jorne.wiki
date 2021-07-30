@@ -67,7 +67,7 @@ I don't really like 3.0, and it's much more expensive to order. You can try orde
 
 SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two LED types which may be less convenient.
 
-South facing switches are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps on an RGB keyboard is stupid (they block 90% of the light). Side printed RGB work, but they are pretty rare.
+South facing switches are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps on an RGB keyboard is stupid (they block 90% of the light). Side-printed caps work, but they are pretty rare.
 
 ## Firmware
 
