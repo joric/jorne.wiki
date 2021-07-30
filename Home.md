@@ -73,7 +73,8 @@ South facing switches are questionnable. Most RGB caps have legends on top so th
 
 Precompiled binaries, RGB shortcuts and key placement are in the QMK firmware wiki:
 * https://github.com/joric/qmk/wiki/jorne (wired, uses Pro Micro)
-* https://github.com/joric/qmk/wiki/jorne_ble (wireless, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
+* https://github.com/joric/qmk/wiki/jorne_ble (wireless QMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
+* https://github.com/joric/zmk/releases (wireless ZMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
 
 ## Hardware
 
