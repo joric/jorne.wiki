@@ -13,7 +13,7 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 - [Hardware](#hardware)
 - [Archive](#archive)
 - [Build guide](#build-guide)
-- [3.0 vs 2.1](#3-0-vs-2-1)
+- [3.0 vs 2.1](#30-vs-21)
 - [Bill of Materials](#bill-of-materials)
   * [Required](#required)
   * [Optional (sockets, etc)](#optional-sockets-etc)
