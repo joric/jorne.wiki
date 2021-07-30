@@ -61,7 +61,9 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 
 ## 3.0 vs 2.1
 
-3.0 was added as a courtesy to foostan just to have an option. I don't really like 3.0, and it's more expensive. You can order free 2.1 PCBs but not 3.0 (they are too large). Free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs
+3.0 was added as a courtesy to foostan just to have an option. It uses 2 different PCBs, 2 types of LEDs and south facing switches.
+
+I don't really like 3.0, and it's more expensive. You can order free 2.1 PCBs but not 3.0 (they are too large). Free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs
 
 SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two LED types which may be less convenient.
 
