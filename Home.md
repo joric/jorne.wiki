@@ -79,7 +79,10 @@ Precompiled binaries, RGB shortcuts and key placement are in the QMK firmware wi
 ## Hardware
 
 All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the hardware repository:
+
 * https://github.com/joric/jorne
+
+Updated 2021-07-30, I recommend librecad to edit DXF now (inkscape messes up arcs).
 
 ## Archive
 
