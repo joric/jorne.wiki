@@ -9,7 +9,7 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 **Contents**
 - [Disclaimer](#disclaimer)
 - [TL;DR](#tldr)
-- [3.0 vs 2.1](#30-vs-21)
+- [2.1 vs 3.0](#21-vs-30)
 - [Firmware](#firmware)
 - [Hardware](#hardware)
 - [Archive](#archive)
@@ -59,7 +59,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to JLCPCB here: https://cart.jlcpcb.com/quote (select 5 pcs, black mask, do not change anything else). Pay whatever they ask for it. Read this wiki for two weeks. Get your PCBs in the mail. 
 
-## 3.0 vs 2.1
+## 2.1 vs 3.0
 
 3.0 was added as a courtesy to foostan. It uses 2 different PCBs, 2 types of LEDs and south facing switches. Same firmware.
 
