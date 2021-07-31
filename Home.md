@@ -509,6 +509,8 @@ You can try joining discord and buying out a keyboard for switches (would need m
 * https://deskthority.net/viewtopic.php?f=2&t=25763
 * https://discord.gg/9FTQhfV7uq
 
+Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb = 50 EUR total, minimum.
+
 ## Alternative layouts
 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne:
