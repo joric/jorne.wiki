@@ -2,16 +2,13 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
-* **New!** You can now order free PCBs - totally free, free shipping also, you pay nothing! See [[Free PCBs]] article.
-
-Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
-
-
 ## Disclaimer
 
 _Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](https://youtu.be/7ix1l3GHVdY?t=2116))
 
 [![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
+
+Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 ## TL;DR
 
