@@ -6,9 +6,18 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
+
+## Disclaimer
+
+_Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](https://youtu.be/7ix1l3GHVdY?t=2116))
+
+[![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
+
+## TL;DR
+
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free-PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
+
 **Contents**
-- [Disclaimer](#disclaimer)
-- [TL;DR](#tldr)
 - [2.1 vs 3.0](#21-vs-30)
 - [Firmware](#firmware)
 - [Hardware](#hardware)
@@ -48,16 +57,6 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 - [Videos](#videos)
 - [References](#references)
 
-
-## Disclaimer
-
-_Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](https://youtu.be/7ix1l3GHVdY?t=2116))
-
-[![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
-
-## TL;DR
-
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free-PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
 
 ## 2.1 vs 3.0
 
