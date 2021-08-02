@@ -136,7 +136,7 @@ Notes
 
 * It's implied that countersink screws are the same length as non-countersink screws.
 * Large M5 tilting/tenting screws are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
-* 6 mm standoffs are for 3mm plates, 6 mm are for 1.5mm plates, 10mm for OLEDs.
+* 6 mm standoffs are for 3mm plates, 8 mm are for 1.5mm plates, 10mm for OLEDs.
 * Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
 * Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
 * Use 8mm brass standoffs for 1.5mm steel or aluminum or FR4 plates
@@ -147,7 +147,7 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
 
-* **Use 1.5mm plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
+* **Use 1.5mm metal or FR4 plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 * **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
