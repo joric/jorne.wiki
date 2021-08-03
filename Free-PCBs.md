@@ -46,3 +46,5 @@ The reason they ask for extra metallization is this, they need to change the mil
 They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. this custom board was made with no charge:
 
 ![image](https://user-images.githubusercontent.com/852547/128079512-f7814022-013b-41a2-b0b9-5c96b6af7640.png)
+
+Related issue: https://github.com/joric/jorne/issues/12
