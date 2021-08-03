@@ -20,7 +20,7 @@ Click "Quote" it should bring you to the "order now" button with the "free" labe
 
 You upload gerbers in the very end when you add the order to the basket.
 
-* In the comment form write something like "do not add extra metallization, cut over PTH".
+* In the comment form write something like "you may remove metallization from holes on the slots".
 * Use HK shipping, DHL shipping sometimes fails. Try VPN if you're not getting free stuff.
 
 Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
@@ -37,7 +37,7 @@ If unsure, use 100x150 mm, it covers most of the split keyboards.
 **Issues**
 
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
-* "The hole is on the slot. Should we make as PTH or NPTH?", say "do not add extra metallization, cut over PTH".
+* "The hole is on the slot. Should we make as PTH or NPTH?", say "you may remove metallization from holes on the slots".
 
 The reason they ask for extra metallization is this, you can assure them it's okay to cut over the PTH (Plated) hole and leave
 slots as is (Non-Plated, NPTH):
