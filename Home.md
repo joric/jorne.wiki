@@ -46,7 +46,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [Switches](#switches)
   * [Cherry MX Switches](#cherry-mx-switches)
   * [Kailh LP Switches](#kailh-lp-switches)
-  * [Alternative Switches](#alternative-switches)
+  * [Space Invaders](#space-invaders)
 - [Alternative layouts](#alternative-layouts)
 - [Testimonials](#testimonials)
 - [Hall of fame](#hall-of-fame)
@@ -496,7 +496,7 @@ Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too 
 
 Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so dead soldering only.
 
-### Alternative Switches
+### Space Invaders
 
 Someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur.
 All keyboards except ~2% use Hi-Tek 725 Space Invaders switches, (2 and 3 generation).
