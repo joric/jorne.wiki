@@ -43,6 +43,6 @@ The reason they ask for extra metallization is this, they need to change the mil
 
 ![image](https://user-images.githubusercontent.com/852547/126597297-4ef687d4-2548-4725-8cc8-8693a39eff96.png)
 
-They sometimes allow cutting over PTH holes but I guess it's random. E.g. this custom board was made for free:
+They sometimes allow cutting over PTH holes but I guess it's random and depends on reviewer. E.g. this custom board was made for free:
 
 ![image](https://user-images.githubusercontent.com/852547/128079512-f7814022-013b-41a2-b0b9-5c96b6af7640.png)
