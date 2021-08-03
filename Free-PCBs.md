@@ -39,6 +39,6 @@ If unsure, use 100x150 mm, it covers most of the split keyboards.
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
 * "The hole is on the slot. Should we make as PTH or NPTH?", say "you may remove metallization from holes on the slots".
 
-The reason they ask for extra metallization is this, they need to change milling drill to cut over the foil of the PTH (Plated) hole and it's expensive so they ask for (Non-Plated, NPTH) one.
+The reason they ask for extra metallization is this, they need to change the mill to cut over the foil of the PTH (Plated) hole and it's expensive so they ask for (Non-Plated, NPTH) one.
 
 ![image](https://user-images.githubusercontent.com/852547/126597297-4ef687d4-2548-4725-8cc8-8693a39eff96.png)
