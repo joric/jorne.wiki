@@ -6,9 +6,7 @@
 
 #### Instructions
 
-Go to this address:
-
-* https://allpcb.com/online_pcb_quote_new.html
+Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 Use given dimensions (see gerbers below), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
 
