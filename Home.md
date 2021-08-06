@@ -11,7 +11,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 **Contents**
-- [TL;DR](#tl-dr)
+- [TL;DR](#tldr)
 - [2.1 vs 3.0](#21-vs-30)
 - [Firmware](#firmware)
 - [Hardware](#hardware)
