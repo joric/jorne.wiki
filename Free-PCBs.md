@@ -4,6 +4,10 @@
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
+You can register with my referral link, looks like it's win-win for everyone, as you get [$30 welcome coupons](https://www.allpcb.com/faq/135.html).
+
+* https://www.allpcb.com/?Mb_InviteId=55853
+
 #### Instructions
 
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
