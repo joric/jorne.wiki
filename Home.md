@@ -10,11 +10,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
-## TL;DR
-
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free-PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
-
 **Contents**
+- [TL;DR](#tl-dr)
 - [2.1 vs 3.0](#21-vs-30)
 - [Firmware](#firmware)
 - [Hardware](#hardware)
@@ -54,6 +51,9 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 - [Videos](#videos)
 - [References](#references)
 
+## TL;DR
+
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free-PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
 
 ## 2.1 vs 3.0
 
