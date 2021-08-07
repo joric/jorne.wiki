@@ -60,7 +60,7 @@ You get one coupon a month, they recharge in the beginning of each month, e.g. t
 
 FR4 works up to 100x150 (or 150x100, up to 0.015 m^2) 5 pcs (it's specified that you can't order more than 5 pcs).
 
-Only "Cool White" and "Green" masks are available for ordering for free.
+Only "Cold White" and "Green" masks are available for ordering for free.
 
 ![image](https://user-images.githubusercontent.com/852547/128598234-e77b59f0-ceb6-45ab-b582-61e06577c06d.png)
 
