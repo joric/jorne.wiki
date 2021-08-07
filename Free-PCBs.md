@@ -52,3 +52,13 @@ They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. t
 ![image](https://user-images.githubusercontent.com/852547/128079512-f7814022-013b-41a2-b0b9-5c96b6af7640.png)
 
 Related issue: https://github.com/joric/jorne/issues/12
+
+### Screenshots
+
+#### FR4
+
+![image](https://user-images.githubusercontent.com/852547/128598234-e77b59f0-ceb6-45ab-b582-61e06577c06d.png)
+
+#### Aluminum
+
+![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
