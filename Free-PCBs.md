@@ -8,8 +8,6 @@ You may register with my referral link, looks like it's win-win for everyone, as
 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
-They also state free Aluminum boards but I couldn't get free Aluminum, wrote to support but didn't get an answer yet. Looks like Free aluminum is limited to 10x10 cm, see https://allpcb.com/aluminum-pcb.html
-
 ### Instructions
 
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
@@ -58,6 +56,13 @@ They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. t
 #### Aluminum
 
 ![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
+
+
+Looks like free Aluminum is limited to 10x10 cm:
+
+![image](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
+
+https://allpcb.com/aluminum-pcb.html
 
 ### References
 
