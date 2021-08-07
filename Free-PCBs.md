@@ -48,21 +48,29 @@ They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. t
 ![image](https://user-images.githubusercontent.com/852547/128079512-f7814022-013b-41a2-b0b9-5c96b6af7640.png)
 
 ### Screenshots
+#### Coupon
+
+Coupons look like this, they are available in https://allpcb.com/newmember/coupon
+
+![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
 #### FR4
 
+FR4 works up to 100x150 (or 150x100, up to 0.015 m^2) 5 pcs (it's specified that you can't order more than 5 pcs).
+
 ![image](https://user-images.githubusercontent.com/852547/128598234-e77b59f0-ceb6-45ab-b582-61e06577c06d.png)
+
+Only "Cool White" and "Green" masks are available for ordering for free.
 
 #### Aluminum
 
-![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
-
-
-Looks like free Aluminum is limited to 10x10 cm:
+Aluminum apparently limited to 100x100 mm by size, not by area, see https://allpcb.com/aluminum-pcb.html
 
 ![image](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
 
-https://allpcb.com/aluminum-pcb.html
+Didn't work for me at all until I wrote to support. Now I can select 100x100 5 pcs Aluminum PCBs (still not enough for split keyboards):
+
+![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
 
 ### References
 
