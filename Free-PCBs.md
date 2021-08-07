@@ -8,7 +8,7 @@ You may register with my referral link, looks like it's win-win for everyone, as
 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
-They also state free Aluminum boards but I couldn't get free Aluminum, wrote to support but didn't get an answer yet. **Upd.** looks like Aluminum is limited to 100x100 5 pcs for some reason. Looks like Free aluminum is limited to 10x10 cm, see https://allpcb.com/aluminum-pcb.html
+They also state free Aluminum boards but I couldn't get free Aluminum, wrote to support but didn't get an answer yet. Looks like Free aluminum is limited to 10x10 cm, see https://allpcb.com/aluminum-pcb.html
 
 ### Instructions
 
