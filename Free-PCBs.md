@@ -68,7 +68,7 @@ Aluminum apparently limited to 100x100 mm by size, not by area, see https://allp
 
 ![image](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
 
-Didn't work for me at all until I wrote to support. Now I can select 100x100 5 pcs Aluminum PCBs (still not enough for split keyboards):
+Didn't work for me at all until I wrote to support. Now I can select 100x100 5 pcs Aluminum PCBs for free (still not enough for split keyboards):
 
 ![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
 
