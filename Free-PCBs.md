@@ -47,6 +47,10 @@ They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. t
 
 ![image](https://user-images.githubusercontent.com/852547/128079512-f7814022-013b-41a2-b0b9-5c96b6af7640.png)
 
+Also free PCB from another user, didn't even ask for anything. I guess it varies from person to person.
+
+![image](https://user-images.githubusercontent.com/852547/128636675-cc692357-9586-4897-8681-dd14cfa0fd21.png)
+
 ### Screenshots
 #### Coupon
 
