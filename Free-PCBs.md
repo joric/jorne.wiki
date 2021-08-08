@@ -52,7 +52,7 @@ They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. t
 
 Coupons look like this, they are available in https://allpcb.com/newmember/coupon
 
-You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged August 2nd.
+You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged 2nd August.
 
 ![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
