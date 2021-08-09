@@ -51,7 +51,8 @@ Also free PCB from another user, didn't even ask for anything. I guess it varies
 
 ![image](https://user-images.githubusercontent.com/852547/128636675-cc692357-9586-4897-8681-dd14cfa0fd21.png)
 
-### Screenshots
+### Pictures
+
 #### Coupon
 
 Coupons look like this, they are available in https://allpcb.com/newmember/coupon
