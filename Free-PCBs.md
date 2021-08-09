@@ -70,6 +70,9 @@ Only "Cold White" and "Green" masks are available for ordering for free.
 
 #### Aluminum
 
+Upd. I got an answer from ALLPCB support about free Aluminum: `This  is a problem with our system that  it's not free for 100*150.
+I am so sorry for inconvenience and we are solving the problem.` So you have a good chance of getting 100x150 aluminum for free if you write to support.
+
 Aluminum apparently limited to 100x100 mm by size, not by area, see https://allpcb.com/aluminum-pcb.html
 
 ![image](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
