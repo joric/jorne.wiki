@@ -72,9 +72,9 @@ Only "Cold White" and "Green" masks are available for ordering for free.
 #### Aluminum
 
 Upd. I got an answer from ALLPCB support about free Aluminum: `This  is a problem with our system that  it's not free for 100*150.
-I am so sorry for inconvenience and we are solving the problem.` So you have a good chance of getting 100x150 aluminum for free if you write to support.
+I am so sorry for inconvenience and we are solving the problem.` So you have a good chance of getting 100x150 aluminum for free if you ask support.
 
-Aluminum apparently limited to 100x100 mm by size, not by area, see https://allpcb.com/aluminum-pcb.html
+Aluminum is apparently limited to 100x100 mm by size (not by area), see https://allpcb.com/aluminum-pcb.html
 
 ![image](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
 
@@ -82,7 +82,7 @@ You can try ordering 100x100 5 pcs Aluminum PCBs for free. It's way too small to
 
 ![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
 
-Aluminum is a single sided substrate with a dielectric layer, it doesn't support isolated through-hole pads, SMD only.
+Aluminum is a single sided substrate with a dielectric layer, it doesn't support isolated through-hole pads, so SMD only.
 
 ![image](https://user-images.githubusercontent.com/852547/128693415-83888311-707b-49e3-9461-d3f3fa716afb.png)
 
