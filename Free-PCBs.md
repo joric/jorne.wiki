@@ -8,7 +8,7 @@ You may register with my referral link, looks like it's win-win for everyone, as
 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
-You may use different email and the same shipping address (some people got up to 3 free orders) though I'm not endorsing it.
+You may use different email and the same shipping address (some people got up to 3 free orders) though I'm not encouraging it.
 
 ### Instructions
 
