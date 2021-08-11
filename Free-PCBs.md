@@ -84,7 +84,7 @@ You can try ordering 100x100 5 pcs Aluminum PCBs for free. It's way too small to
 
 ![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
 
-Aluminum is a single sided substrate with a dielectric layer and a mask, it doesn't support isolated through-hole pads, so SMD only.
+Aluminum is single sided with a dielectric layer and a mask, it doesn't support isolated through-hole pads, so SMD only.
 
 ![image](https://user-images.githubusercontent.com/852547/128693415-83888311-707b-49e3-9461-d3f3fa716afb.png)
 
