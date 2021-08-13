@@ -1,5 +1,7 @@
 ## Archive
 
+THIS IS OLD, OUTDATED FILES. DO NOT DOWNLOAD! Use [[Home]] page or repo readme.
+
 ## Archived case files
 
 In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (and other) formats:
