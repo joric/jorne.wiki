@@ -80,3 +80,10 @@ They suggest then to use something sharp to cut a groove and break the daughter 
 
 **Upd:** Apparently that was not enough, I'm still getting suspended. **DO NOT ORDER** combined "designs" on JLCPCB, you will lose your coupons on cancelled orders. Elecrow/ALLPCBs might be okay though, as they don't really mind different "designs" as long as it fits PCB's width and height.
 
+### Jorne Classic 2.0
+
+**WARNING** no mounting holes and ground zones in this revision (lost in conversion). See 2.1 boards in the [hardware repository](https://github.com/joric/crkbd/tree/jorne).
+
+(file deleted from the repository)
+
+![](https://github.com/joric/crkbd/raw/jorne/images/jorne-classic-2.0.png)
