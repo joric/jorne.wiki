@@ -1,6 +1,6 @@
 ## Archive
 
-THIS IS OLD, OUTDATED FILES. DO NOT DOWNLOAD! Use [[Home]] page or repo readme.
+THIS IS OLD, OUTDATED FILES. DO NOT DOWNLOAD! Use [[Home]] page or repo readme https://github.com/joric/jorne
 
 ## Archived case files
 
