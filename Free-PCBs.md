@@ -29,7 +29,7 @@ Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too larg
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Jorne-classic 2.1 (93 x 154 mm)
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) Jorne-hotswap 2.1 (93 x 154 mm)
-* [corne-classic-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-classic-v2.1.0/corne-classic-gerber.zip), Corne-classic 2.1 (93 x 134 mm)
+* [corne-classic-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-classic-v2.0.0/corne-classic-gerber.zip), Corne-classic 2.0 (93 x 134 mm)
 * [corne-cherry-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-cherry-v2.1.0/corne-cherry-gerber.zip), Corne-hotswap 2.1 (93 x 134 mm)
 * [sweep-compact-v3.zip](https://github.com/davidphilipbarr/Sweep/blob/main/Sweep%20Compact/sweep-compact-v3.zip), [Sweep Compact](https://github.com/davidphilipbarr/Sweep/tree/main/Sweep%20Compact) aka Ferris (88x108 mm)
 * [fifi-keeb-gerber.zip](https://github.com/raychengy/fifi_split_keeb/releases/download/fifi-v1.0/fifi-keeb-gerber.zip), [fifi_split_keeb](https://github.com/raychengy/fifi_split_keeb) (98x115 mm)
