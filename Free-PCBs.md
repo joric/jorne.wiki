@@ -36,7 +36,7 @@ Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too larg
 
 If unsure, use 100x150 mm, it covers most of the split keyboards.
 
-This is my order (Custom mod with space invaders by @krikun98 They shipped 6 plates instead of 5). Took about 2 weeks overall:
+This is my order (Custom mod with space invaders by @krikun98 They shipped 6 plates instead of 5). Took about 2 weeks:
 
 ![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)
 
