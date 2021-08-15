@@ -2,10 +2,6 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
-## TL;DR
-
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free-PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
-
 ## Disclaimer
 
 _Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](https://youtu.be/7ix1l3GHVdY?t=2116))
@@ -15,6 +11,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 **Contents**
+- [TL;DR](#tldr)
 - [2.1 vs 3.0](#21-vs-30)
 - [Firmware](#firmware)
 - [Hardware](#hardware)
@@ -53,6 +50,10 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 - [Equipment](#equipment)
 - [Videos](#videos)
 - [References](#references)
+
+## TL;DR
+
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free-PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
 
 ## 2.1 vs 3.0
 
