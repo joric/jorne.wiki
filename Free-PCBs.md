@@ -94,12 +94,11 @@ I am so sorry for inconvenience and we are solving the problem.` So you have a g
 
 ### NextPCB
 
-Haven't tried, but they have $0 option for the first order (only for 100x100mm PCBs). Shipping is $26.
+Haven't tried, but they have $0 option for the first order (only for 100x100mm PCBs). But shipping kind of kills it, it's $26.
 
 https://www.nextpcb.com
 
 ![image](https://user-images.githubusercontent.com/852547/129596915-6ad37d59-4d07-4711-b3f5-3793f8dfc817.png)
-
 
 ### References
 
