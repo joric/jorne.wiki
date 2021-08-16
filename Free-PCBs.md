@@ -94,7 +94,7 @@ I am so sorry for inconvenience and we are solving the problem.` So you have a g
 
 ### NextPCB
 
-Haven't tried, but they have $0 option for the first order. Shipping might be not free though.
+Haven't tried, but they have $0 option for the first order (only for 100x100mm PCBs). Shipping might be not free though.
 
 https://www.nextpcb.com
 
