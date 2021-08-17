@@ -18,7 +18,7 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 - [Archive](#archive)
 - [Build guide](#build-guide)
 - [Bill of Materials](#bill-of-materials)
-  * [Required](#required)
+  * [Required (controller, diodes, etc)](#required)
   * [Optional (sockets, etc)](#optional-sockets-etc)
   * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
   * [Optional (RGB LEDs)](#optional-rgb-leds)
@@ -104,7 +104,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 ### Required
 
 * [Pro Micros](https://www.aliexpress.com/item/32849563958.html) (33x18mm, black ones are better, stronger USB connector) $3.20 (need 2)
-* [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44)
+* [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44) read about diodes [here](https://www.40percent.club/2016/07/diodes.html)
 * [White OLED screens, 128x32](https://www.aliexpress.com/item/32798439084.html), $1.57 (need 2)
 * [TRRS sockets, PJ320A](https://www.aliexpress.com/item/32368285821.html), $1.32 (20 pcs, need 2)
 * [DIP 3x6x4.3mm tactile button](https://www.aliexpress.com/item/4000209910403.html), $0.74 (30 pcs, need 2)
@@ -550,4 +550,5 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
+* https://www.40percent.club/2016/07/diodes.html
 * https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
