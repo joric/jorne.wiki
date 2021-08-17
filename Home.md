@@ -104,7 +104,7 @@ Saver shipping gets combined with Standard shipping now, so use Saver shipping w
 ### Required
 
 * [Pro Micros](https://www.aliexpress.com/item/32849563958.html) (33x18mm, black ones are better, stronger USB connector) $3.20 (need 2)
-* [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44), all types of diodes are good, see [here](https://www.40percent.club/2016/07/diodes.html)
+* [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44), all diode types are fine, more [here](https://www.40percent.club/2016/07/diodes.html)
 * [White OLED screens, 128x32](https://www.aliexpress.com/item/32798439084.html), $1.57 (need 2)
 * [TRRS sockets, PJ320A](https://www.aliexpress.com/item/32368285821.html), $1.32 (20 pcs, need 2)
 * [DIP 3x6x4.3mm tactile button](https://www.aliexpress.com/item/4000209910403.html), $0.74 (30 pcs, need 2)
