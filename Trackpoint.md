@@ -1,33 +1,5 @@
 Trackpoints are the best option if you need mouse control. Unlike joysticks they don't physically move, they reacts to pressure, they are much more precise than other controls and take less space than trackpads (miniature blackberry trackballs are the worst, they were made for navigating a grid). It's confirmed that Lenovo trackpoints work both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article).
 
-**Contents**
-
-- [Video](#video)
-- [Alternatives](#alternatives)
-- [Trackpoints](#trackpoints)
-  * [Where to buy](#where-to-buy)
-  * [T60/T400 Trackpoint](#t60-t400-trackpoint)
-  * [T40/R40 Trackpoint](#t40-r40-trackpoint)
-  * [R61 Trackpoint](#r61-trackpoint)
-  * [Flexpoint module](#flexpoint-module)
-  * [SK8707](#sk8707)
-  * [Namando K9](#namando-k9)
-  * [AS5013](#as5013)
-- [Touchpads](#touchpads)
-  * [Blackberry trackpad](#blackberry-trackpad)
-  * [PS/2 Touchpads](#ps-2-touchpads)
-  * [MTCH6102-based](#mtch6102-based)
-  * [MPR121-based](#mpr121-based)
-- [Trackballs](#trackballs)
-  * [Blackberry trackball](#blackberry-trackball)
-  * [PMW3360DM-T2QU](#pmw3360dm-t2qu)
-- [Encoders](#encoders)
-  * [EVQWGD001](#evqwgd001)
-- [Wireless version](#wireless-version)
-- [Firmware changes](#firmware-changes)
-- [ARM support](#arm-support)
-- [References](#references)
-
 ## Video
 
 [![](http://img.youtube.com/vi/n0glg52_nSw/0.jpg)](https://youtu.be/n0glg52_nSw)
