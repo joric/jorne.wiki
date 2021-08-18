@@ -10,47 +10,6 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
-**Contents**
-- [TL;DR](#tldr)
-- [2.1 vs 3.0](#21-vs-30)
-- [Firmware](#firmware)
-- [Hardware](#hardware)
-- [Archive](#archive)
-- [Build guide](#build-guide)
-- [Bill of Materials](#bill-of-materials)
-  * [Required (controller, diodes, etc)](#required)
-  * [Optional (sockets, etc)](#optional-sockets-etc)
-  * [Optional (standoffs and screws)](#optional-standoffs-and-screws)
-  * [Optional (RGB LEDs)](#optional-rgb-leds)
-      * [SK6812MINI](#sk6812mini)
-      * [SK6812MINI-E](#sk6812mini-e)
-      * [WS2812B](#ws2812b)
-- [PCB Manufacturers](#pcb-manufacturers)
-  * [JLCPCB](#jlcpcb)
-  * [AllPCB](#allpcb)
-- [Cases](#cases)
-  * [Elecrow](#elecrow)
-  * [GDCTECH](#gdctech)
-  * [Ponoko](#ponoko)
-  * [Laserboost](#laserboost)
-  * [Bestcreating](#bestcreating)
-  * [Ready Made Cases](#ready-made-cases)
-  * [3D Printed Cases](#3d-printed-cases)
-  * [Tenting](#tenting)
-- [Keycaps](#keycaps)
-  * [Cherry MX Keycaps](#cherry-mx-keycaps)
-  * [Kailh LP Keycaps](#kailh-lp-keycaps)
-- [Switches](#switches)
-  * [Cherry MX Switches](#cherry-mx-switches)
-  * [Kailh LP Switches](#kailh-lp-switches)
-  * [Space Invaders](#space-invaders)
-- [Alternative layouts](#alternative-layouts)
-- [Testimonials](#testimonials)
-- [Hall of fame](#hall-of-fame)
-- [Equipment](#equipment)
-- [Videos](#videos)
-- [References](#references)
-
 ## TL;DR
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free-PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
