@@ -47,8 +47,6 @@ This is my order (secret jorne mod with space invaders), they shipped 6 plates i
 
 The reason they ask for extra metallization is this, they need to cut over the foil of the PTH (Plated) hole and it needs to change the milling cutter and it's expensive so it's cheaper to make those holes NPTH (Non-Plated).
 
-![image](https://user-images.githubusercontent.com/852547/126597297-4ef687d4-2548-4725-8cc8-8693a39eff96.png)
-
 They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. this custom board was made with no charge:
 
 ![image](https://user-images.githubusercontent.com/852547/128079512-f7814022-013b-41a2-b0b9-5c96b6af7640.png)
