@@ -1,10 +1,10 @@
 Welcome to the Jorne keyboard hardware wiki!
 
+Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
+
 * Don't miss [[Free PCBs]]!
 
 I'm testing github feature (wiki TOC) rolled 2021-08-19, complain here: https://github.com/isaacs/github/issues/504
-
-Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
 ## Disclaimer
 
