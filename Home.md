@@ -2,7 +2,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 total keys instead of 42).
 
-* Don't miss [[Free PCBs]]!
+**New! You can now order free PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
 I'm testing github feature (wiki TOC) rolled 2021-08-19, complain here: https://github.com/isaacs/github/issues/504
 
@@ -255,8 +255,6 @@ It's been confirmed a few times that it works with JLCPCB. You'd still have to b
 ![](https://i.imgur.com/k9D6qiE.jpg)
 
 ### AllPCB
-
-**New!** You can now order free PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.
 
 * https://www.allpcb.com/online_pcb_quote_new.html
 
