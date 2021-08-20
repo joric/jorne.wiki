@@ -168,7 +168,7 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
-## PCB Manufacturers and Laser Cutting Services
+## PCB/Case Manufacturers
 
 ### JLCPCB
 
