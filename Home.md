@@ -64,7 +64,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 Saver shipping gets combined with Standard shipping now, so use Saver shipping where possible.
 
-### Required
+### Required (controllers, diodes, etc.)
 
 * [Pro Micros](https://www.aliexpress.com/item/32849563958.html) (33x18mm, black ones are better, stronger USB connector) $3.20 (need 2)
 * [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44), all diode types are fine, more [here](https://www.40percent.club/2016/07/diodes.html)
