@@ -17,10 +17,6 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wi
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
 
-## Free PCBs
-
-See [[Free PCBs]].
-
 ## 2.1 vs 3.0
 
 3.0 was added as a courtesy to foostan. It uses 2 different PCBs, 2 types of LEDs and south facing switches. Same firmware.
