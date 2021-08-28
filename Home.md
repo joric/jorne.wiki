@@ -61,7 +61,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 ## Bill of Materials
 
-Saver shipping gets combined with Standard shipping now, so use Saver shipping where possible.
+Aliexpres Saver shipping is combined with Standard shipping now, so use it where possible.
 
 ### Required (controllers/diodes)
 
