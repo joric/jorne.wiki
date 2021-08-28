@@ -41,7 +41,8 @@ This is my order (secret jorne mod with space invaders), they shipped 6 plates i
 
 ![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)
 
-It's been confirmed you can even order plates with full metallization for free (this is someone's custom plate, I don't have gerbers for it):
+It's been confirmed you can even order plates with full metallization for free
+(this is someone's custom plate, I don't have gerbers for it). See [jiran](https://github.com/Ladniy/jiran) plate for example:
 
 ![image](https://user-images.githubusercontent.com/852547/131227583-fefab474-9cec-40ee-9a37-bec90bc106c5.png)
 
