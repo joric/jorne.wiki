@@ -34,6 +34,7 @@ Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too larg
 * [sweep-compact-v3.zip](https://github.com/davidphilipbarr/Sweep/blob/main/Sweep%20Compact/sweep-compact-v3.zip) (88x108 mm) [Sweep Compact](https://github.com/davidphilipbarr/Sweep/tree/main/Sweep%20Compact) aka Ferris
 * [fifi-keeb-gerber.zip](https://github.com/raychengy/fifi_split_keeb/releases/download/fifi-v1.0/fifi-keeb-gerber.zip) (98x115 mm) [fifi_split_keeb](https://github.com/raychengy/fifi_split_keeb) 
 * [jorne-si-2.1-wl-gerbers.zip](https://github.com/krikun98/jorne/blob/ea083b2627789526ffc8a03e830dc6fc68c8b58c/gerbers/jorne-si-2.1-wl-gerbers.zip) (93x154 mm) [Jorne wireless space invaders mod](https://github.com/krikun98/jorne/tree/jorne_wl_si)
+* [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip) (93x154mm) jorne top plate with plated cutouts
 
 If unsure, use 100x150 mm, it covers most of the split keyboards.
 
@@ -46,6 +47,11 @@ It's been confirmed you can even order plates with full metallization for free
 
 ![image](https://user-images.githubusercontent.com/852547/131227583-fefab474-9cec-40ee-9a37-bec90bc106c5.png)
 
+**Upd.** I've added plated cutouts version, haven't tried yet.
+
+* [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip) (93x154mm) jorne top plate with plated cutouts
+
+![image](https://user-images.githubusercontent.com/852547/131261408-cc016d81-e390-4fb2-b115-5e0637a2d28d.png)
 
 **Issues**
 
