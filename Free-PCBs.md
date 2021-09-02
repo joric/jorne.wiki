@@ -1,7 +1,5 @@
 ## ALLPCB
 
-**Upd**. I got no free prototyping coupon this september because there's a new rule, now customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons.
-
 **100x150mm 5 pcs allowed (5 x 0.015 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
@@ -11,6 +9,8 @@ You may register with my referral link, though it's NOT required, you allegedly 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
 You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
+
+**Upd**. I got no free prototyping coupon this september because there's a new rule, now customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons.
 
 ### Instructions
 
