@@ -1,6 +1,6 @@
 ## ALLPCB
 
-**Upd**. Looks like it's no longer valid.
+**Upd**. Looks like it's no longer valid. I got no free prototyping coupon this september because I didn't buy anything for the last 6 months.
 
 ![image](https://user-images.githubusercontent.com/852547/131832970-157ce747-ed22-4203-ab3d-7adfe2641799.png)
 
