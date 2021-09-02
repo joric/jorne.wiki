@@ -1,6 +1,6 @@
 ## ALLPCB
 
-**Upd**. Looks like it's no longer valid. I got no free prototyping coupon this september because they introduced a new rule, now customers should've paid at least for something in the last 6 months.
+**Upd**. Looks like it's no longer valid. I got no free prototyping coupon this september because they introduced a new rule, now customers should have at least one valid payment for the last 6 months.
 
 ![image](https://user-images.githubusercontent.com/852547/131832970-157ce747-ed22-4203-ab3d-7adfe2641799.png)
 
