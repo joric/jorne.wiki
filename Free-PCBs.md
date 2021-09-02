@@ -10,7 +10,7 @@ You may register with my referral link, though it's NOT required, you allegedly 
 
 You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
 
-**Upd**. I got no free prototyping coupon this september because there's a new rule, customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons.
+**Upd**. I didn't get a free prototyping coupon this September. Apparently there's a [new rule](https://user-images.githubusercontent.com/852547/131832970-157ce747-ed22-4203-ab3d-7adfe2641799.png), customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons.
 
 ### Instructions
 
