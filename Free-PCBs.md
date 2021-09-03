@@ -40,7 +40,7 @@ Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too larg
 * [fifi-keeb-gerber.zip](https://github.com/raychengy/fifi_split_keeb/releases/download/fifi-v1.0/fifi-keeb-gerber.zip) (98x115 mm) [fifi_split_keeb](https://github.com/raychengy/fifi_split_keeb) 
 * [jorne-si-2.1-wl-gerbers.zip](https://github.com/krikun98/jorne/blob/ea083b2627789526ffc8a03e830dc6fc68c8b58c/gerbers/jorne-si-2.1-wl-gerbers.zip) (93x154 mm) [Jorne wireless space invaders mod](https://github.com/krikun98/jorne/tree/jorne_wl_si)
 * [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip) (93x154mm) jorne top plate with plated cutouts
-* [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1) (109x137 mm) - the only one that fits 0.0750 m^2
+* [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1) (109x137 mm) - the only one that fits 0.0750 m^2 (RGB is 112х143, v2 is 114х144)
 
 If unsure, use 100x150 mm, it covers most of the split keyboards.
 
