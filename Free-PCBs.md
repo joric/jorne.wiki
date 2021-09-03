@@ -1,6 +1,6 @@
 ## ALLPCB
 
-**100x150mm 5 pcs allowed (5 x 0.015 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
+**100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
