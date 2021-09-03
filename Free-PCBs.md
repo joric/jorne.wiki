@@ -14,6 +14,9 @@ You may use different emails with the same shipping address (some people got 3 f
 
 ![image](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png)
 
+Some people say it's just a system bug:
+
+![image](https://user-images.githubusercontent.com/852547/132004495-4f81b5e8-d75b-42f5-8e96-456568ba1e41.png)
 
 ### Instructions
 
