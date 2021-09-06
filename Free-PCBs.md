@@ -25,15 +25,6 @@ You upload gerbers in the very end when you add the order to the basket.
 * In the comment form write something like "I won't pay extra, so you may remove metallization from holes on the slots, if required. Or you can just cut through the holes.".
 * Use HK shipping, DHL shipping sometimes fails. Try VPN if you're not getting free stuff.
 
-
-**Upd**. I didn't get a free prototyping coupon for September 2021. Apparently there's a new rule, customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons.
-
-![image](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png)
-
-Some people say it's just a system bug:
-
-![image](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png)
-
 ## Gerbers
 
 Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
@@ -79,6 +70,14 @@ They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. t
 Also free PCB from another user, didn't even ask for anything. I guess it varies from person to person.
 
 ![image](https://user-images.githubusercontent.com/852547/128636675-cc692357-9586-4897-8681-dd14cfa0fd21.png)
+
+**Upd**. I didn't get a free prototyping coupon for September 2021. Apparently there's a new rule, customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons.
+
+![image](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png)
+
+Some people say it's just a system bug:
+
+![image](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png)
 
 ### Pictures
 
