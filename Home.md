@@ -47,6 +47,7 @@ Steel plates and other files moved to a separate article, [[Archive]]. Also see 
 
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
 
+* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
 * https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
 * https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
 
