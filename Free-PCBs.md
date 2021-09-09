@@ -40,7 +40,7 @@ Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are 
 
 If unsure, use 100x150 mm, it covers most of the split keyboards.
 
-5 pcs is fine, people report they almost always get +1 or +2 extra PCBs as a bonus (you may ask for 1 extra PCB probably).
+5 pcs is fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
 This is my order (secret jorne mod with space invaders), they shipped 6 plates instead of 5. Took about 2 weeks:
 
