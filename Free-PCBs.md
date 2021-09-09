@@ -15,7 +15,6 @@ You may use different emails with the same shipping address (some people got 3 f
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 * Use given dimensions (see gerbers below), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
-* 5 pcs is fine, people report they randomly get +1 or +2 extra PCBs as a bonus (you may ask for 1 extra PCB probably).
 * Click "Quote" it should bring you to the "order now" button with the "free" label before it. Click the button.
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
@@ -40,6 +39,8 @@ Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are 
 * [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1) (109x137 mm) - the only one that fits 0.0750 m^2 (RGB is 112х143, v2 is 114х144)
 
 If unsure, use 100x150 mm, it covers most of the split keyboards.
+
+5 pcs is fine, people report they almost always get +1 or +2 extra PCBs as a bonus (you may ask for 1 extra PCB probably).
 
 This is my order (secret jorne mod with space invaders), they shipped 6 plates instead of 5. Took about 2 weeks:
 
