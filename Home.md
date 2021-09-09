@@ -57,9 +57,7 @@ TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row o
 
 LEFT side is different from RIGHT side. Left side is flush with the edge, right side is shifted 1 row of pins to the right. Controllers must be installed face down.
 
-left side | right side | controller
----|---|---
-![left side](https://likipiki.gitlab.io/posts/jorneBuild/resetButton.jpeg) | ![right side](https://likipiki.gitlab.io/posts/jorneBuild/pinHeaders.jpeg) | ![face down](https://likipiki.gitlab.io/posts/jorneBuild/nRFMicroSocket.jpeg)
+![image](https://user-images.githubusercontent.com/852547/132728509-70db6670-f542-47f6-a535-72ffbd56cee4.png)
 
 Remember, desoldering is much harder than soldering, so think twice before you solder something!
 
