@@ -48,7 +48,7 @@ Took about 2 weeks (ordered 28 Jul 2021, shipped Aug 2, got from mail Aug 13):
 
 ![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)
 
-2-nd order (ordered 28 Aug 2021, shipped 2 Sep 2021, got from mail 18 Sep 2021). Got 11 PCBs instead of 5 (jackpot!)
+2-nd order, Jorne Classic 2.1 (ordered 28 Aug 2011, shipped 2 Sep, got 18 Sep). Got 11 PCBs instead of 5 (jackpot!)
 
 ![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)
 
