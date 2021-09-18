@@ -44,13 +44,11 @@ If unsure, use 100x150 mm, it covers most of the split keyboards.
 
 5 pcs is fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
-This is my order (secret jorne mod with space invaders), they shipped 6 plates instead of 5 (I didn't ask for an extra PCB).
-
-Took about 2 weeks (ordered 28 Jul 2021, shipped Aug 2, got from mail Aug 13):
+* 2021-08-13 Got first order (Jorne Space Invaders), ordered 28 Jul 2021, shipped Aug 2, got 6 PCBs:
 
 ![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)
 
-2-nd order, Jorne Classic 2.1 (ordered 28 Aug 2011, shipped 2 Sep, got 18 Sep). Got 11 PCBs instead of 5 (jackpot!)
+* 2021-09-18 Got 2-nd order (Jorne Classic 2.1), ordered 28 Aug 2011, shipped 2 Sep, got 11 PCBs (jackpot!)
 
 ![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)
 
