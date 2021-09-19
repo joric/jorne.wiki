@@ -27,6 +27,9 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 ![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
+* In the comment form write something like "you may remove metallization from holes on the slots if needed, or you may just cut through the holes".
+* Use HK shipping, DHL shipping sometimes fails.
+
 ## Gerbers
 
 Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
