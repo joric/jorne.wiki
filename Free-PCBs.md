@@ -9,7 +9,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
-You upload gerbers in the very end when you add the order to the basket. Shipping is free also (I use HK shipping).
+You upload gerbers in the very end when you add the order to the basket. Shipping is free also (use HK shipping).
 
 ### Details
 
