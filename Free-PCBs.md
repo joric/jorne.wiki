@@ -15,7 +15,7 @@ You may use different emails with the same shipping address (some people got 3 f
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 * Use given dimensions (see gerbers below), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
-* Click "Quote" it should bring you to the "order now" button with the "free" label before it. Click the button.
+* Click "Quote" it should bring you to the "order now" button with the "free" label. Click the button.
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
