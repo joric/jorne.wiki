@@ -1,19 +1,5 @@
 ## ALLPCB
 
-**100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
-
-* https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
-
-You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win:f
-
-* https://www.allpcb.com/?Mb_InviteId=55853
-
-You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
-
-Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
-
-![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
-
 ### Instructions
 
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
@@ -27,6 +13,22 @@ You upload gerbers in the very end when you add the order to the basket.
 
 * In the comment form write something like "you may remove metallization from holes on the slots if needed, or you may just cut through the holes".
 * Use HK shipping, DHL shipping sometimes fails.
+
+### Details
+
+**100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
+
+* https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
+
+You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win:f
+
+* https://www.allpcb.com/?Mb_InviteId=55853
+
+You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
+
+Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
+
+![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
 ## Gerbers
 
