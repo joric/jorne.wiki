@@ -11,6 +11,8 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 You upload gerbers in the very end when you add the order to the basket.
 
+Shipping is free also. Use HK shipping, DHL shipping sometimes fails.
+
 ### Details
 
 **100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
@@ -26,8 +28,6 @@ You may use different emails with the same shipping address (some people got 3 f
 Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
 
 ![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
-
-* Use HK shipping, DHL shipping sometimes fails.
 
 ## Gerbers
 
