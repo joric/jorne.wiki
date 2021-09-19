@@ -11,9 +11,6 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 You upload gerbers in the very end when you add the order to the basket.
 
-* In the comment form write something like "you may remove metallization from holes on the slots if needed, or you may just cut through the holes".
-* Use HK shipping, DHL shipping sometimes fails.
-
 ### Details
 
 **100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
