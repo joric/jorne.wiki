@@ -10,6 +10,14 @@ You may register with my referral link, though it's NOT required, you allegedly 
 
 You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
 
+#### Coupon
+
+Coupons look like this, they are available in https://allpcb.com/newmember/coupon
+
+You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged 2nd August.
+
+![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
+
 ### Instructions
 
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
@@ -86,14 +94,6 @@ Some people say it's just a system bug:
 ![image](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png)
 
 ### Pictures
-
-#### Coupon
-
-Coupons look like this, they are available in https://allpcb.com/newmember/coupon
-
-You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged 2nd August.
-
-![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
 #### FR4
 
