@@ -4,7 +4,7 @@
 
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
-* Enter PCB dimensions (example gerbers below), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
+* Enter PCB dimensions (up to 100x150), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
 * Click "Quote" it should bring you to the "free" order with the "order now" button. Click the button.
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
