@@ -15,6 +15,8 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 **100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
 
+If unsure, use 100x150 mm. Size shouldn't exceed c m^2 for 5 pcs, they calculate by area so max size is ~122x122 mm, sqrt(0.075/5).
+
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
 You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win:f
@@ -44,7 +46,6 @@ File | Size | Comment
 [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1)|109x137 mm | RGB/v2 are too large, 112х143/114х144
 
 * If you order Jorne, write in the comment form "you may remove metallization from holes on the slots if needed, or you may just cut through the holes".
-* If unsure, use 100x150 mm, it covers most of the split keyboards. Size shouldn't exceed 0.075 m^2 for 5 pcs.
 * You can't order more than 5 pcs, but it's fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
 ### My orders
