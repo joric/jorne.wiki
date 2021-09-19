@@ -15,7 +15,7 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 **100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
 
-Size shouldn't exceed 0.075 m^2 for 5 pcs max, they calculate by area so max size is ~122x122 mm, sqrt(0.075/5).
+Size shouldn't exceed 0.075 m^2 for 5 pcs max, calculated by area so max size is actually ~122x122 mm, sqrt(0.075/5).
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
