@@ -27,7 +27,6 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 ![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
-* In the comment form write something like "you may remove metallization from holes on the slots if needed, or you may just cut through the holes".
 * Use HK shipping, DHL shipping sometimes fails.
 
 ## Gerbers
@@ -47,6 +46,8 @@ File | Size | Comment
 [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1)|109x137 mm | RGB/v2 are too large, 112х143/114х144
 
 If unsure, use 100x150 mm, it covers most of the split keyboards. Size shouldn't exceed 0.075 m^2 for 5 pcs.
+
+* In the comment form write something like "you may remove metallization from holes on the slots if needed, or you may just cut through the holes".
 
 You can't order more than 5 pcs, but it's fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
