@@ -21,7 +21,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 You upload gerbers in the very end when you add the order to the basket.
 
-* In the comment form write something like "I won't pay extra, so you may remove metallization from holes on the slots, if required. Or you can just cut through the holes.".
+* In the comment form write something like "you may remove metallization from holes on the slots, or you may just cut through the holes".
 * Use HK shipping, DHL shipping sometimes fails.
 
 ## Gerbers
