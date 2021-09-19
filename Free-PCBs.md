@@ -42,7 +42,7 @@ File | Size | Comment
 
 If unsure, use 100x150 mm, it covers most of the split keyboards. Size shouldn't exceed 0.075 m^2 for 5 pcs.
 
-5 pcs is fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
+You can't order more than 5 pcs, but it's fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
 * 2021-08-13 Got first order (Jorne Space Invaders), ordered 28 Jul 2021, shipped Aug 2, got 6 PCBs:
 
