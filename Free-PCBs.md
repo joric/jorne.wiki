@@ -10,7 +10,7 @@ You may register with my referral link, though it's NOT required, you allegedly 
 
 You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
 
-Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged 2nd August.
+Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd August.
 
 ![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
