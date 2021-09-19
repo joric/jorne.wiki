@@ -4,7 +4,7 @@
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
-You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win:
+You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win:f
 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
@@ -40,7 +40,7 @@ File | Size | Comment
 [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip)| 93x154 mm| jorne top plate with plated cutouts
 [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1)|109x137 mm | RGB/v2 are too large, 112х143/114х144
 
-If unsure, use 100x150 mm, it covers most of the split keyboards.
+If unsure, use 100x150 mm, it covers most of the split keyboards. Size shouldn't exceed 0.075 m^2 for 5 pcs.
 
 5 pcs is fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
