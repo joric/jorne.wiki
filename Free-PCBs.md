@@ -45,7 +45,7 @@ File | HxW (mm) | Comment
 [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip)| 93x154| jorne top plate with plated cutouts
 [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1)|109x137 | 1.1 is okay, RGB/v2 are too large, 112х143/114х144
 
-* If you order Jorne or Corne, write in the comment form "you may remove metallization from holes on the slots if needed, or you may just cut through the holes".
+* If you order Jorne or Corne, write in the comment form "you may remove metallization from holes on the slots if needed, or you may just cut through the holes" (see [[Free PCBs#issues]]).
 * You can't order more than 5 pcs, but it's fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
 ### My orders
