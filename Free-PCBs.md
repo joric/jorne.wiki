@@ -68,7 +68,7 @@ It's been confirmed you can even order plates with full metallization for free, 
 
 ![image](https://user-images.githubusercontent.com/852547/131261408-cc016d81-e390-4fb2-b115-5e0637a2d28d.png)
 
-**Issues**
+### Issues
 
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
 * "The hole is on the slot. Should we make as PTH or NPTH?", say "you may remove metallization from holes on the slots".
