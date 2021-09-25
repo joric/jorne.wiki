@@ -1,4 +1,4 @@
-This article is about FR4 and Aluminum PCBs, see https://github.com/joric/jorne/wiki#elecrow for cheap acrylic.
+This article is about free FR4/Aluminum PCBs, see https://github.com/joric/jorne/wiki#elecrow for cheap acrylic.
 
 ## ALLPCB
 
