@@ -1,3 +1,5 @@
+This article is about free FR4 PCBs, see https://github.com/joric/jorne/wiki#elecrow for acrylic.
+
 ## ALLPCB
 
 ### Instructions
