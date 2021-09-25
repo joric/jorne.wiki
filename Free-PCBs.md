@@ -21,7 +21,7 @@ Size shouldn't exceed 0.075 m^2 for 5 pcs max, calculated by area so max square 
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
-You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win:f
+You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win.
 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
