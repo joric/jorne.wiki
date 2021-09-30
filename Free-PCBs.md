@@ -2,6 +2,8 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 
 ## ALLPCB
 
+**100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
+
 ### Instructions
 
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
@@ -14,8 +16,6 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 Shipping is free also (use HK shipping). You upload gerbers in the very end when you add the order to the basket.
 
 ### Details
-
-**100x150mm 5 pcs allowed (0.075 m^2), enough for 5 Jorne v2.1. It's totally free, with free shipping. You pay nothing!**
 
 Size shouldn't exceed 0.075 m^2 for 5 pcs max, calculated by area so max square is actually ~122x122 mm, sqrt(0.075/5).
 
