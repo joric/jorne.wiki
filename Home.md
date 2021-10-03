@@ -209,7 +209,7 @@ It's cheaper to order 10 reversible PCBs (2.1) than 5 paired ones (Feb 2021):
 
 ![](https://i.imgur.com/2BXaK5M.png)
 
-##### Issues
+#### Issues
 
 Since Mar 9 2021 they ocassionally want charge extra $6 for "3 designs", depending of the reviewer:
 
