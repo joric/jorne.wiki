@@ -17,7 +17,7 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 ### Details
 
-Size shouldn't exceed 0.075 m^2 for 5 pcs max, calculated by area so max square is actually ~122x122 mm, sqrt(0.075/5).
+Size shouldn't exceed 0.075 m^2 for 5 pcs сombined (by area) so max square PCB is actually ~122x122 mm, sqrt(0.075/5).
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
