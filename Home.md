@@ -239,7 +239,7 @@ To fix that, they suggest attaching a note **"please process my order with the c
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-bottom-plate.png)
 
-#### Plated cutouts
+##### Plated cutouts
 
 You can modify the plate to make plated cutouts for switches using JLCPCB, if you convert them to oval slots.
 
