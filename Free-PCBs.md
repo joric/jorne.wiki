@@ -35,7 +35,7 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
 
-File | HxW (mm) | Comment
+URL | HxW (mm) | Comment
 ---|---|---
 [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) | 93x154 | Jorne-classic 2.1 
 [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) | 93x154 | Jorne-hotswap 2.1 
