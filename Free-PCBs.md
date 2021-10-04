@@ -31,6 +31,10 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 ![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
+**Upd**. I didn't get a free prototyping coupon for September 2021. Apparently there's a new rule, customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons. Some people say it's just a system bug. See [picture1](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png),  [picture2](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png).
+
+*Upd*: 2021-10-04: I got no coupons for September but I got coupon for October today. Apparently the spending rule works (I've spent $35 from the account credit in September). Heard a single spending resets the free limit for the another 6 months, we'll see.
+
 ### Gerbers
 
 Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
@@ -84,16 +88,6 @@ They sometimes allow cutting over PTH but I guess it depends on reviewer. E.g. t
 Also free PCB from another user, didn't even ask for anything. I guess it varies from person to person.
 
 ![image](https://user-images.githubusercontent.com/852547/128636675-cc692357-9586-4897-8681-dd14cfa0fd21.png)
-
-**Upd**. I didn't get a free prototyping coupon for September 2021. Apparently there's a new rule, customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons.
-
-![image](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png)
-
-Some people say it's just a system bug:
-
-![image](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png)
-
-*Upd*: 2021-10-04: I got no coupons for September but I got coupon for October today. Apparently the spending rule works (I've spent $35 from the account credit in September). Heard a single spending resets the free limit for the another 6 months, we'll see.
 
 ### Pictures
 
