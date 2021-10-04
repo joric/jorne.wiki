@@ -31,9 +31,9 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 ![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
 
-**Upd**. I didn't get a free prototyping coupon for September 2021. Apparently there's a new rule, customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons. Some people say it's just a system bug. See [picture1](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png),  [picture2](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png).
+**Upd.** I didn't get a free prototyping coupon for September 2021. Apparently there's a new rule, customers should have at least one payment for the last 6 months. But the new accounts reportedly still get coupons. Some people say it's just a system bug. See [picture1](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png),  [picture2](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png).
 
-**Upd** I got October coupon today (2021-10-04). Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if a single spending really resets the free limit for the another 6 months.
+**Upd.** I got October coupon today (2021-10-04). Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if a single spending really resets the free limit for the another 6 months.
 
 ### Gerbers
 
