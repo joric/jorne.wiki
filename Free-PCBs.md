@@ -93,6 +93,8 @@ Some people say it's just a system bug:
 
 ![image](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png)
 
+*Upd*: 2021-10-04: I got no coupons for September but I got coupon for October today. Apparently the spending rule works (I've spent $35 from the account credit in September).
+
 ### Pictures
 
 #### FR4
