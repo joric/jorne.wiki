@@ -66,7 +66,7 @@ URL | HxW (mm) | Comment
 
 It's been confirmed you can even order plates with full metallization for free, see someone's custom plate from ALLPCB:
 
-![image](https://user-images.githubusercontent.com/852547/131227583-fefab474-9cec-40ee-9a37-bec90bc106c5.png)
+![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)
 
 **Upd.** I've added plated cutouts version, haven't tried yet. Used [jiran](https://github.com/Ladniy/jiran) plate for example.
 
