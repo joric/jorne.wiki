@@ -35,6 +35,10 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 **Upd.** I got October 2021 coupon today (2021-10-04). Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if a single spending really resets the free limit for the another 6 months.
 
+**Upd.** There's also that thing. Just ignore it (click Accept). You won't be charged extra and customs are not realy interested in that.
+
+![customs](https://user-images.githubusercontent.com/852547/136693363-0c20aca7-ef98-4a24-9d91-f4818a5e8475.png)
+
 ### Gerbers
 
 Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
