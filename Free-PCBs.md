@@ -35,7 +35,7 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 **Upd.** I got October 2021 coupon today (2021-10-04). Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if a single spending really resets the free limit for the another 6 months.
 
-**Upd.** There's also that thing, just ignore (accept) it. You won't be charged extra and customs are not realy interested in PCBs.
+**Upd.** There's that thing since August, ignore (accept) it. You won't be charged extra and customs are not realy interested in PCBs.
 
 ![customs](https://user-images.githubusercontent.com/852547/136693363-0c20aca7-ef98-4a24-9d91-f4818a5e8475.png)
 
