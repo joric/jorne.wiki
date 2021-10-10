@@ -38,7 +38,7 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 * 2021-10-04 I got October 2021 coupon today. Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if spending really resets the free limit for 6 months.
 
-* 2021-10-10 There's that thing pops up, just accept it (you won't be charged extra). Customs never get involved.
+* 2021-10-10 There's that thing pops up, just accept it (you won't be charged extra). Customs never get involved in this.
 
 ![customs](https://user-images.githubusercontent.com/852547/136693363-0c20aca7-ef98-4a24-9d91-f4818a5e8475.png)
 
