@@ -63,11 +63,11 @@ URL | HxW (mm) | Comment
 
 ### My orders
 
-* 2021-08-13 Got first order (Jorne Space Invaders), ordered 28 Jul 2021, shipped Aug 2, got 6 PCBs:
+* 2021-08-13 Got 1st order (Jorne Space Invaders), ordered 28 Jul 2021, shipped Aug 2 (16 days), 6 PCBs:
 
 ![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)
 
-* 2021-09-18 Got 2-nd order (Jorne Classic 2.1), ordered 28 Aug 2011, shipped 2 Sep, got 11 PCBs (jackpot!)
+* 2021-09-18 Got 2nd order (Jorne Classic 2.1), ordered 28 Aug 2011, shipped 2 Sep (21 days), 11 PCBs (jackpot!)
 
 ![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)
 
