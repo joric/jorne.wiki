@@ -203,6 +203,8 @@ Classic version:
 
 There is also a thumb version of ploopy mouse, see https://www.reddit.com/r/olkb/comments/q2i6lg/a_completely_opensource_3dprinted_thumb_trackball/
 
+* https://github.com/ploopyco/thumb-trackball/wiki/Ploopy-Thumb-Trackball-Kit-Assembly
+
 ![ploopy-thumb](https://i.redd.it/gs0yd75lbtr71.jpg)
 
 #### Keyball46
