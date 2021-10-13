@@ -71,6 +71,10 @@ URL | HxW (mm) | Comment
 
 ![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)
 
+## Capabilities
+
+I'm using standard JLCPCB capabilities: 0.127 min trace, 0.127 spacing, 0.6 mm vias, 0.3 mm drill.
+
 It's been confirmed you can even order plates with full metallization for free, see someone's custom plate from ALLPCB:
 
 ![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)
