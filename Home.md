@@ -331,6 +331,7 @@ You can also contact foggy from geekhack he runs CNC miling joint prices could b
 
 **If you break extra keys off you get 100% original Corne** (it can use Corne cases from [littlekeyboards](https://www.littlekeyboards.com/collections/corne-cases), [keyhive](https://keyhive.xyz/corne) or [beekeeb](https://shop.beekeeb.com/product-category/case-plate/)). It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
 
+### Screen Protectors
 You can also buy glass screen protectors separately on Keyhive (there are LOTS of them!):
 
 * https://keyhive.xyz/shop/corne-helidox-oled-acrylic-covers
