@@ -85,6 +85,10 @@ It's been confirmed you can even order plates with full metallization for free, 
 
 ![image](https://user-images.githubusercontent.com/852547/131261408-cc016d81-e390-4fb2-b115-5e0637a2d28d.png)
 
+* 2021-10-26 Be careful what you wish for! (You better add a note that you need those squares removed).
+
+![photo_2021-10-26_22-13-57](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
+
 ### Issues
 
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
