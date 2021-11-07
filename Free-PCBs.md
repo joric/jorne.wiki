@@ -5,7 +5,7 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 **Up to 100x150mm, 5 pcs allowed (enough for 5 Jorne v2.1 PCBs). It's totally free, with free shipping. You pay nothing!**
 
 ### Instructions
-
+so
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 * Enter PCB dimensions (up to 100x150), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
@@ -56,8 +56,8 @@ URL | HxW (mm) | Comment
 [fifi-keeb-gerber.zip](https://github.com/raychengy/fifi_split_keeb/releases/download/fifi-v1.0/fifi-keeb-gerber.zip)|98x115| [fifi split keeb](https://github.com/raychengy/fifi_split_keeb) 
 [jorne-si-2.1-wl-gerbers.zip](https://github.com/krikun98/jorne/blob/ea083b2627789526ffc8a03e830dc6fc68c8b58c/gerbers/jorne-si-2.1-wl-gerbers.zip) |93x154| [Jorne wireless space invaders mod](https://github.com/krikun98/jorne/tree/jorne_wl_si)
 [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip)| 93x154| jorne top plate with plated cutouts
-[Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1)|109x137 | 1.1 is okay, RGB/v2 are too large, 112х143/114х144
-[gerber.zip](https://github.com/davidphilipbarr/36keys/raw/master/42Keys/chocorne/gerber.zip)|93x134|[Chocorne](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne)|
+(gerber-pcb.zip)[https://github.com/josefadamcik/SofleKeyboard/releases/download/v1.1/gerber-pcb.zip] | [Sofle v1.1](https://github.com/josefadamcik/SofleKeyboard/releases/tag/v1.1)|109x137 | 1.1 is okay, RGB/v2 are too large, 112х143/114х144
+[gerber.zip](https://github.com/davidphilipbarr/36keys/raw/master/42Keys/chocorne/gerber.zip) | [Chocorne](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne)|93x134||
 
 * If you order Jorne or Corne, write in the comment form "you may remove metallization from holes on the slots if needed, or you may just cut through the holes" (see [[Free PCBs#issues]]).
 * You can't order more than 5 pcs, but it's fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
