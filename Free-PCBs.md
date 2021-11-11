@@ -72,7 +72,7 @@ URL | HxW (mm) | Comment
 
 ![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)
 
-* Sofle 1.1 Order Time: 2021-10-28 21:36:34 Estimated Shipping Time: 2021-10-30 Ship Time: 2021-11-01 00:00:00
+* Sofle 1.1 Order Time: 2021-10-28 / Ship Time: 2021-11-01 / In transit
 
 ## Capabilities
 
