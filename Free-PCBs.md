@@ -53,10 +53,10 @@ Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are 
 
 URL | HxW (mm) | Comment
 ---|---|---
-[jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) | 93x154 | Jorne-classic 2.1 
-[jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) | 93x154 | Jorne-hotswap 2.1 
 [corne-classic-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-classic-v2.0.0/corne-classic-gerber.zip) | 93x134 | Corne-classic 2.0 
 [corne-cherry-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-cherry-v2.1.0/corne-cherry-gerber.zip) | 93x134 | Corne-hotswap 2.1 
+[jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) | 93x154 | Jorne-classic 2.1 
+[jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) | 93x154 | Jorne-hotswap 2.1 
 [sweep-compact-v3.zip](https://github.com/davidphilipbarr/Sweep/blob/main/Sweep%20Compact/sweep-compact-v3.zip) | 88x108 | [Sweep Compact](https://github.com/davidphilipbarr/Sweep/tree/main/Sweep%20Compact) aka Ferris
 [fifi-keeb-gerber.zip](https://github.com/raychengy/fifi_split_keeb/releases/download/fifi-v1.0/fifi-keeb-gerber.zip)|98x115| [fifi split keeb](https://github.com/raychengy/fifi_split_keeb) 
 [jorne-si-2.1-wl-gerbers.zip](https://github.com/krikun98/jorne/blob/ea083b2627789526ffc8a03e830dc6fc68c8b58c/gerbers/jorne-si-2.1-wl-gerbers.zip) |93x154| [Jorne wireless space invaders mod](https://github.com/krikun98/jorne/tree/jorne_wl_si)
