@@ -19,7 +19,7 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 * If upload form says "split different designs into different orders" or something like that, add an extra file (e.g. readme.txt) to the gerbers to change the zip file crc. They don't like manufacturing the same files from the different users.
 
-* There's that thing pops up "According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order". Just accept it (you won't be charged extra). Customs never stop small batches.
+* There's that thing pops up "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged extra). Customs never stop small batches.
 
 * 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, passes only if you set it to 150). Try tiring them out, write in the description that you won't pay extra because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer.
 
