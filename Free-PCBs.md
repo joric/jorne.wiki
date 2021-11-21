@@ -15,7 +15,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 Shipping is free also (use HK shipping). You upload gerbers in the very end when you add the order to the basket.
 
-* 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, passes only if you set it to 150). Try tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing just order smaller boards, e.g Corne.
+* 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, passes only if you set it to 150). Try tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing - order smaller boards, like Corne.
 
 * If you're ordering Corne/Jorne with metallized holes on the slots, write in the comment form "**This is a free order so I won't pay extra. You may remove metallization from holes on the slots or just cut through, whatever is preferable.**"
 
