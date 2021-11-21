@@ -17,7 +17,7 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 * If you're ordering Corne/Jorne with metallized holes on the slots, write in the comment form "**This is a free order so I won't pay extra. You may remove metallization from holes on the slots or just cut through, whatever is preferable.**"
 
-* If upload form says "split different designs into different orders" or something like that, add an extra file to the zip (e.g. readme.txt) to change the file crc. They don't like manufacturing the same files from the different users.
+* If upload form says "**split different designs into different orders**" or something like that, add an extra file to the zip (e.g. readme.txt) to change the file crc. They don't like manufacturing the same files from the different users.
 
 * There's that thing pops up "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged, customs never charge for the small batches).
 
