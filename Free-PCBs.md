@@ -15,6 +15,8 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 Shipping is free also (use HK shipping). You upload gerbers in the very end when you add the order to the basket.
 
+If you're ordering corne with slots, write in the comment form "This is a free order so I won't pay anything. You may remove metallization from holes on the slots or just cut through, your choice".
+
 ### Details
 
 Size shouldn't exceed 0.075 m^2 for 5 pcs сombined (by area) so max square PCB is actually ~122x122 mm, sqrt(0.075/5).
