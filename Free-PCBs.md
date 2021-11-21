@@ -15,7 +15,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 Shipping is free also (use HK shipping). You upload gerbers in the very end when you add the order to the basket.
 
-* If you're ordering corne with metallized holes on the slots, write in the comment form "This is a free order so I won't pay anything extra. You may remove metallization from holes on the slots or just cut through, whatever is preferable."
+* If you're ordering Corne/Jorne with metallized holes on the slots, write in the comment form "This is a free order so I won't pay anything extra. You may remove metallization from holes on the slots or just cut through, whatever is preferable."
 
 * If upload form says "split different designs into different orders" or something like that, add an extra file (e.g. readme.txt) to the gerbers to change the file CRC. They don't like manufacturing the same files from the different users.
 
