@@ -23,7 +23,7 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 ![customs](https://user-images.githubusercontent.com/852547/136693363-0c20aca7-ef98-4a24-9d91-f4818a5e8475.png)
 
-* 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, so it only passes W<=150). Try tiring them out, write in the description that you won't pay extra because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. With this limitation in effect you won't be able to order Jorne (93x154 mm).
+* 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, so it only passes W<=150). Try tiring them out, write in the description that you won't pay extra because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer.
 
 ### Details
 
