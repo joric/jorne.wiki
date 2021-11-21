@@ -17,6 +17,14 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 * If you're ordering corne with metallized holes on the slots, write in the comment form "This is a free order so I won't pay anything extra. You may remove metallization from holes on the slots or just cut through, whatever is preferable."
 
+* If upload form says "split different designs into different orders" or something like that, add an extra file (e.g. readme.txt) to the gerbers to change the file CRC. They don't like manufacturing the same files from the different users.
+
+* There's that thing pops up, just accept it (you won't be charged extra). Customs never stop small batches.
+
+![customs](https://user-images.githubusercontent.com/852547/136693363-0c20aca7-ef98-4a24-9d91-f4818a5e8475.png)
+
+* 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, it works only if you set W to <=150). Try tiring them out, write in the description that you won't pay extra because your boards fit the area limitation and dimensions don't matter. They could eventially give up, depending of the reviewer. With this limitation in effect you won't be able to order Jorne (93x154 mm).
+
 ### Details
 
 Size shouldn't exceed 0.075 m^2 for 5 pcs сombined (by area) so max square PCB is actually ~122x122 mm, sqrt(0.075/5).
@@ -39,12 +47,6 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 * 2021-09-02 I didn't get a free prototyping coupon for September 2021 (but I got it for October). Apparently there's a new rule, at least one payment for the last 6 months. New accounts still get coupons. May be a bug. See [1](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png),  [2](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png).
 
 * 2021-10-04 I got October 2021 coupon today. Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if spending really resets the free limit for 6 months.
-
-* 2021-10-10 There's that thing pops up, just accept it (you won't be charged extra). Customs never stop small batches.
-
-![customs](https://user-images.githubusercontent.com/852547/136693363-0c20aca7-ef98-4a24-9d91-f4818a5e8475.png)
-
-* 2021-11-17 They started rejecting boards with dimensions > 150 mm (fixed the form also, it works only if you set W to <=150). Try tiring them out, write in the description that you won't pay extra because your boards fit the area limitation and dimensions don't matter. They could eventially give up, depending of the reviewer.
 
 ### Gerbers
 
