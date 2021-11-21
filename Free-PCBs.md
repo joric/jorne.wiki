@@ -15,7 +15,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 Shipping is free also (use HK shipping). You upload gerbers in the very end when you add the order to the basket.
 
-* If you're ordering corne with metallized holes on the slots, write in the comment form "This is a free order so I won't pay anything extra. You may remove metallization from holes on the slots or just cut through, your choice".
+* If you're ordering corne with metallized holes on the slots, write in the comment form "This is a free order so I won't pay anything extra. You may remove metallization from holes on the slots or just cut through, whatever is preferable."
 
 ### Details
 
