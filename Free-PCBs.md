@@ -23,6 +23,8 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 * 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, so it only passes W<=150). Try tiring them out, write in the description that you won't pay extra because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer.
 
+* You can't order more than 5 pcs, but it's fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
+
 ### Details
 
 Size shouldn't exceed 0.075 m^2 for 5 pcs сombined (by area) so max square PCB is actually ~122x122 mm, sqrt(0.075/5).
@@ -62,9 +64,6 @@ URL | HxW (mm) | Comment
 [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip)| 93x154| jorne top plate with plated cutouts
 [Sofle gerber-pcb.zip](https://github.com/josefadamcik/SofleKeyboard/releases/download/v1.1/gerber-pcb.zip)|109x137 | [Sofle 1.1](https://github.com/josefadamcik/SofleKeyboard/) (RGB/v2 are too large, 112х143/114х144)
 [Chocorne gerber.zip](https://github.com/davidphilipbarr/36keys/raw/master/42Keys/chocorne/gerber.zip) |93x134|[Chocorne](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne)|
-
-* If you order Jorne or Corne, write in the comment form "you may remove metallization from holes on the slots if needed, or you may just cut through the holes" (see [[Free PCBs#issues]]).
-* You can't order more than 5 pcs, but it's fine, people report they almost always get +1 or +2 extra PCBs as a bonus.
 
 ### My orders
 
