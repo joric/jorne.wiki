@@ -42,7 +42,7 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 ![customs](https://user-images.githubusercontent.com/852547/136693363-0c20aca7-ef98-4a24-9d91-f4818a5e8475.png)
 
-* 2021-11-17 They started rejecting boards with dimensions > 150 mm (fixed the form also). Set size to 150 and try writing in the description that you won't pay extra for size > 150 mm because your boards fit the area limitation. They could eventially give up, depending of the reviewer.
+* 2021-11-17 They started rejecting boards with dimensions > 150 mm (fixed the form also, it works only if you set W to <=150). Try tiring them out, write in the description that you won't pay extra because your boards fit the area limitation and dimensions don't matter. They could eventially give up, depending of the reviewer.
 
 ### Gerbers
 
