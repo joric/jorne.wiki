@@ -35,16 +35,6 @@ Shipping is free also (use HK shipping). Now you can upload your gerbers, submit
 
 * Since 2021-10-10 there's that thing pops up in the end "_According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order_". Just accept it (you won't be charged, customs never charge for the small batches).
 
-### Coupons
-
-Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
-
-![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
-
-* 2021-09-02 I didn't get a free prototyping coupon for September 2021 (but I got it for October). Apparently there's a new rule, at least one payment for the last 6 months. New accounts still get coupons. May be a bug. See [1](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png),  [2](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png).
-
-* 2021-10-04 I got October 2021 coupon today. Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if spending really resets the free limit for 6 months.
-
 ### Gerbers
 
 Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
@@ -61,6 +51,17 @@ URL | HxW (mm) | Comment
 [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip)| 93x154| jorne top plate with plated cutouts
 [Sofle gerber-pcb.zip](https://github.com/josefadamcik/SofleKeyboard/releases/download/v1.1/gerber-pcb.zip)|109x137 | [Sofle 1.1](https://github.com/josefadamcik/SofleKeyboard/) (RGB/v2 are too large, 112х143/114х144)
 [Chocorne gerber.zip](https://github.com/davidphilipbarr/36keys/raw/master/42Keys/chocorne/gerber.zip) |93x134|[Chocorne](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne)|
+
+### Coupons
+
+Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
+
+![image](https://user-images.githubusercontent.com/852547/128603410-9b70cdc6-8e22-4f96-957a-5ed3389541c1.png)
+
+* 2021-09-02 I didn't get a free prototyping coupon for September 2021 (but I got it for October). Apparently there's a new rule, at least one payment for the last 6 months. New accounts still get coupons. May be a bug. See [1](https://user-images.githubusercontent.com/852547/131875177-6d40d57f-fb7d-4182-98cf-d3b616e374f2.png),  [2](https://user-images.githubusercontent.com/852547/132004577-a2b2cbcd-7cbb-4ad1-a9df-74fb274180e5.png).
+
+* 2021-10-04 I got October 2021 coupon today. Apparently the spending rule works (I've spent $35 from the account credit in September). We'll see if spending really resets the free limit for 6 months.
+
 
 ### My orders
 
