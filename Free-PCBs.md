@@ -7,9 +7,9 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 ### Instructions
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
+* Do not upload gerbers just yet. You upload gerbers in the very end when you add the order to the basket.
 * Enter PCB dimensions (up to 100x150), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
 * Click "Quote" it should bring you to the "free" order with the "order now" button. Click the button.
-* Do not upload gerbers just yet. You upload gerbers in the very end when you add the order to the basket.
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
