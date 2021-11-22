@@ -15,7 +15,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 Shipping is free also (use HK shipping). Now you can upload your gerbers, submit the order and wait for the approval.
 
-* Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also, passes only if you set it to 150). Try tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing - order smaller boards, like Corne.
+* Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also). Try setting the form to 150 and tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing - order smaller boards, like Corne.
 
 * You can't order more than 5 pcs, but people almost always get +1 or +2 extra PCBs as a bonus (I got 11 pcs once).
 
