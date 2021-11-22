@@ -13,7 +13,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
-Shipping is free also (use HK shipping). Now you can upload your gerbers, submit the order and wait for the audit.
+Shipping is free also (use HK shipping). Now you can upload your gerbers, submit the order and wait for shipping.
 
 * Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also, passes only if you set it to 150). Try tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing - order smaller boards, like Corne.
 
