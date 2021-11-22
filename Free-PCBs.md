@@ -6,7 +6,7 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
 
-Size shouldn't exceed 0.075 m^2 for 5 pcs (by area), ~122x122 mm, sqrt(0.075/5), but it's limited to 100x150mm now.
+Size shouldn't exceed 0.075 m^2 for 5 pcs (by area), ~122x122 mm, sqrt(0.075/5), it's limited to 100x150mm in the form.
 
 * You can't select more than 5 pcs per order, but you almost always get +1 extra PCB as a bonus (I got 11 pcs once).
 
