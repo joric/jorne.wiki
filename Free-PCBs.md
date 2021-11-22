@@ -23,7 +23,7 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 * There's that thing pops up "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged, customs never charge for the small batches).
 
-* You can't order more than 5 pcs, but people they almost always get +1 or +2 extra PCBs as a bonus (I got 11 pcs).
+* You can't order more than 5 pcs, but people almost always get +1 or +2 extra PCBs as a bonus (I got 11 pcs).
 
 ### Details
 
