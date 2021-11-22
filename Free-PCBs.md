@@ -14,6 +14,8 @@ You may register with my referral link, though it's NOT required, you allegedly 
 
 You may use different emails with the same shipping address to get more free orders, though I'm not encouraging it.
 
+* You can't select more than 5 pcs per order, but people almost always get +1 or +2 extra PCBs as a bonus (I got 11 pcs once).
+
 ### Instructions
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
@@ -26,8 +28,6 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 Shipping is free also (use HK shipping). Now you can upload your gerbers, submit the order and wait for the approval.
 
 * Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also). Try setting the form to 150 and tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing - order smaller boards, like Corne.
-
-* You can't order more than 5 pcs, but people almost always get +1 or +2 extra PCBs as a bonus (I got 11 pcs once).
 
 * If you're ordering Corne/Jorne with metallized holes on the slots, they could ask "**The hole is on the slot. Should we make as PTH or NPTH?**". Just write in the order form beforehand: "**I don't need extra metallization on the slots, just cut them through the holes (you may remove metallization from holes on the slots if necessary).**"
 
