@@ -9,10 +9,11 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 * Enter PCB dimensions (up to 100x150), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
 * Click "Quote" it should bring you to the "free" order with the "order now" button. Click the button.
+* Do not upload gerbers just yet. You upload gerbers in the very end when you add the order to the basket.
 
 ![image](https://user-images.githubusercontent.com/852547/126593330-bd4b23c4-ac53-47ad-b347-3e5625c25829.png)
 
-Shipping is free also (use HK shipping). You upload gerbers in the very end when you add the order to the basket.
+Shipping is free also (use HK shipping). Now you can upload your gerbers, submit the order and wait for the audit.
 
 * Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also, passes only if you set it to 150). Try tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing - order smaller boards, like Corne.
 
