@@ -14,7 +14,7 @@ You may register with my referral link, though it's NOT required, you allegedly 
 
 You may use different emails with the same shipping address to get more free orders, though I'm not encouraging it.
 
-* You can't select more than 5 pcs per order, but you get +1 or +2 extra PCBs as a bonus (I got 11 pcs once).
+* You can't select more than 5 pcs per order, but you always get +1 or +2 extra PCBs as a bonus (I got 11 pcs once).
 
 ### Instructions
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
