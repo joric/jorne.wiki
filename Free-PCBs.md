@@ -52,7 +52,7 @@ Front | Back | URL | HxW (mm) | Comment
 ![SofleKeyboard-Front](https://user-images.githubusercontent.com/852547/142930248-0d90370c-2797-49b5-9f7b-e23f8a4901ab.jpg)|![SofleKeyboard-Back](https://user-images.githubusercontent.com/852547/142930239-ff910c34-f262-4165-922e-74000cd7f381.jpg)|[Sofle gerber-pcb.zip](https://github.com/josefadamcik/SofleKeyboard/releases/download/v1.1/gerber-pcb.zip)|109x137 | [Sofle 1.1](https://github.com/josefadamcik/SofleKeyboard/) (RGB/v2 are too large, 112х143/114х144)
 ![chococorne-Front](https://user-images.githubusercontent.com/852547/142930217-4408f373-9fa1-427e-86f3-d87cef86418c.jpg)|![chococorne-Back](https://user-images.githubusercontent.com/852547/142930213-9630ba0f-3614-4e50-8d8f-7a0ca4c1b08d.jpg)|[Chocorne gerber.zip](https://github.com/davidphilipbarr/36keys/raw/master/42Keys/chocorne/gerber.zip) |93x134|[Chocorne](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne)|
 
-(pictures are rendered with https://github.com/gregdavill/kicadScripts)
+(Pictures rendered with https://github.com/gregdavill/kicadScripts)
 
 ### Coupons
 
