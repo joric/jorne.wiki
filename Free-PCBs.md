@@ -17,13 +17,13 @@ Shipping is free also (use HK shipping). You upload gerbers in the very end when
 
 * 2021-11-17 they started rejecting boards with dimensions > 150 mm (fixed the form also, passes only if you set it to 150). Try tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.075 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing - order smaller boards, like Corne.
 
+* You can't order more than 5 pcs, but people almost always get +1 or +2 extra PCBs as a bonus (I got 11 pcs once).
+
 * If you're ordering Corne/Jorne with metallized holes on the slots, they could ask "**The hole is on the slot. Should we make as PTH or NPTH?**". Just write in the order form beforehand: "**I don't need extra metallization on the slots, just cut them through the holes (you may remove metallization from holes on the slots if necessary).**"
 
 * If upload form says "**split different designs into different orders**" or something like that, add an extra file to the zip (e.g. readme.txt) to change the file crc. They don't like manufacturing the same files from the different users.
 
 * There's that thing pops up "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged, customs never charge for the small batches).
-
-* You can't order more than 5 pcs, but people almost always get +1 or +2 extra PCBs as a bonus (I got 11 pcs once).
 
 ### Details
 
