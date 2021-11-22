@@ -4,6 +4,16 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 
 **Up to 100x150mm, 5 pcs allowed (enough for 5 Сorne v2 PCBs). It's totally free, with free shipping. You pay nothing!**
 
+Size shouldn't exceed 0.075 m^2 for 5 pcs сombined (by area) so max square PCB is actually ~122x122 mm, sqrt(0.075/5).
+
+* https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
+
+You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win.
+
+* https://www.allpcb.com/?Mb_InviteId=55853
+
+You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
+
 ### Instructions
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
@@ -25,17 +35,7 @@ Shipping is free also (use HK shipping). Now you can upload your gerbers, submit
 
 * Since 2021-10-10 there's that thing pops up in the end "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged, customs never charge for the small batches).
 
-### Details
-
-Size shouldn't exceed 0.075 m^2 for 5 pcs сombined (by area) so max square PCB is actually ~122x122 mm, sqrt(0.075/5).
-
-* https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for every user).
-
-You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win.
-
-* https://www.allpcb.com/?Mb_InviteId=55853
-
-You may use different emails with the same shipping address (some people got 3 free orders) though I'm not encouraging it.
+### Coupons
 
 Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
 
