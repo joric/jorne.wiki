@@ -47,7 +47,7 @@ URL | HxW (mm) | Comment
 [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) | 93x154 | Jorne-hotswap 2.1 
 [ferris-sweep-compact-gerbers.zip](https://github.com/joric/jorne/releases/download/v2.1/ferris-sweep-compact-gerbers.zip) | 88x108 | [Sweep Compact](https://github.com/davidphilipbarr/Sweep/) aka Ferris
 [fifi-keeb-gerber.zip](https://github.com/raychengy/fifi_split_keeb/releases/download/fifi-v1.0/fifi-keeb-gerber.zip)|98x115| [fifi split keeb](https://github.com/raychengy/fifi_split_keeb) 
-[jorne-si-2.1-wl-gerbers.zip](https://github.com/krikun98/jorne/blob/ea083b2627789526ffc8a03e830dc6fc68c8b58c/gerbers/jorne-si-2.1-wl-gerbers.zip) |93x154| [Jorne wireless space invaders mod](https://github.com/krikun98/jorne/tree/jorne_wl_si)
+[jorne-si-2.1-wl-gerbers.zip](https://github.com/krikun98/jorne/raw/ea083b2627789526ffc8a03e830dc6fc68c8b58c/gerbers/jorne-si-2.1-wl-gerbers.zip) |93x154| [Jorne wireless space invaders mod](https://github.com/krikun98/jorne/tree/jorne_wl_si)
 [jorne-top-plate-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-plated-gerbers.zip)| 93x154| jorne top plate with plated cutouts
 [Sofle gerber-pcb.zip](https://github.com/josefadamcik/SofleKeyboard/releases/download/v1.1/gerber-pcb.zip)|109x137 | [Sofle 1.1](https://github.com/josefadamcik/SofleKeyboard/) (RGB/v2 are too large, 112х143/114х144)
 [Chocorne gerber.zip](https://github.com/davidphilipbarr/36keys/raw/master/42Keys/chocorne/gerber.zip) |93x134|[Chocorne](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne)|
