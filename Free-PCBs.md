@@ -5,7 +5,6 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 **Up to 100x150mm, 5 pcs allowed (enough for 5 Сorne v2 PCBs). It's totally free, with free shipping. You pay nothing!**
 
 ### Instructions
-so
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 * Enter PCB dimensions (up to 100x150), 5 pcs, choose PCB mask color (limited to "Cold white" and "green" only).
