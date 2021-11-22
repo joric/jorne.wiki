@@ -12,7 +12,7 @@ You may register with my referral link, though it's NOT required, you allegedly 
 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
-You may use different emails with the same shipping address (some people get 3+ free orders a month) though I'm not encouraging it.
+You may use different emails with the same shipping address (people get up to 3 free orders) though I'm not encouraging it.
 
 ### Instructions
 Go to this address: https://allpcb.com/online_pcb_quote_new.html
