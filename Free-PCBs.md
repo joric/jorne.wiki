@@ -12,7 +12,7 @@ Size shouldn't exceed 0.075 m^2 for 5 pcs (by area), sqrt(0.075/5) ~122x122 mm, 
 
 * You can't select more than 5 pcs per order, but you almost always get +1 extra PCB as a bonus (I got 11 pcs once).
 
-You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win.
+You may register with my referral link, though it's NOT required, you allegedly get [$30 welcome coupons](https://www.allpcb.com/faq/135.html) so it's a win-win:
 
 * https://www.allpcb.com/?Mb_InviteId=55853
 
