@@ -39,7 +39,7 @@ Shipping is free also (use HK shipping). Now you can upload your gerbers, submit
 
 ### Gerbers
 
-Example Gerbers available for ordering are Jorne 2.1 and Corne 2.1 (V3 PCBs are too large, also no panelization supported).
+Example Gerbers available for ordering, I recommend Corne 2.1 (V3 PCBs are too large, also no panelization supported).
 
 Front | Back | URL | HxW (mm) | Comment
 ---|---|---|---|---
