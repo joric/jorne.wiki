@@ -58,7 +58,7 @@ Front | Back | URL | HxW (mm) | Comment
 
 Front | Back | URL | HxW (mm) | Comment
 ---|---|---|---|---
-![Lily58-Back](https://user-images.githubusercontent.com/852547/143257644-940dc364-e528-42ca-a815-9e8c7bb752fc.jpg)|![Lily58-Front](https://user-images.githubusercontent.com/852547/143257652-9d790003-0446-49d7-b188-38fe5572910c.jpg)|[Lily58-gerbers.zip](https://github.com/joric/jorne/releases/download/v2.1/Lily58-gerbers.zip)|106x142|[Lily58 Github](https://github.com/kata0510/Lily58). NOT checked. Barely fits by area (0.106*0.142=0.015052). May need cutting/arguing. Upd. ALLPCB wanted $27, cancelled.
+![Lily58-Back](https://user-images.githubusercontent.com/852547/143257644-940dc364-e528-42ca-a815-9e8c7bb752fc.jpg)|![Lily58-Front](https://user-images.githubusercontent.com/852547/143257652-9d790003-0446-49d7-b188-38fe5572910c.jpg)|[Lily58-gerbers.zip](https://github.com/joric/jorne/releases/download/v2.1/Lily58-gerbers.zip)|106x142|[Lily58 Github](https://github.com/kata0510/Lily58). Barely fits by area (0.106*0.142=0.015052). May need cutting/arguing. Upd. ALLPCB wanted $27, cancelled.
 ![Lily58_Pro-Back](https://user-images.githubusercontent.com/852547/143298236-9b93a434-6141-4be8-9c48-629cff478132.jpg)|![Lily58_Pro-Front](https://user-images.githubusercontent.com/852547/143298239-9492220e-679e-4437-b080-da542de9ba0a.jpg)|[Lily58_Pro-gerbers.zip](https://github.com/joric/jorne/releases/download/v2.1/Lily58_Pro-gerbers.zip)|106x142|[Lily58 Github](https://github.com/kata0510/Lily58). Same сoncerns as Lily58.
 
 (Rendered with https://github.com/gregdavill/kicadScripts)
