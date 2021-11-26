@@ -153,7 +153,7 @@ People tried to order this: https://github.com/e3w2q/su120-keyboard
 
 Looks like NextPCB asks for additional $89 after checking/approving/charging $1 ("too many gongs and grooves") so be warned.
 
-**Upd.** reportedly NextPCB now makes su120 for $1 so you may try that too, just don't agree to pay $89.
+**Upd.** reportedly NextPCB now makes su120 for $1 (at least it's "Shipped" now) so you may try that too, just don't agree to pay $89.
 
 ### References
 
