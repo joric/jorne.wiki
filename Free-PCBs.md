@@ -147,6 +147,12 @@ https://www.nextpcb.com
 
 ![image](https://user-images.githubusercontent.com/852547/129596915-6ad37d59-4d07-4711-b3f5-3793f8dfc817.png)
 
+People tried to order this: https://github.com/e3w2q/su120-keyboard
+
+![](https://github.com/e3w2q/su120-keyboard-doc/raw/master/mainimage.jpg?raw=true)
+
+Looks like NextPCB asks for additional $89 after checking/approving/charging $1 ("too many gongs and grooves") so be warned.
+
 ### References
 
 * Related issue: https://github.com/joric/jorne/issues/12
