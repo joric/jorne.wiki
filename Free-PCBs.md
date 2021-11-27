@@ -59,10 +59,6 @@ Front | Back | URL | HxW (mm) | Comment
 
 (Rendered with https://github.com/gregdavill/kicadScripts)
 
-You may also check out:
-
-* https://github.com/sadekbaroudi/bgkeeb (Baby Groot Keyboard, reversible 100x100)
-
 ### Coupons
 
 Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
@@ -159,6 +155,10 @@ People tried to order this: https://github.com/e3w2q/su120-keyboard
 Looks like NextPCB asks for additional $89 after checking/approving/charging $1 ("too many gongs and grooves") so be warned.
 
 **Upd.** reportedly NextPCB now makes su120 for $1 (at least it's "Shipped" now) so you may try that too, just don't agree to pay $89.
+
+You may also check out:
+
+* https://github.com/sadekbaroudi/bgkeeb (Baby Groot Keyboard, reversible 100x100)
 
 ### References
 
