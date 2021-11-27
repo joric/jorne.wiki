@@ -59,6 +59,10 @@ Front | Back | URL | HxW (mm) | Comment
 
 (Rendered with https://github.com/gregdavill/kicadScripts)
 
+You may also check out:
+
+* https://github.com/sadekbaroudi/bgkeeb (Baby Groot Keyboard, reversible 100x100)
+
 ### Coupons
 
 Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
