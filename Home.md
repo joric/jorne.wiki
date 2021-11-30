@@ -20,7 +20,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 
 3.0 was added as a courtesy to foostan. It uses 2 different PCBs, 2 types of LEDs and south facing switches. Same firmware.
 
-* I don't really like 3.0, it's usually much more expensive than 2.1 to order. You can try ordering free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs but you can't order free 3.0 PCBs (they are too large to qualify as free ones).
+* I don't really like 3.0, it's usually much more expensive than 2.1 to order. You can try ordering free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs but you can't order free 3.0 PCBs (they are too large).
 * SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two types of LEDs which may be less convenient.
 * Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps on an RGB keyboard is dubious (they block 90% of the light). Side-printed RGB caps work, but they are rare.
 
