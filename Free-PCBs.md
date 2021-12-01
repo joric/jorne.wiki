@@ -150,8 +150,12 @@ https://www.nextpcb.com
 
 Sub-100x100 gerbers allowed (only green mask allowed for the free order):
 
-* https://github.com/e3w2q/su120-keyboard Looks like NextPCB asks for additional $89 after checking/approving/charging $1 ("too many gongs and grooves") so be warned. **Upd.** reportedly NextPCB now makes su120 for $1 (at least it's "Shipped" now) so you may try that too, just don't agree to pay $89.
-* https://github.com/sadekbaroudi/bgkeeb (Baby Groot Keyboard, reversible 100x100, very cool)
+Picture | URL | HxW (mm)
+---|---|---|---
+
+![](https://github.com/e3w2q/su120-keyboard-doc/raw/master/mainimage.jpg?raw=true) | https://github.com/e3w2q/su120-keyboard  | 100x100 | Looks like NextPCB asks for additional $89 after checking/approving/charging $1 ("too many gongs and grooves") so be warned. **Upd.** reportedly NextPCB now makes su120 for $1 (at least it's "Shipped" now) so you may try that too, just don't agree to pay $89.
+![](https://github.com/sadekbaroudi/bgkeeb/blob/master/images/pcbs.jpg?raw=true) | https://github.com/sadekbaroudi/bgkeeb | 100x100 | Baby Groot Keyboard, reversible 100x100, very cool
+
 * https://github.com/reversebias/mitosis
 * Also check out https://www.40percent.club
 
