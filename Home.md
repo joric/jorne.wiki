@@ -55,11 +55,11 @@ TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row o
 
 ![assymetry](https://i.imgur.com/dPgi6EE.jpg)
 
-Solder OLED jumpers from the face side only. Do NOT solder OLED jumpers from the back side, or you will basically solder VCC and GND together.
-
-LEFT side is different from RIGHT side. Left side is flush with the edge, right side is shifted 1 row of pins to the right. Controllers must be installed face down.
+LEFT half is different from RIGHT half. LEFT half is flush with the edge, RIGHT half is shifted 1 row of pins to the right. Controllers must be installed face down.
 
 ![Untitled-1](https://user-images.githubusercontent.com/852547/132728705-a7b38f69-91dd-49a8-845e-de1c2f02d082.JPG)
+
+Solder OLED jumpers from the face side only. Do NOT solder OLED jumpers from the back side, this is the same as solder VCC and GND together.
 
 Remember, desoldering is much harder than soldering, so think twice before you solder something!
 
