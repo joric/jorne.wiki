@@ -42,7 +42,7 @@ Shipping is free also (use HK shipping). Now you can upload your gerbers, submit
 Example Gerbers available for ordering, I recommend Corne 2.1 (V3 PCBs are too large, also no panelization supported).
 
 Front | Back | HxW (mm) | Comment
---|--|:-:|--
+|:-:|:-:|:-:|--
 ![corne-classic-Front](https://user-images.githubusercontent.com/852547/142930220-24bef3de-0678-4603-acfa-f79ecb9074a8.jpg)|![corne-classic-Back](https://user-images.githubusercontent.com/852547/142930219-953150e1-9b6a-4033-b841-06fd9d48b515.jpg) | 93x134 | [corne-classic-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-classic-v2.0.0/corne-classic-gerber.zip) Corne-classic 2.0. 42 keys. **Needs a note about plated slots.**
 ![corne-cherry-Front](https://user-images.githubusercontent.com/852547/142932380-e750f16f-d7ed-425d-8c60-b1e35b674255.jpg)|![corne-cherry-Back](https://user-images.githubusercontent.com/852547/142932374-b51c5004-6d8b-4111-a033-443b6aa9a522.jpg) | 93x134 | [corne-cherry-gerber.zip](https://github.com/foostan/crkbd/releases/download/corne-cherry-v2.1.0/corne-cherry-gerber.zip) Corne-hotswap 2.1. 42 keys. **Needs a note about plated slots.**
 ![jorne-classic-Front](https://user-images.githubusercontent.com/852547/142930237-d975c9bd-2c23-46a7-a116-3b48bd307474.jpg)|![jorne-classic-Back](https://user-images.githubusercontent.com/852547/142930234-2f69cbc3-5fd2-4c70-8823-663bf16dc097.jpg)| 93x154 | [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Jorne-classic 2.1. 44 keys. **>150mm**
