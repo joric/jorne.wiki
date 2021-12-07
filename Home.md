@@ -526,4 +526,3 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
 * https://www.40percent.club/2016/07/diodes.html
 * https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
-* I'm testing github feature (wiki TOC) rolled 2021-08-19, complain here: https://github.com/isaacs/github/issues/504
