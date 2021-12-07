@@ -7,7 +7,7 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
 ## Useful links
 
 * https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
-* https://klava.wiki/hypha/u/flusq/jorne_firmware (Russian)
+* https://klava.wiki/hypha/u/flusq/jorne_firmware Jorne Firmware (Russian)
 
 ## Disclaimer
 
