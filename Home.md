@@ -150,9 +150,6 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
 
-![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
-
-
 ## Build guide
 
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
@@ -301,6 +298,8 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 * [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
+
+![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
 ### GDCTECH
 
