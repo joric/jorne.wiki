@@ -75,13 +75,13 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 Image | Ordered&nbsp;date | Shipped&nbsp;date | Received&nbsp;date | Comments
 --|:-:|:--:|:--:|--
-![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)|2021-07-28|2021-08-02|2021-08-13|Jorne Space Invaders (6 PCBs)
-![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)|2021-08-28|2021-09-02|2021-09-18|Jorne Classic 2.1 (11 PCBs)
+![jorne-wl](https://user-images.githubusercontent.com/852547/145658232-af8a2f47-6f9a-46d4-a752-82f01f983df2.jpg)|2021-07-28|2021-08-02|2021-08-13|Jorne Space Invaders (6 PCBs)
+![jorne-2-1](https://user-images.githubusercontent.com/852547/145658229-2100796c-0da3-48ad-9848-1ba87fa5fa68.jpg)|2021-08-28|2021-09-02|2021-09-18|Jorne Classic 2.1 (11 PCBs)
 -| 2021-10-28 | 2021-10-28 | 2021-10-30 ? | Sofle 1.1
 -| 2021-11-22 | 2021-11-24 | 2021-11-23 ? | Corne Cherry
 -| 2021-11-27 | 2021-12-01 | 2021-11-29 ? | Sweep Half Swept
 
-## Capabilities
+### Capabilities
 
 I'm using standard JLCPCB capabilities: 0.127/0.127 min trace/spacing (I usually just go 0.2/0.2), 0.6 mm vias, 0.3 mm drill.
 
@@ -136,7 +136,7 @@ I am so sorry for inconvenience and we are solving the problem.` So you have a g
 
 ![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
 
-### NextPCB
+## NextPCB
 
 Haven't tried, but they have $0 option for the first order (only for 100x100mm PCBs). Shipping kind of kills it, it's $26 (looks like there's a shipping coupon for the first order also, so it may be $0 overall). Only green mask allowed.
 
@@ -154,6 +154,6 @@ Picture | HxW (mm) | Comment
 * https://github.com/reversebias/mitosis
 * Also check out https://www.40percent.club
 
-### References
+## References
 
 * Related issue: https://github.com/joric/jorne/issues/12
