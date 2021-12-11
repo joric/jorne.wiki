@@ -48,34 +48,31 @@ Updated 2021-07-30, I recommend librecad to edit DXF now (inkscape messes up arc
 
 Aliexpres Saver shipping is combined with Standard shipping now, so use it where possible.
 
-### Required (controllers/diodes)
+Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instructions | Need | Aliexpress | Version
+--|--|:-:|:-:|:-
+![Pro Micro](https://ae01.alicdn.com/kf/H6a44f31e315d491884e76b8e781cf810E/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)|Pro Micros, 33x18mm black ones are better, stronger USB connector | 2 | [$3.20](https://www.aliexpress.com/item/32849563958.html) | *
+![LL4148](https://ae01.alicdn.com/kf/HTB1HYiSIuGSBuNjSspbq6AiipXaY/100PCS-LL4148-LL-34-1N4148-IN4148-smd-High-speed-switching-diodes.jpg_Q90.jpg_.webp)|LL4148 diodes, 100 pcs|44|[$0.97/100](https://www.aliexpress.com/item/32346066945.html)| *
+![1N5819 SOD-123](https://ae01.alicdn.com/kf/H123c319600024bce842f40f5857b6fb5W/100pcs-SMD-diode-0805-SOD-123-1N5819-1N4007-1N4148-SOD123-SOD-323-1206-1N4148WS-1N5819WS-B5819WS.jpg_Q90.jpg_.webp)|1N5819 SOD-123 diodes, 100 pcs|44|[$0.99/100](https://www.aliexpress.com/item/32849879904.html) | Optional
+![OLED](https://ae01.alicdn.com/kf/H2072a0f30d894c9491adf17a51592eb0z/0-91-inch-OLED-module-0-91-white-Blue-OLED-128X32-OLED-LCD-LED-SSD1306-Display.jpg)|White OLED screens, 128x32|2|[$1.57](https://www.aliexpress.com/item/32798439084.html)|Optional
+![TRRS](https://ae01.alicdn.com/kf/HTB1gGGbpYsTMeJjy1zcq6xAgXXa4/20PCS-DIP-PJ320A-3-5MM-Headphone-Audio-Socket-PJ-320A-PJ320-PJ-320-4-pins-Audio.jpg)|TRRS sockets, PJ320A|2|[$1.32/20](https://www.aliexpress.com/item/32368285821.html)|*
+![Buttons](https://ae01.alicdn.com/kf/H2b369d1911694d7d9019adbb523c49512/30pcs-2-Pin-DIP-Light-Touch-Keys-Keyboard-3-6-4-3-Panel-PCB-Momentary-Tactile.jpg)|DIP 3x6x4.3mm tactile button|2|[$0.74/30](https://www.aliexpress.com/item/4000209910403.html)|*
+![TRRS Cable](https://ae01.alicdn.com/kf/H4e94bcddf6534a07b20ea0ee07bbac52Q/3-5mm-TRRS-4-Pole-90-Male-Angled-to-3-5mm-Angled-3-Ring-Male-Jack.jpg)|TRRS Cable, Angled, 30 cm (any TRS audio cable is ok). Also, [15 cm](https://www.aliexpress.com/item/32887579795.html) (little bit too short).|1|[$0.69](https://www.aliexpress.com/item/4000104350398.html)|*
+![Headers](https://ae01.alicdn.com/kf/HTB1fBQzJ3aTBuNjSszfq6xgfpXaq/5Pcs-2-54mm-Female-Header-PH3-5-5-5-7-7-1-8-5mm-Straight-1X40P.jpg)|3.5mm pin headers to hotswap OLEDs and Pro Micros. Also [$4.99/10](https://www.aliexpress.com/item/32888288845.html).|2|[$2.99/5](https://www.aliexpress.com/item/32899635835.html)|Optional
+![Kailh](https://ae01.alicdn.com/kf/HTB1a_ycXzfguuRjSspaq6yXVXXa6/Kailh-hot-swapping-pcb-sockets-for-mx-cherry-gateron-outemu-kailh-switches-for-xd75-series-smd.jpg)|Kailh hotswap sockets for the hotswap version|44|[$0.10](https://www.aliexpress.com/item/32903471019.html)|Optional
+![Bumpons](https://ae01.alicdn.com/kf/HTB1UIuhKh1YBuNjy1zcq6zNcXXaq/100pcs-set-Silicone-Pad-Self-Adhesive-Feet-Bumpers-Clear-Semicircle-Bumpers-Door-Cabinet-Drawers-Buffer-Pads.jpg)|Black 3m bumpons for legs (height 3mm), also [clear ones](https://www.aliexpress.com/item/32680543746.html)|10|[$1.32/100](https://www.aliexpress.com/item/32912066603.html)|*
+![M2 screws](https://ae01.alicdn.com/kf/Hcd5637fcff534d46b13c73a3e9c22ba5V/DIN912-M1-6-M12-Black-High-strength-12-9-Level-Alloy-Steel-Screw-Hexagon-Socket-Head.jpg)|M2 cap head hexagon screws, 6mm (they fit all)|28|[$1.70/50](https://www.aliexpress.com/item/32970872802.html)|*
+![M2 standoffs](https://ae01.alicdn.com/kf/Hf0043e96aee648e5af3d0bcb4acab6feV/M2-Copper-Standoff-Screw-Spacer-Circular-Double-pass-Pillars-Security-Surveillance-Cameras-Spacing-Screws-B037.jpg)|M2 Standoffs, 8mm for 1.5mm plate (or 6mm for 3mm plate) - 10 pcs, 10mm for OLED - 4 pcs|14|[$1.24/20](https://www.aliexpress.com/item/32597776358.html)|*
+![SK6812MINI](https://ae01.alicdn.com/kf/Hcee67eecb1884fd6a5e7ff2d678b2021W/Individually-Addressable-SK6812-Mini-3535-5050-SMD-RGB-LED-Chip-Digital-Pixels-White-Black-as-WS2812B.jpg)|SK6812MINI LEDs. Jorne V2.1 only. Note reversible (2.1) PCBs are much cheaper than 2 different PCBs for V3.|56|[$9.54/100](https://www.aliexpress.com/item/32623583544.html)|2.1
+![SK6812MINI-E](https://ae01.alicdn.com/kf/H7a426c87dc9b4e9da844fc91a134d044I/50-2000PCS-SK6812-MINI-E-RGB-similar-with-WS2812B-SK6812-3228-SMD-Pixel-LED-Chip-Individually.jpg)|SK6812MINI-E LEds. Jorne v3 only. Per-key LEDs only (need 44).|44|[$7.68/50](https://www.aliexpress.com/item/4000475685852.html)|3.0
+![WS2818B](https://ae01.alicdn.com/kf/Hb7781479fdec4235a1a2237115ac13a2l/Individually-Addressable-SK6812-Mini-3535-5050-SMD-RGB-LED-Chip-Digital-Pixels-White-Black-as-WS2812B.jpg)|WS2818B 5050 LEds. Jorne v3 ambient only (need 12).|12|[$4.69/50](https://www.aliexpress.com/item/32623583544.html)|3.0
 
-* [Pro Micros](https://www.aliexpress.com/item/32849563958.html) (33x18mm, black ones are better, stronger USB connector) $3.20 (need 2)
-* [LL4148](https://www.aliexpress.com/item/32346066945.html) or [1N5819 SOD-123](https://www.aliexpress.com/item/32849879904.html) diodes (100 pcs, need 44), all diode types are fine, more [here](https://www.40percent.club/2016/07/diodes.html)
-* [White OLED screens, 128x32](https://www.aliexpress.com/item/32798439084.html), $1.57 (need 2)
-* [TRRS sockets, PJ320A](https://www.aliexpress.com/item/32368285821.html), $1.32 (20 pcs, need 2)
-* [DIP 3x6x4.3mm tactile button](https://www.aliexpress.com/item/4000209910403.html), $0.74 (30 pcs, need 2)
-* [TRRS cable](https://www.aliexpress.com/item/32887579795.html) ($1.59, 15 cm) or [another TRRS cable](https://www.aliexpress.com/item/4000104350398.html) ($0.58, 30 cm) or any 3-pin TRS audio cable
+#### Optional Case and Tenting Screws
 
-### Optional (sockets, etc)
+* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
+* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
+* [M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
+* [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
-* [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) (5 pcs) to hotswap OLEDs and Pro Micros. Also [10 pcs lot](https://www.aliexpress.com/item/32888288845.html) (cheaper).
-* [Kailh hotswap sockets](https://www.aliexpress.com/item/32903471019.html) for the hotswap version ($0.10 a pcs, need 44), [another ones](https://www.aliexpress.com/item/4000256333615.html) (cheaper)
-* [Black 3m bumpons](https://www.aliexpress.com/item/32912066603.html) for legs, also [clear ones](https://www.aliexpress.com/item/32680543746.html) (3mm height), use Saver for combined shipping
-
-Read more about Pro Micro socketing in the [Sockets](https://github.com/joric/nrfmicro/wiki/Sockets) article (nRFMicro wiki).
-
-### Optional (standoffs/screws)
-
-Most of screws and standoffs here are from the same seller (Nainine), use Aliexpres Saver Shipping everywhere.
-
-* [M2 cap head screws](https://www.aliexpress.com/item/32970872802.html) (6mm 28 pcs, they are pretty universal)
-* [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (8mm for 1.5mm plate or 6mm for 3mm plate - 10 pcs, 10mm for OLED - 4 pcs)
-* [M5 screws](https://www.aliexpress.com/item/32970872802.html) for tilting/tenting case (need 30mm and 16mm), [m5 nuts](https://www.aliexpress.com/item/4000076297379.html), same seller
-* [(Optional) M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
-* [(Optional) Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
-* [(Optional) M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
-* [(Optional) M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
 Notes
 
