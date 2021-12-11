@@ -44,10 +44,6 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 
 Updated 2021-07-30, I recommend librecad to edit DXF now (inkscape messes up arcs).
 
-## Archive
-
-Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
-
 ## Build guide
 
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
@@ -515,6 +511,10 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 [![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
 
 [![](http://img.youtube.com/vi/sW6M2Bu6Anc/hqdefault.jpg)](https://youtu.be/sW6M2Bu6Anc)
+
+## Archive
+
+Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
 
 ## References
 
