@@ -6,8 +6,17 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
 
 **New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
+### Hardware
+
+* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
 * https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
+
+### Firmware
+
 * https://klava.wiki/hypha/u/flusq/jorne_firmware Jorne Firmware (Russian)
+* https://github.com/joric/qmk/wiki/jorne (wired, uses Pro Micro)
+* https://github.com/joric/qmk/wiki/jorne_ble (wireless QMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
+* https://github.com/joric/zmk/releases (wireless ZMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
 
 ## Disclaimer
 
@@ -28,21 +37,6 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 * I don't really like 3.0, it's usually much more expensive than 2.1 to order. You can try ordering free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs but you can't order free 3.0 PCBs (they are too large).
 * SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two types of LEDs which may be less convenient.
 * Most RGB caps have legends in the top half so they don't work well with south facing switches. Opaque caps on an RGB keyboard block 90% of the light. Side-printed RGB caps (legends in the bottom half) work, but they are rare.
-
-## Firmware
-
-Precompiled binaries, RGB shortcuts and key placement are in the QMK firmware wiki:
-* https://github.com/joric/qmk/wiki/jorne (wired, uses Pro Micro)
-* https://github.com/joric/qmk/wiki/jorne_ble (wireless QMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
-* https://github.com/joric/zmk/releases (wireless ZMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
-
-## Hardware
-
-All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the hardware repository:
-
-* https://github.com/joric/jorne
-
-Updated 2021-07-30, I recommend librecad to edit DXF now (inkscape messes up arcs).
 
 ## Bill of Materials
 
