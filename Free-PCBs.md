@@ -73,15 +73,11 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 ### My orders
 
-* 2021-08-13 Got 1st order (Jorne Space Invaders), ordered 28 Jul 2021, shipped Aug 2 (16 days), 6 PCBs:
-
-![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)
-
-* 2021-09-18 Got 2nd order (Jorne Classic 2.1), ordered 28 Aug 2011, shipped 2 Sep (21 days), 11 PCBs (jackpot!)
-
-![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)
-
-* Sofle 1.1 Order Time: 2021-10-28 / Ship Time: 2021-11-01 / In transit
+Image | Ordered | Shipped | Received | Comments
+--|--|--|--|--
+![image](https://user-images.githubusercontent.com/852547/129338045-ec4c1da4-13de-454f-a004-93a6ddad848d.png)|2021-07-28|2021-08-02|2021-08-13|Jorne Space Invaders (6 PCBs)
+![image](https://user-images.githubusercontent.com/852547/133884936-f9e6d154-2845-46ee-b48d-e7ddc1a2f50f.png)|2021-08-28|2021-09-02|2021-09-18|Jorne Classic 2.1 (11 PCBs)
+-|2021-10-28|2021-10-28|-|Sofle 1.1
 
 ## Capabilities
 
