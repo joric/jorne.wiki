@@ -37,31 +37,13 @@ Shipping is free also (use HK shipping). Now you can upload your gerbers, submit
 
 * Since 2021-10-10 there's that thing pops up in the end "_According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order_". Just accept it (you won't be charged, customs never charge for the small batches).
 
-### Screenshots
-
-#### FR4
+### FR4
 
 FR4 works up to 100x150 (or 150x100, up to 0.015 m^2) 5 pcs (it's specified that you can't order more than 5 pcs).
 
 Only "Cold White" and "Green" masks are available for ordering for free.
 
 ![image](https://user-images.githubusercontent.com/852547/128598234-e77b59f0-ceb6-45ab-b582-61e06577c06d.png)
-
-#### Aluminum
-
-Aluminum is apparently limited to 100x100 mm by size (not by area), see https://allpcb.com/aluminum-pcb.html
-
-![aluminum-banner](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
-
-It's single sided with a dielectric layer, copper and a mask, it doesn't support isolated through-hole pads, so SMD only.
-
-![aluminum](https://user-images.githubusercontent.com/852547/145657874-e5640646-b447-4158-b02c-ebf068a0c33d.jpg)
-
-
-Upd. I got an answer from ALLPCB support about free Aluminum: `This  is a problem with our system that  it's not free for 100*150.
-I am so sorry for inconvenience and we are solving the problem.` So you have a good chance of getting 100x150 aluminum for free if you ask support.
-
-![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
 
 ### Gerbers
 
@@ -136,7 +118,21 @@ Example 1|Example 2
 --|--
 ![cutouts1](https://user-images.githubusercontent.com/852547/145657878-82f992eb-e5ea-4a08-8a42-1d6ceb401421.jpg)|![cutouts2](https://user-images.githubusercontent.com/852547/145657879-4d414914-6949-4516-ac32-1502fb86b9cc.jpg)
 
+### Aluminum PCBs
 
+Aluminum is apparently limited to 100x100 mm by size (not by area), see https://allpcb.com/aluminum-pcb.html
+
+![aluminum-banner](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
+
+It's single sided with a dielectric layer, copper and a mask, it doesn't support isolated through-hole pads, so SMD only.
+
+![aluminum](https://user-images.githubusercontent.com/852547/145657874-e5640646-b447-4158-b02c-ebf068a0c33d.jpg)
+
+
+Upd. I got an answer from ALLPCB support about free Aluminum: `This  is a problem with our system that  it's not free for 100*150.
+I am so sorry for inconvenience and we are solving the problem.` So you have a good chance of getting 100x150 aluminum for free if you ask support.
+
+![image](https://user-images.githubusercontent.com/852547/128598150-7b112ea3-a60e-4fa1-bc2b-369e696603de.png)
 
 ## NextPCB
 
