@@ -34,7 +34,7 @@ Shipping is free also (use HK shipping). Now you can upload your gerbers, submit
 
 * If upload form says "**Upload failed. Please do not split same PCB design into two orders**", add an extra file to the zip (e.g. readme.txt) to change the file crc. They don't like manufacturing the same files from the different users.
 
-* Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also). Try submitting as 150 and tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.015 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing, order smaller boards like Corne.
+* Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also). Try submitting as 100x150 and start arguing, write in the description that you won't pay because your boards fit the area limitation of 0.015 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing, order smaller boards like Corne.
 
 * If you're ordering Corne/Jorne with plated holes on the slots, they could ask "**The hole is on the slot. Should we make as PTH or NPTH?**". Just add a note that you don't need plated slots: "_I don't need extra metallization on the slots, just cut them through the holes (you may remove metallization from holes on the slots if necessary)._"
 
