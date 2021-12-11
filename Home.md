@@ -1,13 +1,8 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 keys instead of 42).
-
-## Useful links
-
 **New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
-* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
-* https://klava.wiki/hypha/u/flusq/jorne_firmware Jorne Firmware (Russian)
+Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 keys instead of 42).
 
 ## Disclaimer
 
@@ -28,6 +23,11 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 * I don't really like 3.0, it's usually much more expensive than 2.1 to order. You can try ordering free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs but you can't order free 3.0 PCBs (they are too large).
 * SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two types of LEDs which may be less convenient.
 * Most RGB caps have legends in the top half so they don't work well with south facing switches. Opaque caps on an RGB keyboard block 90% of the light. Side-printed RGB caps (legends in the bottom half) work, but they are rare.
+
+## Useful links
+
+* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
+* https://klava.wiki/hypha/u/flusq/jorne_firmware Jorne Firmware (Russian)
 
 ## Firmware
 
