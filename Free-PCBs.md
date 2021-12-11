@@ -87,17 +87,15 @@ I'm using standard JLCPCB capabilities: 0.127/0.127 min trace/spacing (I usually
 
 It's been confirmed you can even order plates with full metallization for free, see someone's custom plate from ALLPCB:
 
-![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)
-
 **Upd.** I've added plated cutouts version, haven't tried yet. Used [jiran](https://github.com/Ladniy/jiran) plate for example.
 
 * [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip) (93x154mm) jorne top plate with plated cutouts
 
-![image](https://user-images.githubusercontent.com/852547/131261408-cc016d81-e390-4fb2-b115-5e0637a2d28d.png)
-
 * 2021-10-26 Be careful what you wish for! (You better add a note that you need those squares removed).
 
-![photo_2021-10-26_22-13-57](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
+Metallization | Plated Cutouts | Cutouts Fail
+--|--|--
+![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)|![plated cutouts](https://user-images.githubusercontent.com/852547/131261408-cc016d81-e390-4fb2-b115-5e0637a2d28d.png)|![cutouts fail](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
 
 ### Issues
 
