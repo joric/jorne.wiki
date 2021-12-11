@@ -66,7 +66,7 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 ![SK6812MINI-E](https://ae01.alicdn.com/kf/H7a426c87dc9b4e9da844fc91a134d044I/50-2000PCS-SK6812-MINI-E-RGB-similar-with-WS2812B-SK6812-3228-SMD-Pixel-LED-Chip-Individually.jpg)|SK6812MINI-E LEds. Jorne v3 only. Per-key LEDs only (need 44).|44|[$7.68/50](https://www.aliexpress.com/item/4000475685852.html)|3.0
 ![WS2818B](https://ae01.alicdn.com/kf/Hb7781479fdec4235a1a2237115ac13a2l/Individually-Addressable-SK6812-Mini-3535-5050-SMD-RGB-LED-Chip-Digital-Pixels-White-Black-as-WS2812B.jpg)|WS2818B 5050 LEds. Jorne v3 ambient only (need 12).|12|[$4.69/50](https://www.aliexpress.com/item/32623583544.html)|3.0
 
-#### Optional Case and Tenting Screws
+### Optional Case and Tenting Screws
 
 * [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
