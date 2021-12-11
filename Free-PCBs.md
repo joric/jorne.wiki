@@ -37,7 +37,7 @@ Shipping is free also (use HK shipping). Now you can upload your gerbers, submit
 
 * Since 2021-10-10 there's that thing pops up in the end "_According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order_". Just accept it (you won't be charged, customs never charge for the small batches).
 
-### FR4
+### FR4 PCBs
 
 FR4 works up to 100x150 (or 150x100, up to 0.015 m^2) 5 pcs (it's specified that you can't order more than 5 pcs).
 
