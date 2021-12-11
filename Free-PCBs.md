@@ -90,7 +90,6 @@ It's been confirmed you can even order plates with full metallization for free, 
 **Upd.** I've added plated cutouts version, haven't tried yet. Used [jiran](https://github.com/Ladniy/jiran) plate for example.
 
 * [jorne-top-plate-breakoff-plated-gerbers.zip](https://github.com/joric/jorne/raw/jorne/gerbers/jorne-top-plate-breakoff-plated-gerbers.zip) (93x154mm) jorne top plate with plated cutouts
-
 * 2021-10-26 Be careful what you wish for! (You better add a note that you need those squares removed).
 
 Plated Cutouts | Success | Fail
@@ -104,7 +103,7 @@ Plated Cutouts | Success | Fail
 
 The reason they ask for extra metallization is this, they need to cut over the foil of the PTH (Plated) hole and it needs to change the milling cutter and it's expensive so it's cheaper to make those holes NPTH (Non-Plated).
 
-* They sometimes allow cutting over PTH but I guess it depends on reviewer. Custom board below were made with no charge.
+* They sometimes allow cutting over PTH but I guess it depends on reviewer. Boards below made with no charge.
 * Also free PCB from another user, didn't even ask for anything. I guess it varies from person to person.
 
 Example 1|Example 2
