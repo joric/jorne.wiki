@@ -44,28 +44,6 @@ All the latest gerbers (Kicad) and drawings (Inkscape-made dxf's) are in the har
 
 Updated 2021-07-30, I recommend librecad to edit DXF now (inkscape messes up arcs).
 
-## Build guide
-
-See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
-
-* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
-* https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
-* https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
-
-TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
-
-![assymetry](https://i.imgur.com/dPgi6EE.jpg)
-
-Solder OLED jumpers from the face side only. Do NOT solder OLED jumpers from the back side, this is the same as soldering VCC and GND together.
-
-LEFT half is different from RIGHT half. LEFT half is flush with the edge, RIGHT half is shifted 1 row of pins to the right. Controllers must be installed face down.
-
-![Untitled-1](https://user-images.githubusercontent.com/852547/132728705-a7b38f69-91dd-49a8-845e-de1c2f02d082.JPG)
-
-Remember, desoldering is much harder than soldering, so think twice before you solder something!
-
-[![](https://preview.redd.it/l7c9dtzs75d61.jpg?width=640&auto=webp&s=e185f484b3ce8a530482d02943e4e5d9b2ee0375)](https://www.reddit.com/r/MechanicalKeyboards/comments/l3jy5m/recent_experience/)
-
 ## Bill of Materials
 
 Aliexpres Saver shipping is combined with Standard shipping now, so use it where possible.
@@ -173,6 +151,31 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
+
+
+## Build guide
+
+See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
+
+* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
+* https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
+* https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
+
+TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
+
+![assymetry](https://i.imgur.com/dPgi6EE.jpg)
+
+Solder OLED jumpers from the face side only. Do NOT solder OLED jumpers from the back side, this is the same as soldering VCC and GND together.
+
+LEFT half is different from RIGHT half. LEFT half is flush with the edge, RIGHT half is shifted 1 row of pins to the right. Controllers must be installed face down.
+
+![Untitled-1](https://user-images.githubusercontent.com/852547/132728705-a7b38f69-91dd-49a8-845e-de1c2f02d082.JPG)
+
+Remember, desoldering is much harder than soldering, so think twice before you solder something!
+
+[![](https://preview.redd.it/l7c9dtzs75d61.jpg?width=640&auto=webp&s=e185f484b3ce8a530482d02943e4e5d9b2ee0375)](https://www.reddit.com/r/MechanicalKeyboards/comments/l3jy5m/recent_experience/)
+
+
 
 ## PCB/Case Manufacturers
 
