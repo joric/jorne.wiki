@@ -15,7 +15,6 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
 
 * https://klava.wiki/hypha/u/flusq/jorne_firmware Jorne Firmware (Russian)
 * https://github.com/joric/qmk/wiki/jorne (wired, uses Pro Micro)
-* https://github.com/joric/qmk/wiki/jorne_ble (wireless QMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
 * https://github.com/joric/zmk/releases (wireless ZMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
 
 ## Disclaimer
