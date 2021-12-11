@@ -30,13 +30,13 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 
 Shipping is free also (use HK shipping). Now you can upload your gerbers, submit the order and wait for the approval.
 
-* If upload form says "_Upload failed. Please do not split same PCB design into two orders_", add an extra file to the zip (e.g. readme.txt) to change the file crc. They don't like manufacturing the same files from the different users.
+* If upload form says "**Upload failed. Please do not split same PCB design into two orders**", add an extra file to the zip (e.g. readme.txt) to change the file crc. They don't like manufacturing the same files from the different users.
 
 * Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also). Try submitting as 150 and tiring them out, write in the description that you won't pay because your boards fit the area limitation of 0.015 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing, order smaller boards like Corne.
 
-* If you're ordering Corne/Jorne with plated holes on the slots, they could ask "_The hole is on the slot. Should we make as PTH or NPTH?_". Just add a note that you don't need plated slots: "**I don't need extra metallization on the slots, just cut them through the holes (you may remove metallization from holes on the slots if necessary).**"
+* If you're ordering Corne/Jorne with plated holes on the slots, they could ask "**The hole is on the slot. Should we make as PTH or NPTH?**". Just add a note that you don't need plated slots: "_I don't need extra metallization on the slots, just cut them through the holes (you may remove metallization from holes on the slots if necessary)._"
 
-* Since 2021-10-10 there's that thing pops up in the end "_According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order_". Just accept it (you won't be charged, customs never charge for the small batches).
+* Since 2021-10-10 there's that thing pops up in the end "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged, customs never charge for the small batches).
 
 FR4 works up to 100x150 (or 150x100, up to 0.015 m^2) 5 pcs (it's specified that you can't order more than 5 pcs).
 
