@@ -74,7 +74,7 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 * [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
 
-Notes
+### Notes
 
 * It's implied that countersink screws are the same length as non-countersink screws.
 * Large M5 tilting/tenting screws are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
@@ -93,8 +93,7 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 * **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
-
-### Optional (RGB LEDs)
+### RGB LEDs
 
 You need different LEDs for different versions (you have to solder ambient LEDs first, they use the same strip):
 
