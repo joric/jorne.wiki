@@ -95,7 +95,7 @@ It's been confirmed you can even order plates with full metallization for free, 
 
 Metallization | Plated Cutouts | Cutouts Fail
 --|--|--
-![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)|![plated cutouts](https://user-images.githubusercontent.com/852547/131261408-cc016d81-e390-4fb2-b115-5e0637a2d28d.png)|![cutouts fail](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
+![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)|![plated](https://user-images.githubusercontent.com/852547/145657880-f5296ef6-9426-4dbe-96e5-140c0b1dbf18.jpg)|![cutouts fail](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
 
 ### Issues
 
@@ -109,7 +109,7 @@ The reason they ask for extra metallization is this, they need to cut over the f
 
 Example 1|Example 2
 --|--
-![image](https://user-images.githubusercontent.com/852547/128079512-f7814022-013b-41a2-b0b9-5c96b6af7640.png)|![image](https://user-images.githubusercontent.com/852547/128636675-cc692357-9586-4897-8681-dd14cfa0fd21.png)
+![cutouts1](https://user-images.githubusercontent.com/852547/145657878-82f992eb-e5ea-4a08-8a42-1d6ceb401421.jpg)|![cutouts2](https://user-images.githubusercontent.com/852547/145657879-4d414914-6949-4516-ac32-1502fb86b9cc.jpg)
 
 ### Screenshots
 
@@ -125,11 +125,12 @@ Only "Cold White" and "Green" masks are available for ordering for free.
 
 Aluminum is apparently limited to 100x100 mm by size (not by area), see https://allpcb.com/aluminum-pcb.html
 
-![image](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
+![aluminum-banner](https://user-images.githubusercontent.com/852547/128598538-46129618-9996-43d7-b872-cd69901beed5.png)
 
 It's single sided with a dielectric layer, copper and a mask, it doesn't support isolated through-hole pads, so SMD only.
 
-![image](https://user-images.githubusercontent.com/852547/128693415-83888311-707b-49e3-9461-d3f3fa716afb.png)
+![aluminum](https://user-images.githubusercontent.com/852547/145657874-e5640646-b447-4158-b02c-ebf068a0c33d.jpg)
+
 
 Upd. I got an answer from ALLPCB support about free Aluminum: `This  is a problem with our system that  it's not free for 100*150.
 I am so sorry for inconvenience and we are solving the problem.` So you have a good chance of getting 100x150 aluminum for free if you ask support.
