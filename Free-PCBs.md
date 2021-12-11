@@ -93,9 +93,9 @@ It's been confirmed you can even order plates with full metallization for free, 
 
 * 2021-10-26 Be careful what you wish for! (You better add a note that you need those squares removed).
 
-Metallization | Plated Cutouts | Cutouts Fail
+Plated Cutouts | Success | Fail
 --|--|--
-![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)|![plated](https://user-images.githubusercontent.com/852547/145657880-f5296ef6-9426-4dbe-96e5-140c0b1dbf18.jpg)|![cutouts fail](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
+![plated](https://user-images.githubusercontent.com/852547/145657880-f5296ef6-9426-4dbe-96e5-140c0b1dbf18.jpg)|![metallization](https://user-images.githubusercontent.com/852547/136654172-be80fd60-9c6d-4952-af88-fd77f99e473f.jpg)|![cutouts fail](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
 
 ### Issues
 
