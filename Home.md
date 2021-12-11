@@ -12,18 +12,6 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
-## TL;DR
-
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
-
-## 2.1 vs 3.0
-
-3.0 was added as a courtesy to foostan. It uses 2 different PCBs, 2 types of LEDs and south facing switches. Same firmware.
-
-* I don't really like 3.0, it's usually much more expensive than 2.1 to order. You can try ordering free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs but you can't order free 3.0 PCBs (they are too large).
-* SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two types of LEDs which may be less convenient.
-* Most RGB caps have legends in the top half so they don't work well with south facing switches. Opaque caps on an RGB keyboard block 90% of the light. Side-printed RGB caps (legends in the bottom half) work, but they are rare.
-
 ## Links
 
 ### Hardware
@@ -36,6 +24,17 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 * https://github.com/joric/qmk/wiki/jorne (wired, uses Pro Micro)
 * https://github.com/joric/zmk/releases (wireless ZMK, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
 
+## TL;DR
+
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
+
+## 2.1 vs 3.0
+
+3.0 was added as a courtesy to foostan. It uses 2 different PCBs, 2 types of LEDs and south facing switches. Same firmware.
+
+* I don't really like 3.0, it's usually much more expensive than 2.1 to order. You can try ordering free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs but you can't order free 3.0 PCBs (they are too large).
+* SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two types of LEDs which may be less convenient.
+* Most RGB caps have legends in the top half so they don't work well with south facing switches. Opaque caps on an RGB keyboard block 90% of the light. Side-printed RGB caps (legends in the bottom half) work, but they are rare.
 
 ## Bill of Materials
 
