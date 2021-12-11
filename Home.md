@@ -2,9 +2,9 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts as on [Jian](https://github.com/KGOH/Jian-Info) (44 keys instead of 42).
 
-**New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
-
 ## Useful links
+
+**New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
 * https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
 * https://klava.wiki/hypha/u/flusq/jorne_firmware Jorne Firmware (Russian)
