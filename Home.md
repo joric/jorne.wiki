@@ -8,8 +8,8 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
 
 ### Hardware
 
-* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
 * https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
+* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
 
 ### Firmware
 
