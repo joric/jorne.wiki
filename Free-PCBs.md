@@ -31,7 +31,7 @@ Go to this address: https://allpcb.com/online_pcb_quote_new.html
 Shipping is free also (use HK shipping). Now you can upload your gerbers, submit the order and wait for the approval.
 
 * If upload form says "**Upload failed. Please do not split same PCB design into two orders**", add an extra file to the zip (e.g. readme.txt) to change the file crc. They require a few days for the same file to be submitted by the different users.
-* Since 2021-10-10 there's that thing pops up in the end "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged, customs never charge for the small batches).
+* Since 2021-10-10 there's a popup in the end "**According to tariff regulations, Free Prototype orders also require the recipient to pay customs clearance fees of about $25. Please confirm that you can accept the order**". Just accept it (you won't be charged, customs never charge for the small batches).
 * Since 2021-11-17 they started rejecting boards >150 mm (fixed the form also). Try submitting as 100x150 and start arguing, write in the description that you won't pay because your boards fit the area limitation of 0.015 m^2. They could eventially give up, depending of the reviewer. If you don't feel like arguing, order smaller boards like Corne.
 * If you're ordering Corne/Jorne with plated holes on the slots, they could ask "**The hole is on the slot. Should we make as PTH or NPTH?**". Just add a note that you don't need plated slots: "_I don't need extra metallization on the slots, just cut them through the holes (you may remove metallization from holes on the slots if necessary)._"
 
