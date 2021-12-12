@@ -8,7 +8,7 @@ Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra
 
 ### Firmware
 
-* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK, with VIA support (in progress)
+* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK, with VIA support
 * https://github.com/joric/qmk/wiki/jorne wiki article about wired Jorne firmware, uses Pro Micro
 * https://github.com/joric/qmk/wiki/jorne_ble wiki article about wireless Jorne firmare, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
 
