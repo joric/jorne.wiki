@@ -23,8 +23,6 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 [![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
-* http://xahlee.info/kbd/corne_jorne_keyboard.html
-
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 ## TL;DR
