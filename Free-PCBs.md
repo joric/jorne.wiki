@@ -111,6 +111,8 @@ Plated Cutouts | Success | Fail
 
 The reason they ask for extra metallization is this, they need to cut over the foil of the PTH (Plated) hole and it needs to change the milling cutter and it's expensive so it's cheaper to make those holes NPTH (Non-Plated).
 
+Just tell them "I don't need extra metallization on the slots, just cut them through the holes (you may remove metallization from holes on the slots if necessary)."
+
 * They sometimes allow cutting over PTH but I guess it depends on reviewer. Boards below made with no charge.
 * Also free PCB from another user, didn't even ask for anything. I guess it varies from person to person.
 
