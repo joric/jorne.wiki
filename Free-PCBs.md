@@ -1,4 +1,4 @@
-This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acrylic.
+This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acrylic cutting services.
 
 ## ALLPCB
 
