@@ -105,6 +105,10 @@ Plated Cutouts | Success | Fail
 * "Upload failed, please do not split same PCB design into two orders" - try to repack gerber files or rename them.
 * "The hole is on the slot. Should we make as PTH or NPTH?", say "you may remove metallization from holes on the slots".
 
+![photo_2021-12-14_01-32-59](https://user-images.githubusercontent.com/852547/145885609-9c43b91b-ef13-4706-a097-cbeee0a42b0c.jpg)
+
+![photo_2021-12-14_01-33-22](https://user-images.githubusercontent.com/852547/145885612-dd55c723-8bbb-4493-932d-1c7a227b4b3a.jpg)
+
 The reason they ask for extra metallization is this, they need to cut over the foil of the PTH (Plated) hole and it needs to change the milling cutter and it's expensive so it's cheaper to make those holes NPTH (Non-Plated).
 
 * They sometimes allow cutting over PTH but I guess it depends on reviewer. Boards below made with no charge.
