@@ -78,7 +78,7 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 ### My orders
 
 Image | Ordered&nbsp;date | Shipped&nbsp;date | Received&nbsp;date | Comments&nbsp;and&nbsp;ordering&nbsp;details
---|:-:|:--:|:--:|--
+:-:|:-:|:--:|:--:|--
 ![jorne-wl](https://user-images.githubusercontent.com/852547/145658232-af8a2f47-6f9a-46d4-a752-82f01f983df2.jpg)|2021-07-28|2021-08-02|2021-08-13|Jorne Space Invaders (6 PCBs)
 ![jorne-2-1](https://user-images.githubusercontent.com/852547/145658229-2100796c-0da3-48ad-9848-1ba87fa5fa68.jpg)|2021-08-28|2021-09-02|2021-09-18|Jorne Classic 2.1 (11 PCBs)
 ![sofle-1 1](https://user-images.githubusercontent.com/852547/145668338-524cc114-e9b9-450b-8991-311a57451bb9.jpg)| 2021-10-28 | 2021-11-01 | 2021-12-11 | Sofle 1.1 (5 PCBs)
