@@ -1,21 +1,8 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts (44 keys instead of 42).
-
-## Links
-
 **New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
-### Firmware
-
-* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK, with VIA support
-* https://github.com/joric/qmk/wiki/jorne wiki article about wired Jorne firmware, uses Pro Micro
-* https://github.com/joric/qmk/wiki/jorne_ble wiki article about wireless Jorne firmare, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
-
-### Hardware
-
-* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
-* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
+Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts (44 keys instead of 42).
 
 ## Disclaimer
 
@@ -36,6 +23,17 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 * I don't really like 3.0, it's usually much more expensive than 2.1 to order. You can try ordering free 2.1 PCBs on ALLPCB com: https://github.com/joric/jorne/wiki/Free-PCBs but you can't order free 3.0 PCBs (they are too large).
 * SK6812MINI-E are easier to solder, but not by much. Note 3.0 needs two types of LEDs which may be less convenient.
 * Most RGB caps have legends in the top half so they don't work well with south facing switches. Opaque caps on an RGB keyboard block 90% of the light. Side-printed RGB caps (legends in the bottom half) work, but they are rare.
+
+## Firmware
+
+* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK, with VIA support
+* https://github.com/joric/qmk/wiki/jorne wiki article about wired Jorne firmware, uses Pro Micro
+* https://github.com/joric/qmk/wiki/jorne_ble wiki article about wireless Jorne firmare, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
+
+## Hardware
+
+* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
+* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
 
 ## Bill of Materials
 
