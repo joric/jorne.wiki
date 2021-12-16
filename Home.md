@@ -4,7 +4,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 * https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support (merged)
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (in progress)
-* https://github.com/the-via/keyboards/tree/master/src also need VIA json here (in progress)
+* https://github.com/the-via/keyboards/pull/1082 also need VIA json here (in progress)
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts (44 keys instead of 42).
 
