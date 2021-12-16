@@ -2,7 +2,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 **New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
-* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support (in progress)
+* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support
 
 Jorne is essentially [Corne](https://github.com/foostan/crkbd) but with an extra keys for brackets and international layouts (44 keys instead of 42).
 
