@@ -65,7 +65,7 @@ Front | Back | HxW (mm) | Comment
 
 Other 40% keyboards worth looking at:
 
-* Samoklava https://www.reddit.com/r/ErgoMechKeyboards/comments/rea8g7/introducing_samoklava_a_generative_split_keyboard/
+* Samoklava https://redd.it/rea8g7 https://github.com/soundmonster/samoklava
 * Dao Choc BLE https://github.com/yumagulovrn/dao-choc-ble/
 
 ### Coupons
