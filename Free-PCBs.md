@@ -63,6 +63,11 @@ Front | Back | HxW (mm) | Comment
 
 (Rendered with https://github.com/gregdavill/kicadScripts)
 
+Other 40% keyboards worth looking at:
+
+* Samoklava https://www.reddit.com/r/ErgoMechKeyboards/comments/rea8g7/introducing_samoklava_a_generative_split_keyboard/
+* Dao Choc BLE https://github.com/yumagulovrn/dao-choc-ble/
+
 ### Coupons
 
 Coupons look like this, they are listed under https://allpcb.com/newmember/coupon. You get one coupon a month, they recharge in the beginning of each month, e.g. this got recharged at 2-nd of August.
