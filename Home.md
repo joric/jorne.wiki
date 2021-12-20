@@ -16,17 +16,6 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
-## Firmware
-
-* https://github.com/joric/qmk/wiki/jorne wiki article about wired Jorne firmware, uses Pro Micro
-* https://github.com/joric/qmk/wiki/jorne_ble wiki article about wireless Jorne firmare, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
-
-## Hardware
-
-* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
-* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
-
-
 ## TL;DR
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
@@ -510,11 +499,21 @@ Steel plates and other files moved to a separate article, [[Archive]]. Also see 
 
 ## References
 
+
+### Firmware
+
+* https://github.com/joric/qmk/wiki/jorne wiki article about wired Jorne firmware, uses Pro Micro
+* https://github.com/joric/qmk/wiki/jorne_ble wiki article about wireless Jorne firmare, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
+
+### Hardware
+
+* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
+* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
+
+### Misc
+
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
-* https://github.com/joric/qmk/wiki/jorne (Jorne QMK firmware article)
-* https://github.com/joric/qmk/wiki/jorne_ble (nRFMicro firmware in progress)
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
 * https://www.40percent.club/2016/07/diodes.html
-* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
