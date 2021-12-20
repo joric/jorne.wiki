@@ -2,7 +2,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 **New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
-* Software downloads: https://github.com/joric/qmk/wiki/jorne
+* Software wiki: https://github.com/joric/qmk/wiki/jorne
 
 Jorne is fully hardware-compatible with [Corne](https://github.com/foostan/crkbd), with extra keys for brackets and international layouts (you may snap them off).
 
