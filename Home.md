@@ -2,9 +2,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 **New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [[Free PCBs]] article.**
 
-* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support (merged)
-* https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
-* https://github.com/the-via/keyboards/pull/1082 also need VIA json here (in progress, use file import, [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json))
+* wiki article about Jorne software: https://github.com/joric/qmk/wiki/jorne
 
 Jorne is fully hardware-compatible with [Corne](https://github.com/foostan/crkbd), with extra keys for brackets and international layouts (you may snap them off).
 
@@ -14,8 +12,6 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 [![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
-
-Check wiki articles about Jorne software: [jorne](https://github.com/joric/qmk/wiki/jorne).
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 ## TL;DR
