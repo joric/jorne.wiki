@@ -6,7 +6,7 @@ Welcome to the Jorne keyboard hardware wiki!
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
 * https://github.com/the-via/keyboards/pull/1082 also need VIA json here (in progress, use file import, [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json))
 
-Jorne is fully hardware-compatible with [Corne](https://github.com/foostan/crkbd), but with an extra keys for international layouts (you may snap extra keys off).
+Jorne is fully hardware-compatible with [Corne](https://github.com/foostan/crkbd), but has extra keys for international layouts (you may snap extra keys off).
 
 ## Disclaimer
 
