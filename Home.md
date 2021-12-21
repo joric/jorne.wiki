@@ -397,7 +397,7 @@ Video:
 
 #### Phone Stands
 
-These stepless steel phone stands. The manufacturer is called "BSOON", the rest is from German Amazon so it probably won't help you much (assuming you're not in Germany). But it's also available on AliExpress.
+These stepless steel phone stands. The manufacturer is called "BSOON", the rest is from German Amazon so it probably won't help you much (assuming you're not in Germany). But it's also available on AliExpress. It's a very sturdy hinge, it holds ipad pro 12.9 without trouble.
 
 * https://www.aliexpress.com/item/1005001861368415.html
 
