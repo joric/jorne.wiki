@@ -397,9 +397,10 @@ These stepless steel phone stands. The manufacturer is called "BSOON", the rest 
 
 ![photo_2021-12-21_14-11-23](https://user-images.githubusercontent.com/852547/146903692-6517f8b0-f735-499a-82f3-d8c249fdb015.jpg)
 
-Another phone stand: https://www.aliexpress.com/item/1005003565110509.html
+Other phone stands:
 
-![](https://ae01.alicdn.com/kf/Hae29f89ab76c40e684bcd87c06c378c7J/Mosible-Desktop-Phone-Stand-Foldable-Universal-for-iPad-Pro-iPhone-13-Pro-Max-Xiaomi-Huawei-Samsung.jpg)
+* https://www.aliexpress.com/item/1005003565110509.html
+* https://www.aliexpress.com/item/1005002033463732.html
 
 ## Keycaps
 
