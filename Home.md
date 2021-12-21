@@ -389,13 +389,17 @@ Video:
 
 ![](https://i.imgur.com/8XDR46h.jpg)
 
-These phone stands. The manufacturer is called "BSOON", the rest is from German Amazon so it probably won't help you much (assuming you're not in Germany). But it's also available on AliExpress.
+These stepless steel phone stands. The manufacturer is called "BSOON", the rest is from German Amazon so it probably won't help you much (assuming you're not in Germany). But it's also available on AliExpress.
 
 * https://www.aliexpress.com/item/1005001861368415.html
 
 ![photo_2021-12-21_14-11-38](https://user-images.githubusercontent.com/852547/146903661-d3221068-cb46-4434-83bf-e38b8ababb05.jpg)
 
 ![photo_2021-12-21_14-11-23](https://user-images.githubusercontent.com/852547/146903692-6517f8b0-f735-499a-82f3-d8c249fdb015.jpg)
+
+Another phone stand: https://www.aliexpress.com/item/1005003565110509.html
+
+![](https://ae01.alicdn.com/kf/Hae29f89ab76c40e684bcd87c06c378c7J/Mosible-Desktop-Phone-Stand-Foldable-Universal-for-iPad-Pro-iPhone-13-Pro-Max-Xiaomi-Huawei-Samsung.jpg)
 
 ## Keycaps
 
