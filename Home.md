@@ -367,11 +367,15 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 
 ### Tenting
 
-There are a few solutions aside from tilted/tenting case:
+There are a few solutions aside from tilted/tenting case
+
+#### Ergodox-EZ Legs
 
 * https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs, they cost $45 + shipping for a set of 6)
 
 ![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
+
+#### Manfrotto Pocket Tripod
 
 * https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod)
 
@@ -385,9 +389,13 @@ Video:
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
 
+#### Speaker Bumpers
+
 * https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
 
 ![](https://i.imgur.com/8XDR46h.jpg)
+
+#### Phone Stands
 
 These stepless steel phone stands. The manufacturer is called "BSOON", the rest is from German Amazon so it probably won't help you much (assuming you're not in Germany). But it's also available on AliExpress.
 
