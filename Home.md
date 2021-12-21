@@ -405,8 +405,8 @@ These stepless steel phone stands. The manufacturer is called "BSOON", the rest 
 ![photo_2021-12-21_14-11-23](https://user-images.githubusercontent.com/852547/146903692-6517f8b0-f735-499a-82f3-d8c249fdb015.jpg)
 
 * https://www.aliexpress.com/item/1005001861368415.html (this one)
-* https://www.aliexpress.com/item/1005003565110509.html (cheap one)
-* https://www.aliexpress.com/item/1005002033463732.html (weird one)
+* https://www.aliexpress.com/item/1005003565110509.html (ugly one)
+* https://www.aliexpress.com/item/1005002033463732.html (cheap one)
 
 ## Keycaps
 
