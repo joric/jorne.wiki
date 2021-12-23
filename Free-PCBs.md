@@ -90,6 +90,7 @@ Image | Ordered&nbsp;date | Shipped&nbsp;date | Received&nbsp;date | Comments&nb
 ![sofle-1 1](https://user-images.githubusercontent.com/852547/145668338-524cc114-e9b9-450b-8991-311a57451bb9.jpg)| 2021-10-28 | 2021-11-01 | 2021-12-11 | Sofle 1.1 (5 PCBs)
 -| 2021-11-22 | 2021-11-23 | - | Corne Cherry
 -| 2021-11-27 | 2021-12-01 | - | Sweep Half Swept
+-| 2021-12-23 | 2021-12-24? | - | A.Dux (with 0.8128 holes)
 
 ### Capabilities
 
