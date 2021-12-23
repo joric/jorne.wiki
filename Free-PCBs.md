@@ -8,7 +8,7 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for each user).
 
-[![image](https://user-images.githubusercontent.com/852547/142948683-2e0b7374-19ad-4431-9a00-5701f09111c8.png)](https://www.allpcb.com/activity/free-pcb-prototype-2021.html)
+[![image](https://user-images.githubusercontent.com/852547/147260486-e2171290-1b44-459c-93cf-b4bc5dffc7e7.png)](https://www.allpcb.com/activity/free-pcb-prototype-2021.html)
 
 Size shouldn't exceed 0.015 m^2 (0.075 for 5 pcs), sqrt(0.015) ~122x122 mm, quote form is limited to 100x150mm.
 
