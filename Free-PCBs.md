@@ -1,6 +1,6 @@
 This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acrylic cutting services.
 
-**ALLPCB is stopping free PCBs in Jan 2022, so hurry** ([#15](https://github.com/joric/jorne/issues/15))
+**ALLPCB is stopping free PCBs in Jan 2022, so hurry** ([#15](https://github.com/joric/jorne/issues/15), https://redd.it/rmsh8b)
 
 ## ALLPCB
 
