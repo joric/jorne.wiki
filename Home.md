@@ -338,6 +338,12 @@ There are also Jorne plate and backplates by kabbi (February 12, 2021):
 
 * https://www.thingiverse.com/thing:4759948
 
+There is also Jorne hi-pro with tenting and m5 holes:
+
+* [Jorne Hi-Pro with m5 tenting v1.stl](https://github.com/joric/jorne/raw/jorne/stl/Jorne%20Hi-Pro%20with%20m5%20tenting%20v1.stl)
+
+![jorne-m5](https://user-images.githubusercontent.com/852547/147506430-1384d122-7abf-424d-bc17-21118579e2d4.jpg)
+
 plate|backplate
 ---|---
 ![](https://cdn.thingiverse.com/assets/53/d9/5d/fb/6a/featured_preview_cherryplate.png) | ![](https://cdn.thingiverse.com/assets/38/a1/2c/f3/05/featured_preview_backplate-nofeet.png)
