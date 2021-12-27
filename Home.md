@@ -322,11 +322,13 @@ You can also buy glass screen protectors separately on Keyhive (there are LOTS o
 
 ### 3D Printed Cases
 
-There is also 3D case on thingiverse, check it out:
+#### Jorne Keyboard Hi-Pro Case
 
 * https://www.thingiverse.com/thing:4647173
 
 ![](https://i.imgur.com/3D8PJZN.jpg)
+
+#### Jorne Tented Case
 
 I also forked the tilted case for Crkbd. You may download beta version here:
 
@@ -334,19 +336,25 @@ I also forked the tilted case for Crkbd. You may download beta version here:
 
 ![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
 
+#### Jorne split keyboard thick plates
+
 There are also Jorne plate and backplates by kabbi (February 12, 2021):
 
 * https://www.thingiverse.com/thing:4759948
-
-There is also Jorne hi-pro with tenting and m5 holes:
-
-* [Jorne Hi-Pro with m5 tenting v1.stl](https://github.com/joric/jorne/raw/jorne/stl/Jorne%20Hi-Pro%20with%20m5%20tenting%20v1.stl)
 
 ![jorne-m5](https://user-images.githubusercontent.com/852547/147506430-1384d122-7abf-424d-bc17-21118579e2d4.jpg)
 
 plate|backplate
 ---|---
 ![](https://cdn.thingiverse.com/assets/53/d9/5d/fb/6a/featured_preview_cherryplate.png) | ![](https://cdn.thingiverse.com/assets/38/a1/2c/f3/05/featured_preview_backplate-nofeet.png)
+
+#### Jorne Hi-Pro with m5 tenting
+
+There is also Jorne hi-pro with tenting and m5 holes:
+
+* [Jorne Hi-Pro with m5 tenting v1.stl](https://github.com/joric/jorne/raw/jorne/stl/Jorne%20Hi-Pro%20with%20m5%20tenting%20v1.stl)
+
+#### Corne cases
 
 There are also good Corne cases that you can use if you break off extra keys, namely:
 
