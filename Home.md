@@ -83,7 +83,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
 
-![assymetry](https://i.imgur.com/dPgi6EE.jpg)
+![assymetry](https://user-images.githubusercontent.com/852547/147859610-e139bc99-ffef-4e75-a7d8-5540b8793570.jpg)
 
 Solder OLED jumpers from the face side only. Do NOT solder OLED jumpers from the back side, this is the same as soldering VCC and GND together.
 
