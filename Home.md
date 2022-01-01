@@ -1,6 +1,6 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-Jorne is fully hardware-compatible with [Corne](https://github.com/foostan/crkbd), with extra keys for brackets and international layouts (you may snap them off).
+Jorne is essentially [Corne](https://github.com/foostan/crkbd), with extra keys for brackets and international layouts (it turns into 100% geniune corne if you snap them off).
 
 * Jorne software wiki is here: https://github.com/joric/qmk/wiki/jorne
 
