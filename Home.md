@@ -3,7 +3,9 @@ Welcome to the Jorne keyboard hardware wiki!
 Jorne is essentially [Corne](https://github.com/foostan/crkbd), with extra keys for brackets and international layouts (100% genuine Corne if you snap them off).
 
 * Jorne software wiki is here: https://github.com/joric/qmk/wiki/jorne
-* Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
+* Гайд по сборке клавиатуры Jorne (Russian): https://likipiki.gitlab.io/posts/jornebuild 
+
+Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 ## Disclaimer
 
