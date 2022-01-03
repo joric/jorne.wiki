@@ -56,7 +56,10 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 ![](https://ae01.alicdn.com/kf/H248985b1c3cf487fbba2032064f4b194p/Blue-Red-Switch-LED-SMD-Switches-3Pin-Cherry-MX-Mechanical-Keyboard-Switch-Compatible-with-MX-Switch.jpg)|Cheapest MX switches ever, marked YUSYA. $6.15/110 ~ 0.05 cents a switch|44|[Aliexpress](https://www.aliexpress.com/item/1005003522671152.html)
 ![](https://cdn.shopify.com/s/files/1/2711/4238/products/kailhlowprofile-1_600x.jpg?v=1617001047)|Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too scratchy considering reduced travel).|44|[Aliexpress](https://www.aliexpress.com/item/32838369089.html) [KPRepublic (cheaper)](https://kprepublic.com/search?type=product&q=low+profile+switches)
 
-Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so dead soldering only.
+Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so soldering only.
+
+If you want Space Invaders, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders switches, (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total [geekhack](https://deskthority.net/viewtopic.php?f=2&t=25763), join discord here: https://discord.gg/9FTQhfV7uq
+
 
 ### Optional (Screws)
 
@@ -432,17 +435,6 @@ Alternatives:
 
 * https://www.aliexpress.com/item/1005003565110509.html (ugly one)
 * https://www.aliexpress.com/item/1005002033463732.html (cheap one)
-
-## Space Invaders
-
-Someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur.
-All keyboards except ~2% use Hi-Tek 725 Space Invaders switches, (2 and 3 generation).
-You can try joining discord and buying out a keyboard for switches (would need modified PCB).
-
-* https://deskthority.net/viewtopic.php?f=2&t=25763
-* https://discord.gg/9FTQhfV7uq
-
-Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb = 50 EUR total, minimum.
 
 ## Alternative layouts
 
