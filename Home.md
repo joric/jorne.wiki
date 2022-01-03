@@ -421,57 +421,20 @@ Alternatives:
 * https://www.aliexpress.com/item/1005003565110509.html (ugly one)
 * https://www.aliexpress.com/item/1005002033463732.html (cheap one)
 
-## Keycaps
+## Keycaps and Switches
 
-### Cherry MX Keycaps
-
-Cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set:
-
-* https://aliexpress.com/item/33015029067.html
-
-Relatively cheap DSA 1u PBT blank keycaps:
-
-* https://www.aliexpress.com/item/32830177884.html (many colors including translucent black, ~$0.18 a cap)
-* https://www.aliexpress.com/item/32832417476.html ("cool jazz" opaque black ones, ~$0.18 a cap)
-
-Expensive MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards:
-
-* https://yushakobo.jp/shop/mda-ortho-void
-* https://booth.pm/ja/items/1359717
-
-### Kailh LP Keycaps
-
-Cheap Kailh LP Keycaps from Kailh, they sell in bulks:
-
-* https://aliexpress.com/item/32979973961.html (60 pcs/lot, concave clear keycaps are the best)
-* https://aliexpress.com/item/32915900901.html (backlit set, flat top, hurt your thumbs)
-
-Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them):
-
-* https://splitkb.com/products/mbk-choc-low-profile-keycaps
-* https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps
-* https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918
-
-## Switches
-
-### Cherry MX Switches
-
-#### Outemu
-
-Cheapest silent switches by Outemu:
-
-* https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white/
-* https://item.taobao.com/item.htm?id=613203033621 (180 CNY ~ $27 for 200 pcs, 13 cents a switch)
-* https://www.aliexpress.com/item/4000778436304.html (same on Aliexpress)
-* https://www.aliexpress.com/item/4000903885289.html (even cheaper)
-
-I recommend white switches, they are linear (similar to cherry silent red), grey are tactile (similar to gateron silent brown).
-
-### Kailh LP Switches
-
-Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too scratchy considering reduced travel).
-
-* https://kprepublic.com/search?type=product&q=low+profile+switches
+ Image | Comments | URL
+:--:|:--|:--:
+![](https://ae01.alicdn.com/kf/HTB1UJlKV7voK1RjSZFNq6AxMVXaj/104-Keycaps-Russian-Translucent-Backlight-Keycaps-For-Cherry-MX-Keyboard-Switch.jpg)|Cheapest backlit MX keycaps available, you can buy them in bulks for about $5 a 104-key set| [Aliexpress](https://aliexpress.com/item/33015029067.html)
+![](https://ae01.alicdn.com/kf/HTB1sM5OfEFWMKJjSZFvq6yenFXaE/Cool-Jazz-pbt-keycap-dsa-1u-mixded-color-green-yellow-blue-white-Transparent-keycaps-for-gaming.jpg)|many colors including translucent black, ~$0.18 a cap|[Aliexpress](https://www.aliexpress.com/item/32830177884.html)
+![](https://ae01.alicdn.com/kf/HTB1VhhKcWmgSKJjSsphq6Ay1VXap/Cool-Jazz-dsa-pbt-Cherry-mx-Mechanical-Keyboard-keycaps-1u-mixded-color-black-gray-Red-esc.jpg)|"cool jazz" opaque black ones, ~$0.18 a cap|[Aliexpress](https://www.aliexpress.com/item/32832417476.html)
+![](https://booth.pximg.net/d7445e33-4e86-4a54-a020-f42e746f736a/i/1359717/8ffe8709-51c7-41ad-a57f-94d545ec52aa_base_resized.jpg)|Expensive MDA VoID, with 1u Raise/Lower keycaps, made especially for 40% keyboards, $78 + shipping|[Booth.pm](https://booth.pm/ja/items/1359717)
+![](https://ae01.alicdn.com/kf/HTB1cRPiV7PoK1RjSZKbq6x1IXXaF/Kailh-Low-Profile-Keycaps-for-box-1350-chocolate-switch-translucent-white-black-color-gaming-DIY-mechanical.jpg)|Cheap Kailh LP Keycaps from Kailh, they sell in bulks, 60 pcs/lot, concave clear keycaps feel the best but they're not choc spacing, won't fit ferris etc.|[Aliexpress](https://aliexpress.com/item/32979973961.html)
+![](https://ae01.alicdn.com/kf/HLB12oIoixTpK1RjSZFMq6zG_VXa8/kailh-choc-low-profile-keycap-set-for-kailh-low-profile-swtich-abs-doubleshot-ultra-thin-keycap.jpg)|backlit set, flat top, hurt your thumbs ($18.80 a set)|[Aliexpress](https://aliexpress.com/item/32915900901.html)
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/MBK_Planck_Tiles_7d7aad5d-8859-4736-81c2-f955a762b8a5_452x300_crop_center.jpg?v=1610736043)|Expensive MBK choc keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them)|[SplitKB](https://splitkb.com/products/mbk-choc-low-profile-keycaps) [Littlekeyboards](https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps) [Boardsource](https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918)
+![](https://ae01.alicdn.com/kf/H32b193a9eb6c409ab0be47bd271cf264L/Outemu-SMD-RGB-3-pin-MX-Switch-Brown-Blue-Red-Silent-White-Gray-OTM-For-GK61.jpg)|Cheapest silent (SILENT!) switches by Outemu ( (180 CNY ~ $27 for 200 pcs, 13 cents a switch on Taobao, $28/100 ~ 14 cents a switch on Aliexpress)|[Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white) [Taobao](https://item.taobao.com/item.htm?id=613203033621) [Aliexpress 1](https://www.aliexpress.com/item/4000778436304.html) [Aliexpress 2 (cheaper)](https://www.aliexpress.com/item/4000903885289.html)
+![](https://ae01.alicdn.com/kf/H248985b1c3cf487fbba2032064f4b194p/Blue-Red-Switch-LED-SMD-Switches-3Pin-Cherry-MX-Mechanical-Keyboard-Switch-Compatible-with-MX-Switch.jpg)|Cheapest MX switches ever, marked YUSYA. $6.15/110 ~ 0.05 cents a switch| [Aliexpress](https://www.aliexpress.com/item/1005003522671152.html)
+![](https://cdn.shopify.com/s/files/1/2711/4238/products/kailhlowprofile-1_600x.jpg?v=1617001047)|Cheap Kailh LP Switches, I like red ones (yellows are too heavy, browns are too scratchy considering reduced travel).| [Aliexpress](https://www.aliexpress.com/item/32838369089.html) [KPRepublic (cheaper)](https://kprepublic.com/search?type=product&q=low+profile+switches)
 
 Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so dead soldering only.
 
