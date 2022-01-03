@@ -3,7 +3,6 @@ Welcome to the Jorne keyboard hardware wiki!
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
 * Jorne software wiki: https://github.com/joric/qmk/wiki/jorne
-* Гайд по сборке клавиатуры Jorne (Russian): https://likipiki.gitlab.io/posts/jornebuild 
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
@@ -16,6 +15,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 ## TL;DR
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
+
+* Гайд по сборке клавиатуры Jorne (Russian): https://likipiki.gitlab.io/posts/jornebuild 
 
 ## 2.1 vs 3.0
 
@@ -53,7 +54,6 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
 * [M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
 * [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
-
 
 ### Notes
 
