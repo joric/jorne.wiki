@@ -15,7 +15,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## TL;DR
 
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]], pay nothing (or upload to https://jlcpcb.com and pay something). Read this wiki for two weeks. Get your PCBs in the mail. 
 
 ## 2.1 vs 3.0
 
