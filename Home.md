@@ -16,6 +16,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to ALLPCB as here [[Free PCBs]]. Pay nothing. Read this wiki for two weeks. Get your PCBs in the mail. 
 
+* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
+
 ## 2.1 vs 3.0
 
 3.0 was added as a courtesy to foostan. It uses 2 different PCBs, 2 types of LEDs and south facing switches. Same firmware.
@@ -478,19 +480,6 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
 
 ## References
-
-
-### Firmware
-
-* https://github.com/joric/qmk/wiki/jorne wiki article about wired Jorne firmware, uses Pro Micro
-* https://github.com/joric/qmk/wiki/jorne_ble wiki article about wireless Jorne firmare, uses [nRFMicro](http://github.com/joric/nrfmicro/wiki))
-
-### Hardware
-
-* https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
-* https://github.com/joric/jorne Latest gerbers (Kicad) and dxf's (librecad)
-
-### Misc
 
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
