@@ -69,17 +69,6 @@ If you want Space Invaders, someone discovered 2408 new old stock NMB keyboards 
 * [M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
 * [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
-### Notes
-
-* It's implied that countersink screws are the same length as non-countersink screws.
-* Large M5 tilting/tenting screws are 30mm (front) and 16 mm (back, they sit flush), you only need to tilt one side.
-* 6 mm standoffs are for 3mm plates, 8 mm are for 1.5mm plates, 10mm for OLEDs.
-* Use 10mm brass standoffs for OLED display protectors (considering 3.5mm pin headers)
-* Use 6mm brass standoffs for 3mm acrylic plates (considering 2 acrylic washers)
-* Use 8mm brass standoffs for 1.5mm steel or aluminum or FR4 plates
-* Nylon standoffs are too thick for the PCB holes, don't buy nylon!
-* Kailh LP swiches don't need the top plate but if anything it's 2 mm max (1.2 mm to snap in).
-
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
