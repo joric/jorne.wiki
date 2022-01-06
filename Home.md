@@ -451,6 +451,10 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 ![](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
 
+Cursed moonlander from nevenkitasuno:
+
+![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
+
 ## Equipment
 
 See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
