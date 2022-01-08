@@ -381,6 +381,7 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 
 * https://github.com/Bastardkb/TBK-Mini (wireless: https://redd.it/mkibr1), PCBs are NOT opensouce https://bastardkb.com
 * https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
+* https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate
 
 ### Tenting
 
