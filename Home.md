@@ -59,7 +59,7 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 
 Note you cannot hotswap chocs on Jorne, there's no PCB for choc sockets, so soldering only.
 
-If you want Space Invaders switches, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total [geekhack](https://deskthority.net/viewtopic.php?f=2&t=25763), join discord here: https://discord.gg/9FTQhfV7uq
+If you want Space Invaders switches, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total ([GH](https://deskthority.net/viewtopic.php?f=2&t=25763)), join discord here: https://discord.gg/9FTQhfV7uq
 
 
 ### Optional (Screws)
