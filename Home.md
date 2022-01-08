@@ -2,7 +2,7 @@ Welcome to the Jorne keyboard hardware wiki!
 
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
-* Jorne software wiki https://github.com/joric/qmk/wiki/jorne (QMK firmware officially supports Jorne now)
+* Jorne software wiki https://github.com/joric/qmk/wiki/jorne (QMK firmware officially supports Jorne)
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
