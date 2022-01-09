@@ -475,6 +475,7 @@ Steel plates and other files moved to a separate article, [[Archive]]. Also see 
 
 ## References
 
+* Jorne software wiki: https://github.com/joric/qmk/wiki/jorne
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
