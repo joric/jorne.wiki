@@ -20,7 +20,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 
 ## 2.1 vs 3.0
 
-3.0 was added as a courtesy to foostan. It uses 2 different PCBs, 2 types of LEDs and south-facing switches. Same firmware.
+3.0 was added as a courtesy to foostan. They use 2 different PCBs laid on a large sheet, 2 types of LEDs and south-facing switches.
 
 * I don't really like 3.0 because they are more expensive than 2.1. You can try [[Free PCBs]] for 2.1 but 3.0 sheets are too large.
 * 3.0 needs two types of LEDs which may be less convenient. SK6812MINI-E are easier to solder, but not by much.
