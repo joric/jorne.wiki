@@ -83,14 +83,14 @@ Coupons look like this, they are listed under https://allpcb.com/newmember/coupo
 
 ### My orders
 
-Image | Ordered&nbsp;date | Shipped&nbsp;date | Received&nbsp;date | Comments&nbsp;and&nbsp;ordering&nbsp;details | Pcs
+Image | Comments&nbsp;and&nbsp;ordering&nbsp;details | Ordered&nbsp;date | Shipped&nbsp;date | Received&nbsp;date | Pcs
 :-:|:-:|:--:|:--:|--|:--:
-![jorne-wl](https://user-images.githubusercontent.com/852547/145658232-af8a2f47-6f9a-46d4-a752-82f01f983df2.jpg)|2021-07-28|2021-08-02|2021-08-13|Jorne Space Invaders|6
-![jorne-2-1](https://user-images.githubusercontent.com/852547/145658229-2100796c-0da3-48ad-9848-1ba87fa5fa68.jpg)|2021-08-28|2021-09-02|2021-09-18|Jorne Classic 2.1|11
-![sofle-1 1](https://user-images.githubusercontent.com/852547/145668338-524cc114-e9b9-450b-8991-311a57451bb9.jpg)| 2021-10-28 | 2021-11-01 | 2021-12-11 | Sofle 1.1|5
-![corne-cherry](https://user-images.githubusercontent.com/852547/148903736-344fcce3-38a0-48b8-a49e-9163bfbf72b3.jpg) | 2021-11-22 | 2021-11-23 | 2022-01-04 | Corne Cherry|6
-![sweep](https://user-images.githubusercontent.com/852547/148903743-f3c7e2db-0bdd-4732-b4ef-73e8cf0a3fc9.jpg) | 2021-11-27 | 2021-12-01 | 2022-01-04 | Sweep Half Swept|5
-shipped | 2021-12-23 | 2021-12-26 | shipped | A.Dux (0.81mm mod)
+![jorne-wl](https://user-images.githubusercontent.com/852547/145658232-af8a2f47-6f9a-46d4-a752-82f01f983df2.jpg)|Jorne Space Invaders|2021-07-28|2021-08-02|2021-08-13|6
+![jorne-2-1](https://user-images.githubusercontent.com/852547/145658229-2100796c-0da3-48ad-9848-1ba87fa5fa68.jpg)|Jorne Classic 2.1|2021-08-28|2021-09-02|2021-09-18|11
+![sofle-1 1](https://user-images.githubusercontent.com/852547/145668338-524cc114-e9b9-450b-8991-311a57451bb9.jpg)| Sofle 1.1| 2021-10-28 | 2021-11-01 | 2021-12-11 |5
+![corne-cherry](https://user-images.githubusercontent.com/852547/148903736-344fcce3-38a0-48b8-a49e-9163bfbf72b3.jpg)| Corne Cherry | 2021-11-22 | 2021-11-23 | 2022-01-04 |6
+![sweep](https://user-images.githubusercontent.com/852547/148903743-f3c7e2db-0bdd-4732-b4ef-73e8cf0a3fc9.jpg)| Sweep Half Swept | 2021-11-27 | 2021-12-01 | 2022-01-04 |5
+* | A.Dux (0.81mm mod) | 2021-12-23 | 2021-12-26 | shipped | *
 
 ### Capabilities
 
