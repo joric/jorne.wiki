@@ -90,7 +90,7 @@ Image | Ordered&nbsp;date | Shipped&nbsp;date | Received&nbsp;date | Comments&nb
 ![sofle-1 1](https://user-images.githubusercontent.com/852547/145668338-524cc114-e9b9-450b-8991-311a57451bb9.jpg)| 2021-10-28 | 2021-11-01 | 2021-12-11 | Sofle 1.1 (5 PCBs)
 ![corne-cherry](https://user-images.githubusercontent.com/852547/148903736-344fcce3-38a0-48b8-a49e-9163bfbf72b3.jpg) | 2021-11-22 | 2021-11-23 | 2022-01-04 | Corne Cherry (6 PCBs)
 ![sweep](https://user-images.githubusercontent.com/852547/148903743-f3c7e2db-0bdd-4732-b4ef-73e8cf0a3fc9.jpg) | 2021-11-27 | 2021-12-01 | 2022-01-04 | Sweep Half Swept (5 PCBs)
-fabricating | 2021-12-23 | 2021-12-24? | fabricating | A.Dux (0.81mm mod)
+shipped | 2021-12-23 | 2021-12-26 | shipped | A.Dux (0.81mm mod)
 
 ### Capabilities
 
