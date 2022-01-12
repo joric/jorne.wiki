@@ -28,7 +28,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 
 ## Bill of Materials
 
-Aliexpres Saver shipping is combined with Standard shipping now, so use Saver where possible to get everyhing at once.
+Aliexpres Saver shipping is combined with the Standard shipping now, so use Saver where possible to get everyhing at once.
 
 Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instructions | Need | Buy
 --|--|:-:|:-:
