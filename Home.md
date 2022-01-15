@@ -23,7 +23,7 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 3.0 was added as a courtesy to foostan. They use 2 different PCBs on a large sheet, 2 types of LEDs and south-facing switches.
 
 * I don't really like 3.0 because they are more expensive than 2.1. You can try [[Free PCBs]] for 2.1 but 3.0 sheets are too large.
-* 3.0 needs two types of LEDs, so more parts may cost you even more. SK6812MINI-E are easier to solder, but not by much.
+* 3.0 needs two types of LEDs, so more parts may also cost you more. SK6812MINI-E are easier to solder, but not by much.
 * Most RGB caps have legends in the top half and don't work with south-facing switches (they block 90% of the light).
 
 ## Bill of Materials
