@@ -153,6 +153,10 @@ Don't overheat top-mount WS2812 if you're using a fan either, or you end up with
 
 ![image](https://user-images.githubusercontent.com/852547/120993465-fa1d9380-c79c-11eb-8240-5e927a2702ae.png)
 
+Use brackets on the PCB to determine the LED key position:
+
+![1_dyQd48yS4ZIOwrYtzsgOBQ](https://user-images.githubusercontent.com/852547/149623241-6efcc2a6-4485-4bf7-bd0d-12bdfa8b604e.jpeg)
+
 
 ## PCB/Case Manufacturers
 
