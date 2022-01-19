@@ -157,7 +157,7 @@ Use brackets on the PCB to determine the LED key position:
 
 ![1_dyQd48yS4ZIOwrYtzsgOBQ](https://user-images.githubusercontent.com/852547/149623241-6efcc2a6-4485-4bf7-bd0d-12bdfa8b604e.jpeg)
 
-Note that old LEDs with a large chip may light up if there's no data so better buy new ones:
+Note that old LEDs with a large chip may light up if there's no data so better buy new ones (video):
 
 [![](https://img.youtube.com/vi/tOkUNVnuroQ/maxresdefault.jpg)](https://youtu.be/tOkUNVnuroQ)
 
