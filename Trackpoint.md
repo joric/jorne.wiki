@@ -97,6 +97,8 @@ There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn
 
 ![](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_trackpoint_installed.jpg?raw=true)
 
+![](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_final.jpg?raw=true)
+
 ### Size comparison
 
 ![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
