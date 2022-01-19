@@ -87,6 +87,12 @@ back | front
 
 * Album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
+There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn't provide electronics, just a mounting hole:
+
+* https://github.com/crehmann/Buzzard/wiki/Build-Guide-(Wired)
+
+![](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_trackpoint_installed.jpg?raw=true)
+
 Size comparison
 
 ![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
