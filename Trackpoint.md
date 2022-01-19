@@ -63,6 +63,8 @@ Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it
 
 ![](https://i.imgur.com/XH3UUA5.jpg)
 
+#### Crkbd Hotswap Trackpoint
+
 * See related GitHub project: https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 
 _This trackpoint module can be found in thinkpad keyboard model number MW-89US, but only some parts numbers (including 39T7148 and 42T3241) and not others (including 39T0928), so check the parts number with the seller before purchase._
@@ -87,13 +89,15 @@ back | front
 
 * Album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
+#### Buzzard
+
 There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn't provide electronics, just a mounting hole:
 
 * https://github.com/crehmann/Buzzard/wiki/Build-Guide-(Wired)
 
 ![](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_trackpoint_installed.jpg?raw=true)
 
-Size comparison
+### Size comparison
 
 ![t60 vs t40](https://i.imgur.com/GFtlBgz.png)
 
