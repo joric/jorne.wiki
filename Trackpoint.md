@@ -91,11 +91,12 @@ back | front
 
 #### Buzzard
 
-There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn't provide electronics, just a mounting hole:
+There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn't provide electronics, just mounting holes:
 
 * https://github.com/crehmann/Buzzard/wiki/Build-Guide-(Wired)
 
 It provides two mounting options for the trackpoint module, the surrounding Choc switches supposed to be flipped vertically.
+Top 6 switches apparently lack hotswap option because there's no space.
 
 ![buzzard-pcb](https://user-images.githubusercontent.com/852547/150132550-50ee921d-d5c2-457c-b0a8-7cec86f2e44d.jpg)
 
