@@ -95,9 +95,13 @@ There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn
 
 * https://github.com/crehmann/Buzzard/wiki/Build-Guide-(Wired)
 
-![](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_trackpoint_installed.jpg?raw=true)
+It provides two mounting options for the trackpoint module, the surrounding Choc switches supposed to be flipped vertically.
 
-![](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_final.jpg?raw=true)
+![buzzard-pcb](https://user-images.githubusercontent.com/852547/150132550-50ee921d-d5c2-457c-b0a8-7cec86f2e44d.jpg)
+
+![buzzard-build](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_trackpoint_installed.jpg?raw=true)
+
+![buzzard-done](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_final.jpg?raw=true)
 
 ### Size comparison
 
