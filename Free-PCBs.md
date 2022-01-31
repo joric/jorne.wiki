@@ -90,7 +90,7 @@ Image | Comments&nbsp;and&nbsp;ordering&nbsp;details | Ordered&nbsp;date | Shipp
 ![sofle-1 1](https://user-images.githubusercontent.com/852547/145668338-524cc114-e9b9-450b-8991-311a57451bb9.jpg)| Sofle 1.1| 2021-10-28 | 2021-11-01 | 2021-12-11 |5
 ![corne-cherry](https://user-images.githubusercontent.com/852547/148903736-344fcce3-38a0-48b8-a49e-9163bfbf72b3.jpg)| Corne Cherry | 2021-11-22 | 2021-11-23 | 2022-01-04 |6
 ![sweep](https://user-images.githubusercontent.com/852547/148903743-f3c7e2db-0bdd-4732-b4ef-73e8cf0a3fc9.jpg)| Sweep Half Swept | 2021-11-27 | 2021-12-01 | 2022-01-04 |5
-![a-dux.jpg](https://user-images.githubusercontent.com/852547/151794499-a3c363eb-57e2-42cc-bbed-7d7d33a0b322.jpg) | A.Dux (0.81mm mod) | 2021-12-23 | 2021-12-26 | 2022-01-22 | 5
+![a-dux.jpg](https://user-images.githubusercontent.com/852547/151794499-a3c363eb-57e2-42cc-bbed-7d7d33a0b322.jpg) | A.Dux (0.81mm holes mod) | 2021-12-23 | 2021-12-26 | 2022-01-22 | 5
 
 ### Capabilities
 
