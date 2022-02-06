@@ -1,3 +1,5 @@
+**New!** There's an opensource Topre PCB for Helix, available at https://github.com/ginjake/ec_helix_build
+
 ## Corne ECWL
 
 Topre-based Сrkbd clone entirely made by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (NOT foostan). (ECWL = Electro Capacitive + WireLess)
