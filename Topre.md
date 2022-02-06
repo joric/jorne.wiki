@@ -1,4 +1,9 @@
-**New!** There's an opensource Topre PCB for Helix, available at https://github.com/ginjake/ec_helix_build
+**New!** There's an opensource Topre PCB for Helix, https://github.com/ginjake/ec_helix_build that kind of works (need straight plate and more attachment points)
+
+a|b|c|d
+--|--|--|--
+![photo_2022-02-06_23-44-06](https://user-images.githubusercontent.com/852547/152696442-29dba8d0-581b-422b-86b4-b115634ddcf7.jpg)|![photo_2022-02-06_23-44-13](https://user-images.githubusercontent.com/852547/152696444-7bf3b7f4-ff73-473a-ae62-65458bad091b.jpg)|![photo_2022-02-06_23-44-16](https://user-images.githubusercontent.com/852547/152696447-5ec063fb-7e5c-4c5c-99c4-9ea594e83421.jpg)|![photo_2022-02-06_23-44-19](https://user-images.githubusercontent.com/852547/152696450-81a85f68-c977-44b7-aa00-16cf77b4ba0d.jpg)
+![photo_2022-02-06_23-44-23](https://user-images.githubusercontent.com/852547/152696453-b9902d03-a9d9-48cc-8139-67a39ee49ea8.jpg)|![photo_2022-02-06_23-44-26](https://user-images.githubusercontent.com/852547/152696454-654a3852-ce91-45eb-8555-253586ee6315.jpg)|![photo_2022-02-06_23-44-30](https://user-images.githubusercontent.com/852547/152696457-f29c2d8e-3006-4946-a0b0-74afc3e06e77.jpg)|![photo_2022-02-06_23-44-32](https://user-images.githubusercontent.com/852547/152696458-2eacbd8b-7dc1-42ce-aaac-c50a469519f4.jpg)
 
 ## Corne ECWL
 
