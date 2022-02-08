@@ -14,7 +14,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 [![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
-If you don't like it, check out this collection of Pro-Micro based keyboards: https://mechdb.net/keyboards?controller=Pro%20Micro
+Also check out this collection of Pro-Micro based keyboards: https://mechdb.net/keyboards?controller=Pro%20Micro
 
 ## TL;DR
 
