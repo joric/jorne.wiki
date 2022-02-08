@@ -14,6 +14,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 [![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
+If you don't like it, check out this collection of split keyboards: https://github.com/diimdeep/awesome-split-keyboards
+
 ## TL;DR
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
