@@ -161,6 +161,22 @@ Picture | HxW (mm) | Comment
 * https://github.com/reversebias/mitosis
 * Also check out https://www.40percent.club
 
+## PCBgogo
+
+Free PCBs considering PCBgogo branding, about $7 for 100x100 5 pcs. Shipping is NOT free.
+
+* https://www.pcbgogo.com/free-pcb-prptotype.html
+
+Rules:
+
+1. Free PCB is only applicable for FR-4 within 100*100mm, 1~2 layers, and 5~10pcs.
+2. Kindly note that PCBGOGO logo will be printed on the silkscreen layer of the free PCB.
+3. Each user can order free PCB only once.
+4. The final interpretation of this promotion belongs to PCBGOGO. If there is cheating or bucketing,
+PCBGOGO has the right to disqualify the user from the discounts. Any questions please feel free to drop a message to  service@pcbgogo.com.
+
+![PCBgogo](https://user-images.githubusercontent.com/852547/153384627-3a376786-16ee-4454-97aa-adbefa6f73d6.jpg)
+
 ## References
 
 * Related issue: https://github.com/joric/jorne/issues/12
