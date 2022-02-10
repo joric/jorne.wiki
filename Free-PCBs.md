@@ -169,7 +169,7 @@ Free PCBs considering PCBgogo branding, about $7 for 100x100 5 pcs. Shipping is 
 
 Rules:
 
-1. Free PCB is only applicable for FR-4 within 100*100mm, 1~2 layers, and 5~10pcs.
+1. Free PCB is only applicable for FR-4 within 100*100mm, 1..2 layers, and 5..10pcs.
 2. Kindly note that PCBGOGO logo will be printed on the silkscreen layer of the free PCB.
 3. Each user can order free PCB only once.
 4. The final interpretation of this promotion belongs to PCBGOGO. If there is cheating or bucketing,
