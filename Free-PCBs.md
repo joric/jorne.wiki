@@ -163,7 +163,7 @@ Picture | HxW (mm) | Comment
 
 ## PCBgogo
 
-Free PCBs considering PCBgogo branding, about $7 for 100x100 5 pcs. Shipping is NOT free.
+Free PCBs considering PCBgogo branding. Shipping is NOT free, about $7 for 100x100 5 pcs.
 
 * https://www.pcbgogo.com/free-pcb-prptotype.html
 
