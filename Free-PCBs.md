@@ -4,7 +4,7 @@ This article is about free FR4/Aluminum PCBs, see [[Home#elecrow]] for cheap acr
 
 ## ALLPCB
 
-**Up to 100x150mm, 5 pcs allowed (enough for 5 Сorne v2 PCBs). It's totally free, with free shipping. You pay nothing!**
+**Up to 100x150mm, 5 pcs allowed (enough for 5 Сorne v2 PCBs). It's totally free, with FREE SHIPPING. You pay nothing!**
 
 * https://www.allpcb.com/activity/free-pcb-prototype-2021.html (since June 2021, 1 coupon/month for each user).
 
