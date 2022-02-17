@@ -117,6 +117,12 @@ You may also try cutting T400 in half, there's no vital traces on the back side,
 
 There are also other modules you can buy in bulks. They don't look much smaller or cheaper or easier to get than thinkpad modules.
 
+Exotic (e.g. Arabian) keyboards are usually cheaper.
+
+![arab](https://user-images.githubusercontent.com/852547/154567971-1642a77c-8ea2-4079-9c66-71a398ea206a.jpg)
+
+![latin](https://user-images.githubusercontent.com/852547/154567974-8cc5aa21-0444-4acb-a539-ddf2c3082162.jpg)
+
 ### Flexpoint module
 Aka Yoda trackpoint module. Sells for $9-$10.
 
