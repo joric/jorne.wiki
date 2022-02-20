@@ -445,6 +445,7 @@ Alternatives:
 
 A fancy wrist rest, with its own instagram page:
 
+* https://deltahub.io
 * https://www.instagram.com/deltahub.io
 
 ![deltahub](https://user-images.githubusercontent.com/852547/154852628-1ccde8c2-97d0-4fa8-bb4e-3e08248bb73c.jpg)
