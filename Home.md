@@ -443,7 +443,7 @@ Alternatives:
 
 #### Deltahub
 
-A fancy wrist rest, with its own instagram page:
+A fancy wrist rest, with its own instagram page. It costs 70 eur a pair:
 
 * https://deltahub.io
 * https://www.instagram.com/deltahub.io
