@@ -439,6 +439,24 @@ Alternatives:
 * https://www.aliexpress.com/item/1005003565110509.html (ugly one)
 * https://www.aliexpress.com/item/1005002033463732.html (cheap one)
 
+### Wrist Rests
+
+#### Deltahub
+
+A fancy wrist rest, with its own instagram page:
+
+* https://www.instagram.com/deltahub.io
+
+![deltahub](https://user-images.githubusercontent.com/852547/154852628-1ccde8c2-97d0-4fa8-bb4e-3e08248bb73c.jpg)
+
+#### Aliexpress
+
+There are a lot of mouse pads and keyboard pads on Aliexpress that you can use as wrist rests. This one looks interesting but it's only for the right hand:
+
+* https://aliexpress.ru/item/1005002329398554.html
+
+![](https://ae01.alicdn.com/kf/Hf69cc512be054d58b22c6946728e099eO/Ergonomic-Mouse-Pads-Silicon-Gel-Non-Slip-Streamline-Wrist-Rest-Support-Mat-Computer-Mouse-Pad-For.jpg)
+
 ## Alternative layouts
 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne:
