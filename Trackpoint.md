@@ -6,7 +6,7 @@ Trackpoints are the best option if you need mouse control. Unlike joysticks they
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
-There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins do nothing, they are the input pins to pass to the PS/2 output), so just define left and right mouse buttons in your layout.
+There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are INPUT pins to pass to the PS/2 output), so just define left and right mouse buttons in your layout.
 
 
 ## Alternatives
