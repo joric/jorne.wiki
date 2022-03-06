@@ -22,8 +22,6 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are not suit
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 * https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
 
-Miniature blackberry trackballs are the worst. [Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): _due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)._
-
 ![](https://i.imgur.com/yVH0Zcf.jpg)
 
 ## Trackpoints
