@@ -92,9 +92,11 @@ Image | Comments&nbsp;and&nbsp;ordering&nbsp;details | Ordered&nbsp;date | Shipp
 ![sweep](https://user-images.githubusercontent.com/852547/148903743-f3c7e2db-0bdd-4732-b4ef-73e8cf0a3fc9.jpg)| Sweep Half Swept | 2021-11-27 | 2021-12-01 | 2022-01-04 |5
 ![a-dux.jpg](https://user-images.githubusercontent.com/852547/151794499-a3c363eb-57e2-42cc-bbed-7d7d33a0b322.jpg) | A.Dux (0.81mm holes mod) | 2021-12-23 | 2021-12-26 | 2022-01-22 | 5
 
+### Assembled keyboards
+
+Started assembling some boards:
 
 ![photo_2022-02-12_03-39-07](https://user-images.githubusercontent.com/852547/158349598-89de2ceb-9ad9-406a-aa1d-288672196bfd.jpg)
-
 
 ### Capabilities
 
