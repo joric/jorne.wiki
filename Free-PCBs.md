@@ -98,6 +98,8 @@ Started assembling some boards. ALLPCB tolerances seem prety good, choc switches
 
 ![photo_2022-02-12_03-39-07](https://user-images.githubusercontent.com/852547/158349598-89de2ceb-9ad9-406a-aa1d-288672196bfd.jpg)
 
+![photo_2022-02-12_03-50-59](https://user-images.githubusercontent.com/852547/158350139-b57d6003-34cd-4807-ad7f-625d550d32af.jpg)
+
 ### Capabilities
 
 I'm using standard JLCPCB capabilities: 0.127/0.127 min trace/spacing (I usually just go 0.2/0.2), 0.6 mm vias, 0.3 mm drill.
