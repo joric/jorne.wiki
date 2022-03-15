@@ -98,6 +98,8 @@ Started assembling some boards. ALLPCB tolerances seem prety good, choc switches
 
 ![photo_2022-02-12_03-39-07](https://user-images.githubusercontent.com/852547/158349598-89de2ceb-9ad9-406a-aa1d-288672196bfd.jpg)
 
+Choc caps look yellow-ish, probably better buy black ones, see https://github.com/joric/jorne/wiki#bill-of-materials
+
 ![photo_2022-02-12_03-50-59](https://user-images.githubusercontent.com/852547/158350139-b57d6003-34cd-4807-ad7f-625d550d32af.jpg)
 
 ### Capabilities
