@@ -5,7 +5,6 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 * Jorne firmware/layout wiki https://github.com/joric/qmk/wiki/jorne
 * Wiki articles in the reading order: [[Home]], [[Trackpoint]], [[Topre]], [[Status]], [[Archive]], [[Free PCBs]]
 
-
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on.
 
 ## Disclaimer
@@ -19,6 +18,12 @@ Also check out these collections of DIY split keyboards: [mechdb](https://mechdb
 ## TL;DR
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
+
+There are 3 versions of Jorne:
+
+* Jorne 2.1 Classic - supports Cherry MX and Kailh LP switches, soldering only (no hotswap).
+* Jorne 2.1 Cherry - supports Cherry MX and Kailh LP switches, hotswap only.
+* Jorne 3.0 - Non-reversible version (large PCB sheet), Cherry MX switches, hotswap only.
 
 ## 2.1 vs 3.0
 
