@@ -29,7 +29,7 @@ There are 3 versions of Jorne:
 
 3.0 was added as a courtesy to foostan. It uses 2 different PCBs on a large sheet, 2 types of LEDs and south-facing switches.
 
-* I don't really like 3.0 because it's way more expensive than 2.1. You can try [[Free PCBs]] for 2.1 but 3.0 sheets are too large.
+* I don't really like 3.0 because it costs way more than 2.1. You can try [[Free PCBs]] for 2.1 but 3.0 sheets are too large.
 * 3.0 needs two types of LEDs, so more parts also cost you more. SK6812MINI-E are easier to solder, but not by much.
 * Most RGB caps have legends in the top half and don't work with south-facing switches (they block 90% of the light).
 
