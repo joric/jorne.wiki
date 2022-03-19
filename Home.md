@@ -21,9 +21,9 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 
 There are 3 versions of Jorne:
 
-* Jorne 2.1 Classic - supports Cherry MX and Kailh LP switches, soldering only (no hotswap).
-* Jorne 2.1 Cherry - supports Cherry MX and Kailh LP switches, hotswap only.
-* Jorne 3.0 - Non-reversible version (large PCB sheet), Cherry MX switches, hotswap only.
+* Jorne 2.1 Classic - reversible PCBs, Cherry MX / Kailh LP switches, soldering only (no hotswap).
+* Jorne 2.1 Cherry - reversible PCBs, Cherry MX / Kailh LP switches, hotswap only.
+* Jorne 3.0 - non-reversible PCB (left / right), Cherry MX switches, hotswap only.
 
 ## 2.1 vs 3.0
 
