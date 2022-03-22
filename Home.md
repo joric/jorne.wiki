@@ -19,7 +19,7 @@ Also check out these collections of DIY split keyboards: [mechdb](https://mechdb
 
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
 
-There are 3 base versions of Jorne:
+There are 3 base versions of Jorne (all 44 keys, all RGB):
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, Cherry MX / Kailh LP switches, soldering only (no hotswap). Cheapest.
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, Cherry MX switches only, Cherry MX hotswap sockets only, hotswap-only.
