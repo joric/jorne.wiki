@@ -23,7 +23,7 @@ There are 3 base versions of Jorne (all 44 keys, all RGB):
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, Cherry MX / Kailh LP switches, soldering only (no hotswap). Cheapest.
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, Cherry MX hotswap sockets only (Kailh LP switches are NOT supported).
-* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), Cherry MX hotswap sockets only (south-facing). Expensive.
+* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), Cherry MX hotswap sockets only (south-facing). LP not supported.
 
 ## 2.1 vs 3.0
 
