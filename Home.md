@@ -22,8 +22,8 @@ Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/jo
 There are 3 base versions of Jorne:
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, Cherry MX / Kailh LP switches, soldering only (no hotswap). Cheapest.
-* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap-only, Cherry MX switches only, Cherry MX hotswap sockets only.
-* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), hotswap-only, Cherry MX only, south-facing. Expensive.
+* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, Cherry MX switches only, Cherry MX hotswap sockets only, hotswap-only.
+* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), south-facing, Cherry MX only, hotswap-only. Expensive.
 
 ## 2.1 vs 3.0
 
