@@ -515,3 +515,4 @@ Steel plates and other files moved to a separate article, [[Archive]]. Also see 
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
 * https://www.40percent.club/2016/07/diodes.html
+* [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
