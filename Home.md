@@ -323,6 +323,10 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 
 Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders). Also cuts acrylic, steel, makes injection molding (ask for a quote at info@bestcreating.com).
 
+Used for custom Corne cases by @bizunov. Costed about $200 total. Files are closed source. 
+
+![photo_2020-01-15_21-37-22](https://user-images.githubusercontent.com/852547/160249871-eb461836-edb1-4553-a211-616da7976df6.jpg)
+
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
 
 ### Factory-made Cases
