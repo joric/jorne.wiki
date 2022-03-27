@@ -110,7 +110,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 You need different LEDs for different versions (you have to solder ambient LEDs first, they use the same strip):
 
-* Jorne V2.1: all leds are the same SK6812MINI, you need 56 (12 ambient + 44 per-key).
+* Jorne V2.1: all leds are the same SK6812-MINI, you need 56 (12 ambient + 44 per-key).
 * Jorne V3: 2 types of LEDs: 12 WS2812B (ambient) + 44 SK6812MINI-E (per-key)
 
 LEDs are chained, order can't be skipped without a jumper wire. Jorne adds LED 28 on the pinky key, LED mapping:
