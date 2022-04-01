@@ -102,6 +102,10 @@ Choc caps look yellow-ish, probably better buy black ones, see https://github.co
 
 ![photo_2022-02-12_03-50-59](https://user-images.githubusercontent.com/852547/158350139-b57d6003-34cd-4807-ad7f-625d550d32af.jpg)
 
+Jorne Classic with FR4 Plate and Backlit ABS Keycaps
+
+![photo_2021-08-15_16-41-15](https://user-images.githubusercontent.com/852547/161268415-2aa80ac6-5aa4-4df5-a487-4820646231f2.jpg)
+
 ### Capabilities
 
 I'm using standard JLCPCB capabilities: 0.127/0.127 min trace/spacing (I usually just go 0.2/0.2), 0.6 mm vias, 0.3 mm drill.
