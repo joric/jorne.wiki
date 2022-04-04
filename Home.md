@@ -25,7 +25,7 @@ There are 3 base versions of Jorne (all 44 keys, all RGB):
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap only (needs Cherry MX sockets, no LP support), north-facing.
 * [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), hotswap only (Cherry MX, no LP support), south-facing.
 
-Firmware is here: https://github.com/joric/qmk/wiki/jorne
+Jorne firmware is here (it's the same for all the versions): https://github.com/joric/qmk/wiki/jorne
 
 ## 2.1 vs 3.0
 
