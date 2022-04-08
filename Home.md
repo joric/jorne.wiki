@@ -350,7 +350,7 @@ You can also buy glass screen protectors separately on Keyhive (there are LOTS o
 
 ![spider](https://user-images.githubusercontent.com/852547/152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1.jpg)
 
-#### Aliexpress
+#### Aliexpress case
 
 ![Jorne-Corne-case-for-ergo-split-DIY-keyboard-plastic-3D-printing-3D-printing-Keyboard-keyboard-case (1)](https://user-images.githubusercontent.com/852547/162370004-e6e975f5-b377-4b03-868a-36989cc5445e.jpg)
 
@@ -360,7 +360,7 @@ You can also buy glass screen protectors separately on Keyhive (there are LOTS o
 
 Jorne 3d printed case by CaseKraken Store. Aliexpress link:
 
-* https://aliexpress.ru/item/1005004001860235.html
+* https://www.aliexpress.com/item/1005004001860235.html
 
 #### Jorne Keyboard Hi-Pro Case
 
