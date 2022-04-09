@@ -432,7 +432,7 @@ There are a few solutions aside from tilted/tenting case
 
 #### Manfrotto Pocket Tripod
 
-* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod). People claim it's very stable.
+* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod). People claim it's rigid.
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
 
