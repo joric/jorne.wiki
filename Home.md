@@ -27,7 +27,7 @@ There are 3 base versions of Jorne (all 44 keys, all RGB):
 
 Jorne firmware is here (it's the same for all the versions): https://github.com/joric/qmk/wiki/jorne
 
-The main idea of Jorne is that it turns into a 100% geniune Corne if you mechanically remove the extra keys.
+The idea of Jorne is that it turns into a 100% Corne (same schematic) if you mechanically remove the extra keys.
 
 ## 2.1 vs 3.0
 
