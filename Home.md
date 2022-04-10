@@ -14,7 +14,9 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 [![](https://i.imgur.com/6powZ1H.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
 ## TL;DR
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings), pay something. Read this wiki for two weeks. Get your PCBs in the mail. There are 3 base versions of Jorne (all 44 keys, all RGB):
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
+
+In case you're wondering, there are 3 base versions of Jorne (all 44 keys, all RGB):
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, soldering only (no hotswap), Cherry MX or Kailh LP, north-facing. Cheapest.
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap only (needs Cherry MX sockets, no LP support), north-facing.
