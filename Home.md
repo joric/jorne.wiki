@@ -16,13 +16,15 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 ## TL;DR
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
 
-The main idea behind Jorne is that it turns into a 100% Corne (same schematic) if you mechanically remove the extra keys. In case you're wondering what else is there, there are 3 base versions of Jorne (all 44 keys, all RGB):
+In case you're wondering what else is there, there are 3 base versions of Jorne (all 44 keys, all RGB):
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, soldering only (no hotswap), Cherry MX or Kailh LP, north-facing. Cheapest.
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap only (needs Cherry MX sockets, no LP support), north-facing.
 * [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), hotswap only (Cherry MX, no LP support), south-facing.
 
-Jorne firmware (supports extra keys) is here (it's the same for all the versions): https://github.com/joric/qmk/wiki/jorne
+The main idea behind Jorne is that it turns into a 100% Corne (same schematic) if you mechanically remove the extra keys.
+
+* Jorne firmware (supports extra keys) is here (it's the same for all the versions): https://github.com/joric/qmk/wiki/jorne
 
 ## 2.1 vs 3.0
 
