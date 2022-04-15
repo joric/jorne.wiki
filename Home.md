@@ -81,7 +81,7 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
 
-![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
+![jorne_standoffs](https://user-images.githubusercontent.com/852547/163595754-12ad0bda-f5cf-4a2b-a4be-3b645c60a341.PNG)
 
 * **Use metal or FR4 plate for the hotswap version. MX switches need 1.5 mm (Choc switches need 1.2 mm)!**
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
