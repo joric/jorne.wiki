@@ -77,6 +77,8 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 * [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
 * [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
+## Side-view
+
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
