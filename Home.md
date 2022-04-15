@@ -81,7 +81,7 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 
 
 ![jorne-standoffs](https://i.imgur.com/5Z4Yo7h.jpg)
 
-* **Use 1.5mm metal or FR4 plate for the hotswap version, switches won't snap onto plates thicker than 1.5 mm!**
+* **Use metal or FR4 plate for the hotswap version. MX switches need 1.5 mm (Choc switches need 1.2 mm)!**
 * **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use steel or aluminum for the 1.5mm plate.**
 * **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
