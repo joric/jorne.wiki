@@ -209,16 +209,20 @@ Video by Germ @ gboards.ca:
 
 ### PMW3360DM-T2QU
 
+#### Keyball46
+
+Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756) (breakout PCB is closed source, needs special keyboard, uses [PMW3360DM-T2QU](https://www.aliexpress.com/af/PMW3360DM%25252dT2QU.html) $10 sensor they you can buy on Aliexpress, same as in Ploopy mouse:
+
+* https://github.com/Yowkees/keyball/blob/main/keyball46/doc/rev1/buildguide_jp.md
+
+![image](https://user-images.githubusercontent.com/852547/123711276-a973f480-d889-11eb-945b-babc024f31fe.png)
+
 #### Ploopy mouse
 
-Aka The Ploopy Trackball, released under GPLv3.
+Aka The Ploopy Trackball, released under GPLv3. It uses the same PMW3360DM-T2QU sensor.
 
 * https://github.com/ploopyco/classic-trackball
 * https://github.com/ploopyco/classic-trackball/wiki
-
-[![image](https://user-images.githubusercontent.com/852547/126976591-7d2c1674-2c75-49c9-9589-a3e1d08c56b8.png)](https://github.com/ploopyco/classic-trackball/wiki/3.-Enclosure-assembly#step-22-all-done)
-
-It uses PMW3360DM-T2QU sensor that you can buy on aliexpress for about $10.
 
 ![image](https://user-images.githubusercontent.com/852547/163656878-a3fa7562-6ccb-4429-aed0-509e6a88e7de.png)
 
@@ -232,14 +236,6 @@ There is also a thumb version of ploopy mouse:
 * https://github.com/ploopyco/thumb-trackball/wiki/Ploopy-Thumb-Trackball-Kit-Assembly
 
 ![ploopy-thumb](https://i.redd.it/gs0yd75lbtr71.jpg)
-
-#### Keyball46
-
-Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756) (breakout PCB is closed source, needs special keyboard, uses [PMW3360DM-T2QU](https://www.aliexpress.com/af/PMW3360DM%25252dT2QU.html) sensor, same as in Ploopy mouse:
-
-* https://github.com/Yowkees/keyball/blob/main/keyball46/doc/rev1/buildguide_jp.md
-
-![image](https://user-images.githubusercontent.com/852547/123711276-a973f480-d889-11eb-945b-babc024f31fe.png)
 
 ## Encoders
 
