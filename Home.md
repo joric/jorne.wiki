@@ -80,7 +80,7 @@ Aside from the BOM above you may try other screws:
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
-Picture: Jorne with 3mm acrylic case and tenting made from M5 screws, uses M2 countersink screws and 6mm brass standoffs.
+Picture: Jorne with 3mm acrylic case and tenting made from M5 screws (2x30mm and 2x16mm), M2 countersink screws and 6mm standoffs.
 
 ## Side view
 
