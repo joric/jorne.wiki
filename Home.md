@@ -81,6 +81,8 @@ Aside from the BOM above you may try other screws:
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
+Picture: Jorne with tilting/tenting made from M5 screws, it also uses M2 countersink screws and m2 brass inserts.
+
 ## Side view
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
