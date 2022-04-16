@@ -71,7 +71,7 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 ### Optional Screws
 
-I personally do NOT recommend tiliting/tinting cases, they are very prone to caving in (especially acrylic).
+I personally do NOT recommend tiliting/tinting cases, they are very prone to cracking and caving in (especially acrylic).
 
 * [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
 * [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
