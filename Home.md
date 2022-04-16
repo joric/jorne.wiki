@@ -71,6 +71,7 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 ### Screws
 
+Just to reiterate what screws you may need (refer to the BOM above for quantities):
 
 * [M2 and M5 hexagon screws, lot of types](https://aliexpress.ru/item/32970872802.html)
 * [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
