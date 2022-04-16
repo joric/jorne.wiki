@@ -73,7 +73,7 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 I personally do NOT recommend tiliting/tinting cases, they are very prone to caving in (especially acrylic).
 
-* [M2 and M5 hexagon screws, lot of types](https://aliexpress.ru/item/32970872802.html)
+* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
 * [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
 * [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
