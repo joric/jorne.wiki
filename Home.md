@@ -79,6 +79,8 @@ Aside from the BOM above you may try other screws:
 * [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
 * [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
+![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
+
 ## Side view
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
@@ -296,8 +298,6 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 * [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
-
-![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
 ### GDCTECH
 
