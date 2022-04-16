@@ -72,6 +72,8 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 ### Screws
 
+Aside from the BOM above you may try other screws:
+
 * [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), if you're not using tilting/tenting.
 * [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
