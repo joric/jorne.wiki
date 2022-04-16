@@ -1,4 +1,4 @@
-Trackpoints are the best option if you need mouse control. Unlike joysticks they don't physically move, they react to pressure, and much more precise and take less space than trackpads (miniature blackberry trackballs are the worst, they were made for navigating a grid). It's confirmed that Lenovo trackpoints work both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article).
+Trackpoints are the best option if you need mouse control. Unlike joysticks they don't physically move, they react to pressure, they are much more precise and take less space than trackpads (miniature blackberry trackballs are the worst, they were made for navigating a grid). It's confirmed that Lenovo trackpoints work both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article).
 
 ## Video
 
