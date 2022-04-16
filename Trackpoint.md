@@ -211,7 +211,7 @@ Video by Germ @ gboards.ca:
 
 #### Keyball46
 
-Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756) (breakout PCB is closed source, needs special keyboard, uses [PMW3360DM-T2QU](https://www.aliexpress.com/af/PMW3360DM%25252dT2QU.html) $10 sensor they you can buy on Aliexpress, same as in Ploopy mouse:
+Injection molded Trackball by [Yowkees](https://mobile.twitter.com/Yowkees/status/1392433010054602756) (breakout PCB is closed source), needs special keyboard, uses [PMW3360DM-T2QU](https://www.aliexpress.com/af/PMW3360DM%25252dT2QU.html) $10 sensor they you can buy on Aliexpress, same as in Ploopy mouse (it's open specs and it's supported by QMK):
 
 * https://github.com/Yowkees/keyball/blob/main/keyball46/doc/rev1/buildguide_jp.md
 
