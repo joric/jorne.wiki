@@ -86,7 +86,7 @@ I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. Y
 
 Chicago screws (10 mm, acrylic case 3 mm):
 
-![Chicago](https://user-images.githubusercontent.com/852547/163886252-baa89735-f682-49c3-888f-03ee4c1e6f96.jpg)
+![Chicago](https://user-images.githubusercontent.com/852547/163886356-d466a164-5f1c-4483-b224-9a9c3a0987d5.jpg)
 
 ## Side view
 
