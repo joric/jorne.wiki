@@ -84,7 +84,7 @@ I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. Y
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
-Chicago screws (10 mm, acrylic case 3 mm):
+Chicago screws (M5x10 mm, acrylic case 3 mm):
 
 ![Chicago](https://user-images.githubusercontent.com/852547/163886356-d466a164-5f1c-4483-b224-9a9c3a0987d5.jpg)
 
