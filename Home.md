@@ -80,7 +80,7 @@ I personally do NOT recommend tiliting/tinting cases, they are very prone to cra
 * [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
 * [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
 
-3mm acrylic case, uses M2 countersink screws and 6mm standoffs, tenting made from M5 screws (2x30mm and 2x16mm).
+3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
