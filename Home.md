@@ -84,6 +84,10 @@ I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. Y
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
+Chicago screws:
+
+![chicago](https://user-images.githubusercontent.com/852547/163883506-7936a45f-5bd1-4a30-846c-654e501fc76c.jpg)
+
 ## Side view
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
