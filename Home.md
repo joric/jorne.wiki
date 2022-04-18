@@ -22,7 +22,7 @@ In case you're wondering what else is there, there are 3 base versions of Jorne 
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap only (needs Cherry MX sockets, no LP support), north-facing.
 * [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), hotswap only (Cherry MX, no LP support), south-facing.
 
-The idea behind Jorne is that it turns into a Corne (same schematic/dimensions) if you mechanically remove the extra keys.
+The idea behind Jorne is that it turns into Corne (same schematic/dimensions) if you mechanically remove the extra keys.
 
 * Jorne firmware (supports extra keys) is here (it's the same for all the versions): https://github.com/joric/qmk/wiki/jorne
 
