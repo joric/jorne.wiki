@@ -4,7 +4,7 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 
 * Jorne firmware/layout wiki https://github.com/joric/qmk/wiki/jorne
 * Wiki articles in the reading order: [[Home]], [[Trackpoint]], [[Topre]], [[Status]], [[Archive]], [[Free PCBs]]
-ti
+
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki) about a wireless controller I'm working on. Also see [MechDB](https://mechdb.net/keyboards?controller=Pro%20Micro), [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards).
 
 ## Disclaimer
