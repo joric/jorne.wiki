@@ -25,6 +25,8 @@ Most of those blackberry trackballs and trackpads and PSP joysticks are not suit
 
 ## Trackpoints
 
+I would really recommend R61 Trackpoint, it comes in 2 parts naturally.
+
 * https://deskthority.net/wiki/TrackPoint_Hardware (Deskthority wiki)
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
