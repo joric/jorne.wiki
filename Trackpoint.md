@@ -2,12 +2,11 @@ Trackpoints are the best option if you need mouse control. Unlike joysticks they
 
 ## Video
 
-[![](https://i.ytimg.com/an_webp/n0glg52_nSw/mqdefault_6s.webp?du=3000&sqp=CLCN_pIG&rs=AOn4CLDanfkzN3V1yPYAy2nGWAEAbqCLhw)](https://youtu.be/n0glg52_nSw)
+[![](http://img.youtube.com/vi/n0glg52_nSw/hqdefault.jpg)](https://youtu.be/n0glg52_nSw)
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are INPUT pins to pass to the trackpoint PS/2 output), so just define left and right mouse buttons in your layout.
-
 
 ## Alternatives
 
