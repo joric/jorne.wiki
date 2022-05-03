@@ -88,9 +88,7 @@ Chicago screws (M5x10 mm, acrylic case 3 mm):
 
 ![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
 
-what is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
-
-![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
+Also see [#tilting-tenting].
 
 ## Side view
 
@@ -434,9 +432,13 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 * https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
 * https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate
 
-### Tenting
+### Tilting/Tenting
 
-There are a few solutions aside from tilted/tenting case
+What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
+
+![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
+
+There are a few solutions aside from tilted/tenting case:
 
 #### Ergodox-EZ Legs
 
