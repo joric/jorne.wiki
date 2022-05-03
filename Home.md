@@ -259,6 +259,8 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
+
+
 ## Cases
 
 ### Elecrow
@@ -434,13 +436,13 @@ You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic ca
 
 There are a few solutions aside from tilted/tenting case:
 
-#### Ergodox-EZ Legs
+### Ergodox-EZ Legs
 
 * https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs, they cost $45 + shipping for a set of 6)
 
 ![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
 
-#### Manfrotto Pocket Tripod
+### Manfrotto Pocket Tripod
 
 * https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod). People claim it's rigid.
 
@@ -454,13 +456,13 @@ Video:
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
 
-#### Speaker Bumpers
+### Speaker Bumpers
 
 * https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
 
 ![](https://i.imgur.com/8XDR46h.jpg)
 
-#### Phone Stands
+### Phone Stands
 
 ![photo_2021-12-21_14-11-38](https://user-images.githubusercontent.com/852547/146903661-d3221068-cb46-4434-83bf-e38b8ababb05.jpg)
 
@@ -475,9 +477,9 @@ Alternatives:
 * https://www.aliexpress.com/item/1005003565110509.html (ugly one)
 * https://www.aliexpress.com/item/1005002033463732.html (cheap one)
 
-### Wrist Rests
+## Wrist Rests
 
-#### Deltahub
+### Deltahub
 
 A fancy wrist rest, with its own instagram page. It costs 70 eur a pair:
 
@@ -486,7 +488,7 @@ A fancy wrist rest, with its own instagram page. It costs 70 eur a pair:
 
 ![deltahub](https://user-images.githubusercontent.com/852547/154852628-1ccde8c2-97d0-4fa8-bb4e-3e08248bb73c.jpg)
 
-#### Aliexpress
+### Aliexpress
 
 There are a lot of mouse pads and keyboard pads on Aliexpress that you can use as wrist rests. This one looks interesting but it's only for the right hand:
 
@@ -497,7 +499,6 @@ There are a lot of mouse pads and keyboard pads on Aliexpress that you can use a
 ## Alternative layouts
 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne:
-
 
 * https://github.com/aroum/Watchman-layouts
 
