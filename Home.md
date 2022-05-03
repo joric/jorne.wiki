@@ -88,7 +88,7 @@ Chicago screws (M5x10 mm, acrylic case 3 mm):
 
 ![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
 
-Also see [[#tiltingtenting]].
+Also see [[Home#tiltingtenting]].
 
 ## Side view
 
