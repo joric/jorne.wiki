@@ -67,27 +67,6 @@ Note you cannot hotswap Chocs on Jorne, there's no PCB for Choc sockets, so sold
 
 If you want Space Invaders switches, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total ([GH](https://deskthority.net/viewtopic.php?f=2&t=25763)), join discord here: https://discord.gg/9FTQhfV7uq
 
-## Optional Screws
-
-I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
-
-* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
-* [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
-* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
-* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
-* [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
-* [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
-
-3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
-
-![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
-
-You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
-
-![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
-
-Also see [Tilting/Tenting](/joric/jorne/wiki#tiltingtenting).
-
 ## Side view
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
@@ -435,6 +414,23 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
 
 ![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
+
+I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
+
+* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
+* [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
+* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
+* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
+* [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
+* [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
+
+3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
+
+![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
+
+You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
+
+![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
 
 There are a few solutions aside from tilted/tenting case:
 
