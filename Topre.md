@@ -1,3 +1,9 @@
+## Corne EC Revival
+
+New! There's an open-source Corne version:
+
+* https://github.com/Cipulot/CorneECRevival
+
 ## Topre Helix
 
 **New!** There's an opensource Topre PCB for Helix, https://github.com/ginjake/ec_helix_build that kind of works (need straight plate and more attachment points). Supports Realforce, NIZ, HHKB switches. Has full building manual (in Japanese).
