@@ -71,7 +71,7 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 ## Optional Screws
 
-I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. You may use Chicago screws to lay them flat.
+I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking.
 
 * [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
 * [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
@@ -84,7 +84,7 @@ I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. Y
 
 ![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
 
-Chicago screws (M5x10 mm, acrylic case 3 mm):
+You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
 
 ![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
 
