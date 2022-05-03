@@ -160,7 +160,7 @@ Note that old LEDs with a large chip may light up if there's no data so better b
 
 [![](https://img.youtube.com/vi/tOkUNVnuroQ/maxresdefault.jpg)](https://youtu.be/tOkUNVnuroQ)
 
-## PCB/Case Manufacturers
+## PCB Manufacturers
 
 ### JLCPCB
 
