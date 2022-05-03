@@ -409,7 +409,7 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 * https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
 * https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate
 
-### Tilting/Tenting
+## Tilting/Tenting
 
 What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
 
