@@ -1,8 +1,10 @@
 ## Corne EC Revival
 
-New! There's an open-source Corne version:
+New! There's an open-source Corne version made in KiCad:
 
 * https://github.com/Cipulot/CorneECRevival
+
+![corne_hold](https://user-images.githubusercontent.com/852547/166561905-d261ea2c-db41-4e65-8a37-5ee66836a501.jpg)
 
 ## Topre Helix
 
