@@ -259,7 +259,71 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
+## Tilting/Tenting
 
+What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
+
+![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
+
+I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
+
+* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
+* [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
+* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
+* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
+* [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
+* [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
+
+3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
+
+![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
+
+You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
+
+![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
+
+There are a few solutions aside from tilted/tenting case:
+
+### Ergodox-EZ Legs
+
+* https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs, they cost $45 + shipping for a set of 6)
+
+![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
+
+### Manfrotto Pocket Tripod
+
+* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod). People claim it's rigid.
+
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
+
+Video:
+
+[![](http://img.youtube.com/vi/5c4P5cO1tKk/hqdefault.jpg)](https://youtu.be/5c4P5cO1tKk)
+
+* https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucks for the tripod)
+
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
+
+### Speaker Bumpers
+
+* https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
+
+![](https://i.imgur.com/8XDR46h.jpg)
+
+### Phone Stands
+
+![photo_2021-12-21_14-11-38](https://user-images.githubusercontent.com/852547/146903661-d3221068-cb46-4434-83bf-e38b8ababb05.jpg)
+
+![photo_2021-12-21_14-11-23](https://user-images.githubusercontent.com/852547/146903692-6517f8b0-f735-499a-82f3-d8c249fdb015.jpg)
+
+These stepless steel phone stands. The manufacturer is called "BSOON", the rest is from German Amazon so it probably won't help you much (assuming you're not in Germany). But it's also available on AliExpress. It's a very sturdy hinge, it holds ipad pro 12.9 without trouble.
+
+* https://www.aliexpress.com/item/1005001861368415.html
+
+Alternatives:
+
+* https://www.aliexpress.com/item/1005003565110509.html (ugly one)
+* https://www.aliexpress.com/item/1005002033463732.html (cheap one)
 
 ## Cases
 
@@ -410,72 +474,6 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 * https://github.com/Bastardkb/TBK-Mini (wireless: https://redd.it/mkibr1), PCBs are NOT opensouce https://bastardkb.com
 * https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
 * https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate
-
-## Tilting/Tenting
-
-What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
-
-![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
-
-I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
-
-* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
-* [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
-* [M2 countersink screws](https://www.aliexpress.com/item/32950593680.html) (or [M2 laptop screws](https://www.aliexpress.com/item/32976056190.html) if you hate countersinking)
-* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
-* [Chrome M2 hexagon screws](https://aliexpress.com/item/32990350554.html) (M2 10mm or 6mm), they are just nice.
-* [M2 nuts/inserts](https://www.aliexpress.com/item/32595518584.html) for 3d printed cases.
-
-3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
-
-![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
-
-You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
-
-![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
-
-There are a few solutions aside from tilted/tenting case:
-
-### Ergodox-EZ Legs
-
-* https://ergodox-ez.com/products/tilt-tent-kit (Ergodox-EZ legs, they cost $45 + shipping for a set of 6)
-
-![](https://cdn.shopify.com/s/files/1/1152/3264/products/IMG_5672_x0x1_6c0cb3bc-c559-4826-9ee1-546a40739c80.jpg)
-
-### Manfrotto Pocket Tripod
-
-* https://splitkb.com/products/manfrotto-pocket-tripod (this is essentially a low profile photo tripod). People claim it's rigid.
-
-![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Unfolded.jpg)
-
-Video:
-
-[![](http://img.youtube.com/vi/5c4P5cO1tKk/hqdefault.jpg)](https://youtu.be/5c4P5cO1tKk)
-
-* https://splitkb.com/collections/keyboard-parts/products/tenting-puck (tenting pucks for the tripod)
-
-![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/Puck_Silver_Double.jpg)
-
-### Speaker Bumpers
-
-* https://www.amazon.com/Extender-Speakers-amplifiers-Appliance-Bumpers/dp/B07PDJ7T71 (self-adhesive tall bumpers)
-
-![](https://i.imgur.com/8XDR46h.jpg)
-
-### Phone Stands
-
-![photo_2021-12-21_14-11-38](https://user-images.githubusercontent.com/852547/146903661-d3221068-cb46-4434-83bf-e38b8ababb05.jpg)
-
-![photo_2021-12-21_14-11-23](https://user-images.githubusercontent.com/852547/146903692-6517f8b0-f735-499a-82f3-d8c249fdb015.jpg)
-
-These stepless steel phone stands. The manufacturer is called "BSOON", the rest is from German Amazon so it probably won't help you much (assuming you're not in Germany). But it's also available on AliExpress. It's a very sturdy hinge, it holds ipad pro 12.9 without trouble.
-
-* https://www.aliexpress.com/item/1005001861368415.html
-
-Alternatives:
-
-* https://www.aliexpress.com/item/1005003565110509.html (ugly one)
-* https://www.aliexpress.com/item/1005002033463732.html (cheap one)
 
 ## Wrist Rests
 
