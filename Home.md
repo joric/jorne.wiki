@@ -38,7 +38,7 @@ The idea behind Jorne is that it turns into Corne (same schematic/dimensions) if
 
 Aliexpress Saver shipping is combined with the Standard shipping now, so use Saver where possible to get everyhing at once.
 
-Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instructions | Need | Buy
+Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instructions | Need | Store
 --|--|:-:|:-:
 ![Pro Micro](https://ae01.alicdn.com/kf/H6a44f31e315d491884e76b8e781cf810E/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)|Pro Micros (18mm wide, need 2). Black MicroUSB (recommended) and blue USB-C are compatible with the [Spring pin headers](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers), purple USB-C and blue MicroUSB are not (holes >0.85mm). | 2 | [Aliexpress](https://www.aliexpress.com/item/32840365436.html)
 ![1N5819 SOD-123](https://ae01.alicdn.com/kf/H123c319600024bce842f40f5857b6fb5W/100pcs-SMD-diode-0805-SOD-123-1N5819-1N4007-1N4148-SOD123-SOD-323-1206-1N4148WS-1N5819WS-B5819WS.jpg_Q90.jpg_.webp)|1N4148 (LL4148 substitute in SMD package). I personally use small 1N5819 in SOD-323 both in Jorne and nRFMicro, they work fine. You can use large 1N4148 in SOD-123, they're much easier to solder.|44|[Aliexpress (Yanxy)](https://www.aliexpress.com/item/32849879904.html)
