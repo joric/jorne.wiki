@@ -503,12 +503,6 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ![](https://i.imgur.com/lEEkaxx.png)
 
-## Testimonials
-
-* http://xahlee.info/kbd/corne_jorne_keyboard.html
-* https://github.com/BenRoe/awesome-mechanical-keyboard
-* https://habr.com/ru/post/526338/
-
 ## Hall of fame
 
 ![](https://i.imgur.com/fxcWiB4.jpg)
@@ -538,6 +532,12 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 ## Archive
 
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
+
+## Testimonials
+
+* http://xahlee.info/kbd/corne_jorne_keyboard.html
+* https://github.com/BenRoe/awesome-mechanical-keyboard
+* https://habr.com/ru/post/526338/
 
 ## References
 
