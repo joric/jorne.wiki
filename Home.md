@@ -69,7 +69,7 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 ## Side view
 
-PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, IT'S UP TO SCALE, GRID IS 1x1 mm.
+PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
 
 ![jorne_standoffs](https://user-images.githubusercontent.com/852547/163595754-12ad0bda-f5cf-4a2b-a4be-3b645c60a341.PNG)
 
