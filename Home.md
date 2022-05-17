@@ -63,7 +63,7 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/MBK_Planck_Tiles_7d7aad5d-8859-4736-81c2-f955a762b8a5_452x300_crop_center.jpg?v=1610736043)|Optional Expensive MBK choc (LP) keycaps ([Corne-ish Zen](https://lowprokb.ca/) uses them)|44|[SplitKB](https://splitkb.com/products/mbk-choc-low-profile-keycaps) [Littlekeyboards](https://www.littlekeyboards.com/products/mbk-choc-low-profile-keycaps) [Boardsource](https://boardsource.xyz/store/5f6ef2d68e3bf05ab838f918)
 ![](https://booth.pximg.net/d7445e33-4e86-4a54-a020-f42e746f736a/i/1359717/8ffe8709-51c7-41ad-a57f-94d545ec52aa_base_resized.jpg)|Optional Expensive MDA VoID, MX keycaps with 1u Raise/Lower, made especially for 40% keyboards, $78 + shipping (use https://zenmarket.jp for shipping) |1|[Booth.pm](https://booth.pm/ja/items/1359717)
 
-Note you cannot hotswap Chocs on Jorne, there's no PCB for Choc sockets, so soldering only.
+Note you cannot hotswap Chocs (Kailh LP) switches on Jorne, there's no PCB for Choc sockets, so soldering only.
 
 If you want Space Invaders switches, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total ([GH](https://deskthority.net/viewtopic.php?f=2&t=25763)), join discord here: https://discord.gg/9FTQhfV7uq
 
