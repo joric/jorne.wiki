@@ -421,7 +421,7 @@ What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/3600197
 
 I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
 
-* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (see BOM above for quantities)
+* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (M5, 2 x 30mm and 2 x 16mm)
 * [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
 * [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
 
