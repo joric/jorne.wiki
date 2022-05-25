@@ -408,6 +408,8 @@ plate | backplate
 
 ![photo_2021-07-27_19-14-17](https://user-images.githubusercontent.com/852547/169654367-a33fd1a5-eade-48bb-901d-c88fa89dd855.jpg)
 
+#### Misc
+
 Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless controllers and ZMK, namely:
 
 * https://github.com/Bastardkb/TBK-Mini (wireless: https://redd.it/mkibr1), PCBs are NOT opensouce https://bastardkb.com
