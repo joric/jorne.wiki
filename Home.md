@@ -339,9 +339,6 @@ You can also buy glass screen protectors separately on Keyhive (there are LOTS o
 
 ![spider](https://user-images.githubusercontent.com/852547/152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1.jpg)
 
-![photo_2021-07-27_19-12-18](https://user-images.githubusercontent.com/852547/169654365-459e3893-b123-4f95-b25e-fb8a051b0e6b.jpg)
-
-![photo_2021-07-27_19-14-17](https://user-images.githubusercontent.com/852547/169654367-a33fd1a5-eade-48bb-901d-c88fa89dd855.jpg)
 
 #### Aliexpress case
 
@@ -407,11 +404,17 @@ plate | backplate
 
 ![](https://i.imgur.com/qXu77sb.jpg)
 
+![photo_2021-07-27_19-12-18](https://user-images.githubusercontent.com/852547/169654365-459e3893-b123-4f95-b25e-fb8a051b0e6b.jpg)
+
+![photo_2021-07-27_19-14-17](https://user-images.githubusercontent.com/852547/169654367-a33fd1a5-eade-48bb-901d-c88fa89dd855.jpg)
+
 Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless controllers and ZMK, namely:
 
 * https://github.com/Bastardkb/TBK-Mini (wireless: https://redd.it/mkibr1), PCBs are NOT opensouce https://bastardkb.com
 * https://github.com/Bastardkb/Skeletyl (there's a tenting base in the [V2-tenting-base](https://github.com/Bastardkb/Skeletyl/tree/main/V2-tenting-base) branch)
 * https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate
+
+![bastardkb](https://github.com/Bastardkb/TBK-Mini/blob/master/pics/5.JPG?raw=true)
 
 ## Tilting/Tenting
 
