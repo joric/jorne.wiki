@@ -554,4 +554,3 @@ Steel plates and other files moved to a separate article, [[Archive]]. Also see 
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
 * https://www.40percent.club/2016/07/diodes.html
 * [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
-* Wireless-only Jorne clone by Raphael: https://github.com/yumagulovrn/dao-choc-ble
