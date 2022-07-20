@@ -5,7 +5,7 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 * Jorne firmware/layout wiki https://github.com/joric/qmk/wiki/jorne
 * Wiki articles in the reading order: [[Home]], [[Trackpoint]], [[Topre]], [[Status]], [[Archive]], [[Free PCBs]]
 
-Also check out my [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki). Also see [MechDB](https://mechdb.net/keyboards?controller=Pro%20Micro), [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble), [Nijuni](https://github.com/krikun98/nijuni), [Jorian840](https://github.com/krikun98/jorian840).
+Also check out my [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki). Also see [MechDB](https://mechdb.net/keyboards?controller=Pro%20Micro), [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble), [Nijuni (RT-22)](https://github.com/krikun98/nijuni), [Jorian840](https://github.com/krikun98/jorian840).
 
 ## Disclaimer
 
