@@ -520,13 +520,13 @@ Also see (always check sizes before cutting, e.g. add outer size of the sheet or
 
 ![](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
 
-Cursed 40% jorne-moonlander from @nevenkitasuno:
-
-![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
-
 Look, ma, no cutouts! (By ALLPCB, https://github.com/joric/jorne/wiki/Free-PCBs):
 
-![solid-plate](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
+![no-cutouts](https://user-images.githubusercontent.com/852547/181705172-11c45d1f-cb28-46e9-93f0-d51413d7e851.jpg)
+
+Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve):
+
+![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
 
 ## Equipment
 
