@@ -524,7 +524,7 @@ Cursed 40% jorne-moonlander from @nevenkitasuno:
 
 ![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
 
-Solid plate from ALLPCB:
+Solid plate from ALLPCB (https://github.com/joric/jorne/wiki/Free-PCBs):
 
 ![solid-plate](https://user-images.githubusercontent.com/852547/138928656-26248730-05b8-405d-a541-6e17e0abfa07.jpg)
 
