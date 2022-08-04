@@ -28,7 +28,7 @@ The idea behind Jorne is that it turns into Corne (same schematic/dimensions) if
 
 ## 2.1 vs 3.0
 
-3.0 was added as a courtesy to foostan. It uses 2 different PCBs on a large sheet, 2 types of LEDs and south-facing switches.
+3.0 was added as a courtesy to foostan. 3.0 uses 2 different (left and right) PCBs, 2 types of LEDs and south-facing switches.
 
 * I don't really like 3.0 because it costs way more than 2.1. You can try [[Free PCBs]] for 2.1 but 3.0 sheets are too large.
 * 3.0 needs two types of LEDs, so more parts also cost you more. SK6812MINI-E are easier to solder, but not by much.
