@@ -139,7 +139,7 @@ Jorne V3-only (version with [2 different PCBs](https://www.littlekeyboards.com/c
 
 ![](https://i.imgur.com/urkBRZl.png)
 
-You may also use SK68128MINI-E to replace large WS2812s but you'd need a lot of solder because there's about 1 mm gap from the pins to the board:
+You may also use SK68128MINI-E to replace large WS2812s but you'd need a lot of solder because there's about 1 mm gap from the pins to the board (or just bend the legs):
 
 ![image](https://user-images.githubusercontent.com/852547/120986148-b6735b80-c795-11eb-88cb-803d50c6d19d.png)
 
