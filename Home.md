@@ -484,7 +484,7 @@ Alternatives:
 
 ### Laptop legs
 
-Laptop/keyboard legs, sell on aliexpress for about $8 a 2 pcs set. Didn't try those but they look pretty neat.
+Foldable laptop/keyboard legs, sell on aliexpress for about $8 a 2 pcs set. Haven't tried but they look pretty neat.
 
 * https://aliexpress.com/item/1005003557570061.html
 
