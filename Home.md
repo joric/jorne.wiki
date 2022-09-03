@@ -482,13 +482,13 @@ Alternatives:
 * https://www.aliexpress.com/item/1005003565110509.html (ugly one)
 * https://www.aliexpress.com/item/1005002033463732.html (cheap one)
 
-### Laptop/Keyboard legs
+### Laptop legs
 
-Sell on aliexpress for about $8 a 2 pcs set. Didn't try those but they look pretty neat.
-
-![photo_2022-09-03_22-59-51](https://user-images.githubusercontent.com/852547/188283393-65e3dcc6-5947-4be2-83c1-1da053be68f0.jpg)
+Laptop/keyboard legs, sell on aliexpress for about $8 a 2 pcs set. Didn't try those but they look pretty neat.
 
 * https://aliexpress.com/item/1005003557570061.html
+
+![photo_2022-09-03_22-59-51](https://user-images.githubusercontent.com/852547/188283393-65e3dcc6-5947-4be2-83c1-1da053be68f0.jpg)
 
 ## Wrist Rests
 
