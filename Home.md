@@ -14,7 +14,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 [![jorne_keyboard_2019-11-21_9skmn](https://user-images.githubusercontent.com/852547/178308360-b524a0ab-d786-4eb5-a4a7-77a7b2f412fe.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
 ## TL;DR
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 pcs), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
 
 In case you're wondering what else is there, there are 3 base versions of Jorne (all versions are 44 keys, RGB, MX spacing):
 
