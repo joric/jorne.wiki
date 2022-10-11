@@ -340,6 +340,15 @@ You can also buy glass screen protectors separately on Keyhive (there are LOTS o
 
 ![spider](https://user-images.githubusercontent.com/852547/152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1.jpg)
 
+#### Jorne Tented Case
+
+I've forked the tilted case for Crkbd. You may download beta version here (uploaded 2020-12-23):
+
+* https://www.thingiverse.com/thing:4690764
+
+![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
+
+BTW the thingiverse site is terrible. I heard the site is written in lua. there were some lua error messages. A bit unusual. also heavy caching. I can see updated page as anonymous but not as logged in. Hope they redesign the site soon. You can try https://www.printables.com by Josef Prusa, it's much better but doesn't have much stuff.
 
 #### Aliexpress case
 
@@ -358,16 +367,6 @@ Jorne 3d printed case by CaseKraken Store. Aliexpress link:
 * https://www.thingiverse.com/thing:4647173
 
 ![](https://i.imgur.com/3D8PJZN.jpg)
-
-#### Jorne Tented Case
-
-I also forked the tilted case for Crkbd. You may download beta version here (uploaded 2020-12-23):
-
-* https://www.thingiverse.com/thing:4690764
-
-![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
-
-BTW the thingiverse site is terrible. I heard the site is written in lua. there were some lua error messages. A bit unusual. also heavy caching. I can see updated page as anonymous but not as logged in. Hope they redesign the site soon.
 
 #### Jorne split keyboard thick plates
 
