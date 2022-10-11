@@ -361,11 +361,13 @@ Jorne 3d printed case by CaseKraken Store. Aliexpress link:
 
 #### Jorne Tented Case
 
-I also forked the tilted case for Crkbd. You may download beta version here:
+I also forked the tilted case for Crkbd. You may download beta version here (uploaded 2020-12-23):
 
 * https://www.thingiverse.com/thing:4690764
 
 ![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
+
+BTW the thingiverse site is terrible. I heard the site is written in lua. there were some lua error messages. A bit unusual. also heavy caching. I can see updated page as anonymous but not as logged in. Hope they redesign the site soon.
 
 #### Jorne split keyboard thick plates
 
