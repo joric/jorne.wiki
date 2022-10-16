@@ -74,7 +74,7 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
 
 ![jorne_standoffs](https://user-images.githubusercontent.com/852547/163595754-12ad0bda-f5cf-4a2b-a4be-3b645c60a341.PNG)
 
-* **WARNING! Don't use 1.5mm acrylic, it's too fragile. Use FR4, steel or aluminum for the 1.5mm plate.**
+* **WARNING! Don't use 1.5mm acrylic for the top plate, it's too fragile. Use FR4, steel or aluminum.**
 * **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
 ## Build guide
