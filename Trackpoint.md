@@ -162,7 +162,7 @@ Most laptop touchpad use the same PS/2 protocol as trackpoints. Arduino example:
 
 * https://create.arduino.cc/projecthub/BuildItDR/arduino-controlled-usb-trackpad-f443a6
 
-There is also a lot of other non-ps2/DIY trackpoints.
+There is also a lot of other non-ps2/DIY/custom touchpads.
 
 ### Blackberry trackpad
 
