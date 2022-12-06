@@ -158,6 +158,12 @@ The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contac
 
 ## Touchpads
 
+Most laptop touchpad use the same PS/2 protocol as trackpoints. Arduino example:
+
+* https://create.arduino.cc/projecthub/BuildItDR/arduino-controlled-usb-trackpad-f443a6
+
+There is also a lot of other non-ps2/DIY trackpoints.
+
 ### Blackberry trackpad
 
 Needs relatively complex adapter with exact 2.85V power source and other parts (level converter and trackpad connector):
