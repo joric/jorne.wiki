@@ -502,7 +502,7 @@ Another ones:
 
 There are much more:
 
-* https://aliexpress.ru/wholesale?SearchText=laptop+legs
+* https://aliexpress.com/wholesale?SearchText=laptop+legs
 
 ## Wrist Rests
 
