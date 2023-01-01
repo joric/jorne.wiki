@@ -500,7 +500,9 @@ Another ones:
 
 * https://aliexpress.com/item/1005002364217977.html
 
-(There are much more.)
+There are much more:
+
+* https://aliexpress.ru/wholesale?SearchText=laptop+legs
 
 ## Wrist Rests
 
