@@ -99,7 +99,7 @@ back | front
 
 * https://github.com/alonswartz/trackpoint
 
-The guy uses labret cheek piercing to make a long stem/stick.
+The guy uses labret cheek piercing to make a long stem/stick. He glues them to the regular trackpad base with the Loctite Super Glue-3.
 
 * Relatively cheap.
 * Super strong (surgical steel, titanium).
