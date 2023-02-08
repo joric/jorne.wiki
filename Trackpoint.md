@@ -1,7 +1,7 @@
 Trackpoints are the best option if you need mouse control. Unlike joysticks they don't physically move, they react to pressure. They are much more precise and take less space than trackpads (miniature blackberry trackballs are the worst, they were made for navigating a grid). It's confirmed that Lenovo trackpoints work both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article).
 
 ## Video
-ft
+
 [![](http://img.youtube.com/vi/n0glg52_nSw/hqdefault.jpg)](https://youtu.be/n0glg52_nSw)
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
