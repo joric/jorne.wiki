@@ -35,11 +35,11 @@ I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 
 ### Where to buy
 
-* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got that one
-* T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 * X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
 * T40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html * smaller size
+* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got that one
+* T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 
 A couple of new ones (relatively cheap, unchecked):
 
@@ -48,19 +48,7 @@ A couple of new ones (relatively cheap, unchecked):
 
 ![usb-trackpoint](https://user-images.githubusercontent.com/852547/217457099-2a532130-105c-49b0-9ffa-de66a66a4eeb.jpg)
 
-### T60/T400 Trackpoint
-
-![t60](https://i.imgur.com/SoFCdMr.jpg)
-
-The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way). It's 5V but 3.3V works too.
-
-### T40/R40 Trackpoint
-
-You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. The pinout is compatible.
-
-![t40](https://i.imgur.com/SlLxLln.jpg)
-
-### R61 Trackpoint
+#### R61 Trackpoint
 
 * [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point)
 * https://github.com/manna-harbour/crkbd/tree/master/trackpoint
@@ -68,8 +56,6 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it needs to be cut in half, this one is already split):
 
 ![](https://i.imgur.com/XH3UUA5.jpg)
-
-#### Crkbd Hotswap Trackpoint
 
 * See related GitHub project: https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 
@@ -94,6 +80,18 @@ back | front
 ![](https://i.imgur.com/eJHpBDP.jpg) | ![](https://i.imgur.com/SQWri8d.jpg)
 
 * Album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
+
+#### T60/T400 Trackpoint
+
+![t60](https://i.imgur.com/SoFCdMr.jpg)
+
+The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way). It's 5V but 3.3V works too.
+
+#### T40/R40 Trackpoint
+
+You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. The pinout is compatible.
+
+![t40](https://i.imgur.com/SlLxLln.jpg)
 
 #### Blackhawk
 
