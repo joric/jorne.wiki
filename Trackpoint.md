@@ -206,7 +206,7 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 Uses complex kinematics and 4 hall sensors. Miniature blackberry trackballs are the worst.
 
-Due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid). ([Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069))
+Yeah, the other thing is that due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid.) -- ([germ@gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069))
 
 * https://github.com/germ/gergo-trackball
 
