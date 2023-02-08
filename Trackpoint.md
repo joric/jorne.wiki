@@ -101,6 +101,12 @@ The guy uses labret cheek piercing to make a long stem/stick.
 * They have a flat bottom (great for gluing to TP).
 * They have a screw on top ball, in different sizes.
 
+I ordered a few sets of different lengths and different diameters (I wasn't sure if 16G would be strong enough - it is), as well as different ball sizes from ebay for relatively cheap.
+
+My trackpoint pointer base sits flush under my 3mm switch plate, and with a cherry MX switch having a height 10.2mm above the switch plate, and about 1-2mm PBT cherry keycap on top, the 14mm stem with 3mm ball is kind of perfect.
+
+For extra friction on the ball, I used some sandpaper.
+
 ![stem](https://user-images.githubusercontent.com/852547/217455240-64afbdaa-3318-440c-b7e9-9c5f9770f175.jpg)
 
 ![labret](https://user-images.githubusercontent.com/852547/217455239-1eb064c3-2b15-41b3-b7e8-d76726947a22.jpg)
