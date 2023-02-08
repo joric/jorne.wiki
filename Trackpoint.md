@@ -48,7 +48,7 @@ A couple of new ones (relatively cheap, unchecked):
 
 ![usb-trackpoint](https://user-images.githubusercontent.com/852547/217457099-2a532130-105c-49b0-9ffa-de66a66a4eeb.jpg)
 
-#### R61 Trackpoint
+### R61 Trackpoint
 
 * [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point)
 * https://github.com/manna-harbour/crkbd/tree/master/trackpoint
@@ -81,19 +81,19 @@ back | front
 
 * Album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
-#### T60/T400 Trackpoint
+### T60/T400 Trackpoint
 
 ![t60](https://i.imgur.com/SoFCdMr.jpg)
 
 The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The 2.2 uF capacitor and 100K resistor circuit is for resetting the board on power on (you need fewer pins this way). It's 5V but 3.3V works too.
 
-#### T40/R40 Trackpoint
+### T40/R40 Trackpoint
 
 You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. The pinout is compatible.
 
 ![t40](https://i.imgur.com/SlLxLln.jpg)
 
-#### Blackhawk
+### Blackhawk
 
 * https://github.com/alonswartz/trackpoint
 
@@ -116,7 +116,7 @@ For extra friction on the ball, I used some sandpaper.
 
 ![labret](https://user-images.githubusercontent.com/852547/217455239-1eb064c3-2b15-41b3-b7e8-d76726947a22.jpg)
 
-#### Buzzard
+### Buzzard
 
 There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn't provide electronics, just mounting holes:
 
