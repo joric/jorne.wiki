@@ -1,7 +1,7 @@
 Trackpoints are the best option if you need mouse control. Unlike joysticks they don't physically move, they react to pressure. They are much more precise and take less space than trackpads (miniature blackberry trackballs are the worst, they were made for navigating a grid). It's confirmed that Lenovo trackpoints work both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article).
 
 ## Video
-
+ft
 [![](http://img.youtube.com/vi/n0glg52_nSw/hqdefault.jpg)](https://youtu.be/n0glg52_nSw)
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
@@ -204,7 +204,7 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 ### Blackberry trackball
 
-Uses complex kinematics and 4 hall sensors. Miniature blackberry trackballs are the worst.
+Miniature blackberry trackballs are the worst. They use complex kinematics and 4 hall sensors, but still not really suitable as a mouse.
 
 Yeah, the other thing is that due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid.) -- ([germ@gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069))
 
