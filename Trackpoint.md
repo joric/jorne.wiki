@@ -204,9 +204,9 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 ### Blackberry trackball
 
-Miniature Blackberry trackball. Needs complex kinematics and 4 hall sensors. Works poorly. Miniature blackberry trackballs are the worst.
+Miniature Blackberry trackball. Needs complex kinematics and 4 hall sensors. Works poorly.
 
-[Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069): _due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid)._
+Miniature blackberry trackballs are the worst. Due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid). ([Germ | gboards.ca](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069))
 
 * https://github.com/germ/gergo-trackball
 
