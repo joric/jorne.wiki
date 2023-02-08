@@ -88,6 +88,23 @@ back | front
 
 * Album about R61: https://photos.app.goo.gl/6eYa4L8kt3tQWYUj7
 
+#### Blackhawk
+
+* https://github.com/alonswartz/trackpoint
+
+The guy uses labret cheek piercing to make a long stem/stick.
+
+* Relatively cheap.
+* Super strong (surgical steel, titanium).
+* Really thin in diameter (16G is perfect for between keycaps).
+* They come in different lengths (8mm to 26mm).
+* They have a flat bottom (great for gluing to TP).
+* They have a screw on top ball, in different sizes.
+
+![stem](https://user-images.githubusercontent.com/852547/217455240-64afbdaa-3318-440c-b7e9-9c5f9770f175.jpg)
+
+![labret](https://user-images.githubusercontent.com/852547/217455239-1eb064c3-2b15-41b3-b7e8-d76726947a22.jpg)
+
 #### Buzzard
 
 There's another project that uses 2-part trackpoint from Thinkpad X240. It doesn't provide electronics, just mounting holes:
