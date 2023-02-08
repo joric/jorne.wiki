@@ -262,7 +262,7 @@ Examples:
 
 ## Wireless version
 
-I don't know of wireless implementation so far. It's probably possible with standard Pro Micro and UART wireless module but haven't been done on nRF52840-based keyboards just yet. I'll post updates here:
+I don't know of wireless implementation so far. It's probably possible with standard Pro Micro and UART wireless module but haven't been done on nRF52840-based keyboards just yet. It's confirmed that trackpoints work with 3.3V. I'll post updates here:
 
 * https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
 
