@@ -1,6 +1,6 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-**New!** Use ERGOGEN code on PCBWay for 5% off (500 uses).
+* **New!** Use ERGOGEN code on PCBWay for 5% off (500 uses).
 
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
