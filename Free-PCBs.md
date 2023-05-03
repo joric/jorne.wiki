@@ -2,7 +2,6 @@ This article is about free FR4/Aluminum PCBs. If you need cheep acrylic cutting 
 
 * **New!** Use `ERGOGEN` code on [PCBWay](https://pcbway.com) for 5% off (500 uses, granted by Absolem, [discord](https://discord.com/channels/714176584269168732/847753414229491733/1074627800201433148)).
 * **No more free PCBs on ALLPCB**. ALLPCB stopped free PCBs in Jan 2022 (see [#15](https://github.com/joric/jorne/issues/15), https://redd.it/rmsh8b).
-* **New!** Free 100x100mm PCBs from Oct. 27th to on Dec. 31st: https://www.nextpcb.com/0-pcb-0-shipping
 
 ## ALLPCB
 
