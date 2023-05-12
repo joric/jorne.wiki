@@ -1,3 +1,5 @@
+* (New!) skollipsism wrote a blog post on sourcing and dismantling it here https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
+
 Trackpoints are the best option if you need mouse control. Unlike joysticks they don't physically move, they react to pressure. They are much more precise and take less space than trackpads and trackballs. It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so they can be used for wireless builds also.
 
 ## Video
