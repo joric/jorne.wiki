@@ -555,14 +555,10 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 
 ## Videos
 
-[![](http://img.youtube.com/vi/OTuLZwuB_zU/hqdefault.jpg)](https://youtu.be/OTuLZwuB_zU)
-
 [![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
 
-[![](http://img.youtube.com/vi/sW6M2Bu6Anc/hqdefault.jpg)](https://youtu.be/sW6M2Bu6Anc)
-
-_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 ![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
+_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 
 ## Archive
 
