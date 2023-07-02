@@ -561,6 +561,9 @@ See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
 
 [![](http://img.youtube.com/vi/sW6M2Bu6Anc/hqdefault.jpg)](https://youtu.be/sW6M2Bu6Anc)
 
+_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
+![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
+
 ## Archive
 
 Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
