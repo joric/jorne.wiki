@@ -79,8 +79,8 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
 
 ## Build guide
 
-![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
 _Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
+![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
 
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
 
