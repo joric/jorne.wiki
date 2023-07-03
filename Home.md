@@ -79,9 +79,6 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
 
 ## Build guide
 
-_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
-![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
-
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
 
 * https://likipiki.gitlab.io/posts/jornebuild Гайд по сборке клавиатуры Jorne (Russian)
@@ -551,6 +548,10 @@ Look, ma, no cutouts! (By ALLPCB, https://github.com/joric/jorne/wiki/Free-PCBs)
 Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve):
 
 ![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
+
+_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
+
+![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
 
 ## Equipment
 
