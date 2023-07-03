@@ -555,7 +555,7 @@ _Твой билд Жорне - билд Жорне от Жорика._ (https:/
 
 ## Equipment
 
-See https://github.com/joric/nrfmicro/wiki/Soldering#equipment
+See https://github.com/joric/nrfmicro/wiki/Soldering
 
 ## Videos
 
