@@ -1,4 +1,6 @@
-Trackpoints are the best option if you need mouse control. Unlike joysticks they don't physically move, they react to pressure. They are much more precise and take less space than trackpads and trackballs. It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so wireless builds are also possible.
+Trackpoints are the best option if you need mouse control. The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers.
+
+It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so wireless builds are also possible.
 
 * (New!) @rfong wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
 
@@ -11,10 +13,6 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are INPUT pins to pass to the trackpoint PS/2 output), so just define left and right mouse buttons in your layout.
 
 ## Alternatives
-
-The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers.
-
-Mind that trackpoints need a stable flat surface, tilted Corne case is especially prone to caving in.
 
 Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
 
