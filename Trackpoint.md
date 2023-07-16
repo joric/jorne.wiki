@@ -1,4 +1,4 @@
-The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. Mind that trackpoints need a stable flat surface, tilted Corne is especially prone to caving in.
+The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. Mind that trackpoints need a solid base, tilted Corne is especially prone to caving in.
 
 It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so wireless builds are also possible.
 
