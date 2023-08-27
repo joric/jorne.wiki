@@ -41,13 +41,6 @@ I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 * T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got that one
 * T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 
-A couple of new ones (relatively cheap, unchecked):
-
-* https://aliexpress.com/item/1005004688861850.html
-* https://aliexpress.com/item/1005004854742973.html
-
-![usb-trackpoint](https://user-images.githubusercontent.com/852547/217457099-2a532130-105c-49b0-9ffa-de66a66a4eeb.jpg)
-
 ### R61 Trackpoint
 
 * [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point)
@@ -183,6 +176,15 @@ The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contac
 * https://youtu.be/CYoGwlWlGyo The waterproof EasyPoint™ presented by austriamicrosystems
 
 ![](https://cdnamscom.azureedge.net/o/imageoptim/resize/documents/20143/36005/AS5013_IM000186_1-00.png)
+
+### USB Trackpoints
+
+A couple of new ones (relatively cheap, unchecked):
+
+* https://aliexpress.com/item/1005004688861850.html
+* https://aliexpress.com/item/1005004854742973.html
+
+![usb-trackpoint](https://user-images.githubusercontent.com/852547/217457099-2a532130-105c-49b0-9ffa-de66a66a4eeb.jpg)
 
 ## Touchpads
 
