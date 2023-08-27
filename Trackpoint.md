@@ -179,7 +179,7 @@ The AS5013 Adapter Board allows an easy and fast evaluation of the AS5013 contac
 
 ### USB Trackpoints
 
-A couple of new ones (relatively cheap, unchecked):
+Need USB interface, so basically unusable for DIY. A couple of new ones (relatively cheap, unchecked):
 
 * https://aliexpress.com/item/1005004688861850.html
 * https://aliexpress.com/item/1005004854742973.html
