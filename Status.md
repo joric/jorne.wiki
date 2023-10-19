@@ -1,3 +1,5 @@
+![image](https://github.com/joric/jorne/assets/852547/8439df77-ce22-4e8a-b6a2-741e331f9a39)
+
 ## Build log
 * 2020-06-06 Got 10 white Jorne plates from JLCPCB (better put a [disclaimer](https://github.com/joric/jorne/wiki#jlcpcb) before ordering)
 * 2019-12-28 Got 2 Jorne (non-tented) cases from Elecrow, black translucent 3mm acrylic
