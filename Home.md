@@ -565,6 +565,8 @@ Steel plates and other files moved to a separate article, [[Archive]]. Also see 
 
 ## Testimonials
 
+![image](https://github.com/joric/jorne/assets/852547/8439df77-ce22-4e8a-b6a2-741e331f9a39)
+
 * http://xahlee.info/kbd/corne_jorne_keyboard.html
 * https://github.com/BenRoe/awesome-mechanical-keyboard
 * https://habr.com/ru/post/526338/
