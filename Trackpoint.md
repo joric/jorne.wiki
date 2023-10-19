@@ -135,6 +135,8 @@ You may also try cutting T400 in half, there's no vital traces on the back side,
 
 ![](https://i.imgur.com/37y6uub.jpg)
 
+### Misc
+
 There are also other modules you can buy in bulks. They don't look much smaller or cheaper or easier to get than thinkpad modules.
 
 Exotic (e.g. Arabian) keyboards are usually cheaper.
