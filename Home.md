@@ -551,6 +551,10 @@ _Твой билд Жорне - билд Жорне от Жорика._ (https:/
 
 ![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
 
+_Как на этом в игры играть?_
+
+![enZK-jOt7IE](https://github.com/joric/jorne/assets/852547/da15025b-4e8c-4466-84ee-5bad267f1a29)
+
 ## Equipment
 
 See https://github.com/joric/nrfmicro/wiki/Soldering
