@@ -158,6 +158,14 @@ Note that old LEDs with a large chip may light up if there's no data so better b
 
 [![](https://img.youtube.com/vi/tOkUNVnuroQ/maxresdefault.jpg)](https://youtu.be/tOkUNVnuroQ)
 
+## Equipment
+
+See https://github.com/joric/nrfmicro/wiki/Soldering
+
+## Videos
+
+[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
 ## PCB Manufacturers
 
 ### JLCPCB
@@ -554,14 +562,6 @@ _Твой билд Жорне - билд Жорне от Жорика._ (https:/
 _Как на этом в игры играть?_
 
 ![enZK-jOt7IE](https://github.com/joric/jorne/assets/852547/da15025b-4e8c-4466-84ee-5bad267f1a29)
-
-## Equipment
-
-See https://github.com/joric/nrfmicro/wiki/Soldering
-
-## Videos
-
-[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
 
 ## Archive
 
