@@ -66,6 +66,14 @@ Note you cannot hotswap Chocs (Kailh LP) switches on Jorne, there's no PCB for C
 
 If you want Space Invaders switches, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total ([GH](https://deskthority.net/viewtopic.php?f=2&t=25763)), join discord here: https://discord.gg/9FTQhfV7uq
 
+## Equipment
+
+See https://github.com/joric/nrfmicro/wiki/Soldering
+
+## Videos
+
+[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
 ## Side View
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
@@ -158,13 +166,6 @@ Note that old LEDs with a large chip may light up if there's no data so better b
 
 [![](https://img.youtube.com/vi/tOkUNVnuroQ/maxresdefault.jpg)](https://youtu.be/tOkUNVnuroQ)
 
-## Equipment
-
-See https://github.com/joric/nrfmicro/wiki/Soldering
-
-## Videos
-
-[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
 
 ## PCB Manufacturers
 
