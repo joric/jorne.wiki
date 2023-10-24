@@ -547,7 +547,7 @@ Custom keycaps can be ordered on WASD website, see http://www.cy384.com/projects
 * http://www.wasdkeyboards.com/index.php/products/keycap-set/104-key-cherry-mx-keycap-set.html
 * http://www.cy384.com/media/bin/atreus-keys.svg.zip
 
-You can also do your own dye-sublimation using dye-sublimation toner and hot pliers (video):
+You can also do your own dye-sublimation using dye-sublimation toner and curling flat iron (video):
 
 * https://youtu.be/jNZkzK4l0F8
 
