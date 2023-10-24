@@ -551,6 +551,8 @@ You can also do your own dye-sublimation using dye-sublimation toner and hot pli
 
 * https://youtu.be/jNZkzK4l0F8
 
+![Screenshot (13)](https://github.com/joric/jorne/assets/852547/5525b51e-7fd8-463b-86ab-ba7c693232a6)
+
 You can also do laser toner transfer using 3d printer with a laser etching head:
 
 * https://mysku.club/blog/diy/84746.html
