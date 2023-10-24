@@ -426,6 +426,21 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 
 ![bastardkb](https://github.com/Bastardkb/TBK-Mini/blob/master/pics/5.JPG?raw=true)
 
+## Keycaps
+
+Custom keycaps can be ordered on WASD website, see http://www.cy384.com/projects/atreus-keyboard.html "Due to the multiple fuctions and layers involved, I decided to have custom keycaps printed by WASD. You can grab my design SVG".
+
+* http://www.wasdkeyboards.com/index.php/products/keycap-set/104-key-cherry-mx-keycap-set.html
+* http://www.cy384.com/media/bin/atreus-keys.svg.zip
+
+You can also do your own dye-sublimation using dye-sublimation toner and hot pliers (video):
+
+* https://youtu.be/jNZkzK4l0F8
+
+You can also do laser toner transfer using 3d printer with a laser etching head:
+
+* https://mysku.club/blog/diy/84746.html
+
 ## Tilting/Tenting
 
 What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
