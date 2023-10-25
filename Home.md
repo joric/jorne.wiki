@@ -592,7 +592,7 @@ _Ортопедическая поебень_
 
 ![ortho](https://github.com/joric/jorne/assets/852547/36d4164f-5fb4-46e2-9f50-5a76f9859e88)
 
-</summary>
+</details>
 
 ## Archive
 
