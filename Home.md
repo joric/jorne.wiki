@@ -577,12 +577,12 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 
 ## Memes
 
-<details>
-<summary>NSFW</summary>
-
 _Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 
 ![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
+
+<details>
+<summary>NSFW</summary>
 
 _Как на этом в игры играть?_
 
