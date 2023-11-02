@@ -396,11 +396,15 @@ There is also Jorne hi-pro with tenting and m5 holes:
 
 There are also good Corne cases that you can use if you break off extra keys, namely:
 
+##### Lenbok
+
 Tall IMK-like corne case with integrated plate by Lenbok:
 
 * https://github.com/Lenbok/scad-keyboard-cases/tree/master/crkbd
 
 ![](https://i.imgur.com/z279Kfy.jpg)
+
+##### Hatzelencio
 
 Crkbd case with standoffs by hatzelencio:
 
@@ -416,13 +420,17 @@ plate | backplate
 
 ![photo_2021-07-27_19-14-17](https://user-images.githubusercontent.com/852547/169654367-a33fd1a5-eade-48bb-901d-c88fa89dd855.jpg)
 
-##### The Kunai
+##### Kunai
+
+The Kunai - Corne Case, Ergonomic Corne case designed to work with acrylic and FR4 Cornes plates by mell0w.
 
 https://www.printables.com/en/model/317496-the-kunai-corne-case/files
 
 front | 3d
 ---|---
 ![kunai-front](https://github.com/joric/jorne/assets/852547/65af6dd4-27b6-48f5-9ec6-c93c1883c3f1)|![kunai-3d](https://github.com/joric/jorne/assets/852547/63935f97-5ada-4ce0-89c1-38ea56302df5)
+
+* [the-kunai-corne-case-model_files.zip](https://github.com/joric/jorne/files/13233726/the-kunai-corne-case-model_files.zip)
 
 #### Misc
 
