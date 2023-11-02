@@ -427,7 +427,7 @@ The Kunai - Corne Case, Ergonomic Corne case designed to work with acrylic and F
 * https://www.printables.com/en/model/317496-the-kunai-corne-case/files
 
 front | side | model
----|---
+---|---|---
 ![kunai-front](https://github.com/joric/jorne/assets/852547/65af6dd4-27b6-48f5-9ec6-c93c1883c3f1)|![20230625_160027](https://github.com/joric/jorne/assets/852547/2dbf9d3e-5c21-48ad-ac28-4e992ebf3fbb)|![kunai-3d](https://github.com/joric/jorne/assets/852547/63935f97-5ada-4ce0-89c1-38ea56302df5)
 
 
