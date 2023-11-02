@@ -430,8 +430,15 @@ front | side | model
 ---|---|---
 ![kunai-front](https://github.com/joric/jorne/assets/852547/65af6dd4-27b6-48f5-9ec6-c93c1883c3f1)|![20230625_160027](https://github.com/joric/jorne/assets/852547/2dbf9d3e-5c21-48ad-ac28-4e992ebf3fbb)|![kunai-3d](https://github.com/joric/jorne/assets/852547/63935f97-5ada-4ce0-89c1-38ea56302df5)
 
-
 * [the-kunai-corne-case-model_files.zip](https://github.com/joric/jorne/files/13233726/the-kunai-corne-case-model_files.zip)
+
+There's also another case that looks like an improved (less ugly) Kunai.
+Apparently sold by a xianyu user @wellxx. If you know where to get a model, let me know.
+
+* https://www.zfrontier.com/app/flow/3aGkP9lbNraL
+
+![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
+
 
 #### Misc
 
