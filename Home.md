@@ -424,7 +424,7 @@ plate | backplate
 
 The Kunai - Corne Case, Ergonomic Corne case designed to work with acrylic and FR4 Cornes plates by mell0w.
 
-https://www.printables.com/en/model/317496-the-kunai-corne-case/files
+* https://www.printables.com/en/model/317496-the-kunai-corne-case/files
 
 front | 3d
 ---|---
