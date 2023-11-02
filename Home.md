@@ -70,10 +70,6 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 
 See https://github.com/joric/nrfmicro/wiki/Soldering
 
-## Videos
-
-[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
-
 ## Side View
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
