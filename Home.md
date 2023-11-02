@@ -433,7 +433,7 @@ front | side | model
 * [the-kunai-corne-case-model_files.zip](https://github.com/joric/jorne/files/13233726/the-kunai-corne-case-model_files.zip)
 
 There's also another case that looks like an improved (less ugly) Kunai.
-Apparently sold by a xianyu user @wellxx. If you know where to get a model, let me know.
+Apparently sold by Xianyu (Taobao second hand market) user @wellxx. If you know where to get a model, let me know.
 
 * https://www.zfrontier.com/app/flow/3aGkP9lbNraL
 
