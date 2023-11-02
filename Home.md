@@ -433,6 +433,7 @@ There's also another case that looks like an improved (less ugly) Kunai.
 Apparently sold by Xianyu (Taobao second hand market) user @wellxx. If you know where to get a model, let me know.
 
 * https://www.zfrontier.com/app/flow/3aGkP9lbNraL
+* https://www.zfrontier.com/app/flow/ZbamNnObEWJY
 
 ![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
 
