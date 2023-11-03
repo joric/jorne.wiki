@@ -556,7 +556,7 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ![](https://i.imgur.com/lEEkaxx.png)
 
-Also see https://github.com/manna-harbour/miryoku and https://github.com/aroum/keeper-layouts for 36-key layouts.
+Also see https://github.com/manna-harbour/miryoku and https://github.com/aroum/keeper-layouts for 34/36-key layouts.
 
 ## Keycaps
 
