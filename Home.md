@@ -556,9 +556,9 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 ![](https://i.imgur.com/lEEkaxx.png)
 
-Also see mini layouts for Ferris/A-Dux:
+Also see mini layouts for Ferris/A-Dux (34-key):
 
-* https://github.com/manna-harbour/miryoku (36-key)
+* https://github.com/manna-harbour/miryoku (36/34-key)
 * https://github.com/ChuseCubr/mini-ryoku (34-key)
 * https://github.com/aroum/keeper-layouts (34-key)
 
