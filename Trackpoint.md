@@ -3,7 +3,7 @@ The fundamental difference between trackpoints and joystics is that trackpoints 
 It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so wireless builds are also possible.
 
 * **New!** @rfong wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
-* **New!** Crkbd trackpoint mounted between the rows https://github.com/joh/crkbd-trackpoint#crkbd-trackpoint
+* **New!** Crkbd trackpoint mounted between the rows https://github.com/joh/crkbd-trackpoint
 
 ## Video
 
@@ -90,6 +90,7 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 ### Crkbd Trackpoint
 
 * https://github.com/joh/crkbd-trackpoint
+* https://lemmy.world/post/7943240
 
 ![case-trackpoint-finished](https://github.com/joric/jorne/assets/852547/993d4911-4033-400e-9d01-70eb43db6f57)
 
