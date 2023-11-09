@@ -87,6 +87,12 @@ You can buy T40/R40 trackpoint, it's smaller than T60/T400, but more expensive. 
 
 ![t40](https://i.imgur.com/SlLxLln.jpg)
 
+### Crkbd Trackpoint
+
+* https://github.com/joh/crkbd-trackpoint
+
+![case-trackpoint-finished](https://github.com/joric/jorne/assets/852547/993d4911-4033-400e-9d01-70eb43db6f57)
+
 ### Blackhawk
 
 * https://github.com/alonswartz/trackpoint
