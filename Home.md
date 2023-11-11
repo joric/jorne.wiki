@@ -560,7 +560,7 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 
 * https://github.com/manna-harbour/miryoku (36/34-key)
 * https://github.com/ChuseCubr/mini-ryoku (34-key)
-* https://github.com/aroum/keeper-layouts (34-key)
+* https://github.com/aroum/keeper-layouts (34-key) by Watchman
 
 ## Keycaps
 
