@@ -108,7 +108,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 PJ320A (TRRS socket) pinout is very counterintuitive, so here is a picture:
 
-![pj320a](https://github.com/joric/jorne/assets/852547/d0af35e8-5359-4985-9be7-26cd276410c0)
+![pj320a](https://github.com/joric/jorne/assets/852547/023df27b-837d-4cbd-9af4-4302313e3fcf)
 
 Note that sleeve and ring 2 are shorted together on TRS connectors (QMK uses duplex serial since 2020).
 
