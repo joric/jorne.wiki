@@ -113,7 +113,7 @@ PJ-320A (TRRS socket) pinout is very counterintuitive, so here is a picture:
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and floating I2C pad, so it doesn't affect data transfer on Corne.
 
-Some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) can't be used with TRS cables as they short VCC and GND together (but they still use duplex serial protocol).
+Some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) can't be used with TRS cables as they short VCC and GND together.
 
 ![image](https://github.com/joric/jorne/assets/852547/7fcdb681-3ba8-4ad7-84f8-9564a989fbad)
 
