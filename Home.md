@@ -112,7 +112,7 @@ LEFT half is different from RIGHT half. LEFT half is flush with the edge, RIGHT 
 
 ![Untitled-1](https://user-images.githubusercontent.com/852547/132728705-a7b38f69-91dd-49a8-845e-de1c2f02d082.JPG)
 
-Remember, desoldering is much harder than soldering, so think twice before you solder something!
+Remember, desoldering is much harder than soldering, so think twice before you solder something with a lot of legs.
 
 [![](https://preview.redd.it/l7c9dtzs75d61.jpg?width=640&auto=webp&s=e185f484b3ce8a530482d02943e4e5d9b2ee0375)](https://www.reddit.com/r/MechanicalKeyboards/comments/l3jy5m/recent_experience/)
 
