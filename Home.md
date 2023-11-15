@@ -116,7 +116,7 @@ Note that sleeve and ring 2 are shorted together on TRS connectors. Some keyboar
 
 ![image](https://github.com/joric/jorne/assets/852547/7fcdb681-3ba8-4ad7-84f8-9564a989fbad)
 
-_A.Dux connector_
+_A.Dux pinout_
 
 ### RGB LEDs
 
