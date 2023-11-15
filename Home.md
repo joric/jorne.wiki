@@ -96,7 +96,7 @@ Diodes have a very specific orientation that needs to be connected in a circuit 
 
 ![518aca69ce395f6437000002](https://github.com/joric/jorne/assets/852547/c176bfe9-7c5e-430e-970a-98114e96f87f)
 
-The key (a spot or line) on the diode should match the key on the footprint, e.g. for LL4148 diodes:
+The key (a spot or a line) on the diode should match the key on the footprint, e.g. for LL4148 diodes:
 
 ![diodePosition](https://github.com/joric/jorne/assets/852547/dcb3db3c-8f81-41cc-9b78-64cdc5e7007a)
 
