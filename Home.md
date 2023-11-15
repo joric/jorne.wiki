@@ -90,6 +90,16 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 * https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
 * https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
 
+### Diodes
+
+Diodes are polarized components, meaning they have a very specific orientation that needs to be connected in a circuit to work correctly.
+
+![518aca69ce395f6437000002](https://github.com/joric/jorne/assets/852547/c176bfe9-7c5e-430e-970a-98114e96f87f)
+
+The key on the diode should match the key on the footprint, e.g. for LL4148 diodes it would be this:
+
+![diodePosition](https://github.com/joric/jorne/assets/852547/dcb3db3c-8f81-41cc-9b78-64cdc5e7007a)
+
 ### Pro Micro
 
 TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
