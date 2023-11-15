@@ -117,7 +117,7 @@ Some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Ar
 
 ![image](https://github.com/joric/jorne/assets/852547/7fcdb681-3ba8-4ad7-84f8-9564a989fbad)
 
-_A.Dux pinout. Note that Sleeve (GND, bottom pad), and Ring2 (VCC, top pad) will be shorted together on TRS connectors._
+_A.Dux pinout. Note that Sleeve (GND, bottom pad), and Ring2 (VCC, top pad) will be shorted together with TRS._
 
 ### RGB LEDs
 
