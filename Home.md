@@ -114,6 +114,9 @@ QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo
 
 Note that sleeve and ring 2 are shorted together on TRS connectors. Some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) can't be used with TRS cables as they short VCC and GND together (but they still use duplex serial protocol).
 
+![image](https://github.com/joric/jorne/assets/852547/7fcdb681-3ba8-4ad7-84f8-9564a989fbad)
+_A.Dux connector_
+
 ### RGB LEDs
 
 You need different LEDs for different versions (you have to solder ambient LEDs first, they use the same strip):
