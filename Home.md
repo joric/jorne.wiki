@@ -131,7 +131,7 @@ Some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Ar
 
 _A.Dux pinout. TRS connector shorts Sleeve (bottom pad) and Ring2 (top pad), so it shorts VCC and GND together._
 
-It's a good practice to use the A and D for power and GND so a TRS cable won't short it, see [trrs.js].
+It's a good practice to use the A and D for power and GND so a TRS cable won't short it, see [trrs.js](https://github.com/ergogen/ergogen/blob/develop/src/footprints/trrs.js).
 
 Note that TRS/TRRS don't support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
 
