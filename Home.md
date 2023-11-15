@@ -92,11 +92,11 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 ### Diodes
 
-Diodes are polarized components, meaning they have a very specific orientation that needs to be connected in a circuit to work correctly.
+Diodes have a very specific orientation that needs to be connected in a circuit to work correctly.
 
 ![518aca69ce395f6437000002](https://github.com/joric/jorne/assets/852547/c176bfe9-7c5e-430e-970a-98114e96f87f)
 
-The key on the diode should match the key on the footprint, e.g. for LL4148 diodes it would be this:
+The key (a spot or line) on the diode should match the key on the footprint, e.g. for LL4148 diodes:
 
 ![diodePosition](https://github.com/joric/jorne/assets/852547/dcb3db3c-8f81-41cc-9b78-64cdc5e7007a)
 
