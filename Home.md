@@ -44,7 +44,7 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 ![Pro Micro](https://ae01.alicdn.com/kf/H6a44f31e315d491884e76b8e781cf810E/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)|Pro Micros (18mm wide, need 2). Black MicroUSB (recommended) and blue USB-C are compatible with the [Spring pin headers](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers), purple USB-C and blue MicroUSB are not (holes >0.85mm). Large blue USB-C [don't support C-C cables](https://github.com/joric/jorne/issues/19).| 2 | [Aliexpress](https://www.aliexpress.com/item/32840365436.html)
 ![1N5819 SOD-123](https://ae01.alicdn.com/kf/H123c319600024bce842f40f5857b6fb5W/100pcs-SMD-diode-0805-SOD-123-1N5819-1N4007-1N4148-SOD123-SOD-323-1206-1N4148WS-1N5819WS-B5819WS.jpg_Q90.jpg_.webp)|1N4148 diodes ([LL4148](https://aliexpress.com/item/32761525337.html) substitute in SMD package). I use small 1N5819 in SOD-323 both in Jorne and nRFMicro, they work fine. You can use large 1N4148 in SOD-123, they're much easier to solder.|44|[Aliexpress (Yanxy)](https://www.aliexpress.com/item/32849879904.html)
 ![OLED](https://ae01.alicdn.com/kf/H2072a0f30d894c9491adf17a51592eb0z/0-91-inch-OLED-module-0-91-white-Blue-OLED-128X32-OLED-LCD-LED-SSD1306-Display.jpg)|White OLED screens, 128x32, cost about $1.50 a pcs.|2|[Aliexpress (Great-Wall)](https://www.aliexpress.com/item/32798439084.html)
-![TRRS](https://ae01.alicdn.com/kf/HTB1gGGbpYsTMeJjy1zcq6xAgXXa4/20PCS-DIP-PJ320A-3-5MM-Headphone-Audio-Socket-PJ-320A-PJ320-PJ-320-4-pins-Audio.jpg)|TRRS sockets, PJ320A. About $1.32/20. Pinout is here [[#pj320a|PJ320A]]|2|[Aliexpress (black)](https://www.aliexpress.com/item/32368285821.html) [Aliexpress (white)](https://www.aliexpress.com/item/4001057809352.html)
+![TRRS](https://ae01.alicdn.com/kf/HTB1gGGbpYsTMeJjy1zcq6xAgXXa4/20PCS-DIP-PJ320A-3-5MM-Headphone-Audio-Socket-PJ-320A-PJ320-PJ-320-4-pins-Audio.jpg)|TRRS sockets, PJ320A. About $1.32/20. Pinout is here: [PJ320A](#pj320a).|2|[Aliexpress (black)](https://www.aliexpress.com/item/32368285821.html) [Aliexpress (white)](https://www.aliexpress.com/item/4001057809352.html)
 ![Buttons](https://ae01.alicdn.com/kf/H2b369d1911694d7d9019adbb523c49512/30pcs-2-Pin-DIP-Light-Touch-Keys-Keyboard-3-6-4-3-Panel-PCB-Momentary-Tactile.jpg)|DIP 3x6x4.3mm tactile button. Also [side buttons](https://aliexpress.ru/item/32902763037.html) if you prefer those.|2|[Aliexpress (black/white)](https://www.aliexpress.com/item/1005002490728099.html)
 ![TRRS Cable](https://ae01.alicdn.com/kf/H4e94bcddf6534a07b20ea0ee07bbac52Q/3-5mm-TRRS-4-Pole-90-Male-Angled-to-3-5mm-Angled-3-Ring-Male-Jack.jpg)|TRRS Cable, Angled, 30cm, $0.69 a pcs (15 cm may be a little bit too short). Note that any TRS 3-pin audio cable is ok, so this is optional. |1|[Aliexpress (30cm)](https://www.aliexpress.com/item/4000104350398.html) [Aliexpress (15cm)](https://www.aliexpress.com/item/32887579795.html)
 ![Bumpons](https://ae01.alicdn.com/kf/HTB1UIuhKh1YBuNjy1zcq6zNcXXaq/100pcs-set-Silicone-Pad-Self-Adhesive-Feet-Bumpers-Clear-Semicircle-Bumpers-Door-Cabinet-Drawers-Buffer-Pads.jpg)|Black 3m bumpons for legs (height 3mm), also [clear ones](https://www.aliexpress.com/item/32680543746.html), they sell for about $1.30/100 pcs.|10|[Aliexpress (black)](https://www.aliexpress.com/item/32912066603.html) [Aliexpress &nbsp; (clear)](https://www.aliexpress.com/item/32680543746.html)
@@ -106,11 +106,11 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 ### PJ320A
 
-PJ320A (TRRS Connector) pinout is very counterintuitive, so here is a picture:
+PJ320A (TRRS socket) pinout is very counterintuitive, so here is a picture:
 
 ![pj320a](https://github.com/joric/jorne/assets/852547/d0af35e8-5359-4985-9be7-26cd276410c0)
 
-Note that sleeve and ring 2 are shorted together on TRS (3 wire stereo) cables. They still can be used, QMK uses duplex serial since 2020.
+Note that sleeve and ring 2 are shorted together on TRS connectors (QMK uses duplex serial since 2020).
 
 ### RGB LEDs
 
