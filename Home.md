@@ -94,7 +94,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 Diodes have a very specific orientation that needs to be connected in a circuit to work correctly.
 
-![518aca69ce395f6437000002](https://github.com/joric/jorne/assets/852547/102f09c7-e916-4489-8dea-ff952038ad5d)
+![Untitled-1](https://github.com/joric/jorne/assets/852547/be290d7a-ee32-4af8-9696-da14a9dd8595)
 
 The key (a spot or a line) on the diode should match the key on the footprint, e.g. for LL4148 diodes:
 
