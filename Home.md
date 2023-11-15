@@ -108,7 +108,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 PJ-320A (TRRS socket) pinout is very counterintuitive, so here is a picture:
 
-![pj320a](https://github.com/joric/jorne/assets/852547/e11bb953-9173-458c-8681-d70b86203caa)
+![pj320a](https://github.com/joric/jorne/assets/852547/c8efa888-128d-4299-88a6-a9304128c8be)
 
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and floating I2C pad, so it doesn't affect data transfer on Corne.
