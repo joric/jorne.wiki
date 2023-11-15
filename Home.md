@@ -119,6 +119,8 @@ Some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Ar
 
 _A.Dux pinout. Note that Sleeve (GND, bottom pad), and Ring2 (VCC, top pad) will be shorted together with TRS._
 
+Note that TRS/TRRS do not support hotplug and there's no safe way to reorder the pins so just don't hotplug.
+
 ### RGB LEDs
 
 You need different LEDs for different versions (you have to solder ambient LEDs first, they use the same strip):
