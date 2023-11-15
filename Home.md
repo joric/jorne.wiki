@@ -90,6 +90,8 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 * https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md
 * https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
 
+### Pro Micro
+
 TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
 
 ![assymetry](https://user-images.githubusercontent.com/852547/147859610-e139bc99-ffef-4e75-a7d8-5540b8793570.jpg)
