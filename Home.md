@@ -131,7 +131,7 @@ Some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Ar
 
 _A.Dux pinout. TRS connector shorts Sleeve (bottom pad) and Ring2 (top pad), so it shorts VCC and GND together._
 
-Note that TRS/TRRS don' support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
+Note that TRS/TRRS don't support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
 
 ### RGB LEDs
 
