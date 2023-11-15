@@ -92,7 +92,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 ### Diodes
 
-Diodes are polarized, meaning they have a very specific orientation that needs to be connected in a circuit to work.
+Diodes are polarized components, they have a very specific orientation that needs to be connected in a circuit to work.
 
 ![Untitled-1](https://github.com/joric/jorne/assets/852547/be290d7a-ee32-4af8-9696-da14a9dd8595)
 
