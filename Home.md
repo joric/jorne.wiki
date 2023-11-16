@@ -1,6 +1,6 @@
 Welcome to the Jorne keyboard hardware wiki!
 
-Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
+Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).s
 
 * Firmware is here https://github.com/joric/qmk/wiki/jorne
 * Wiki articles in the reading order: [[Home]], [[Trackpoint]], [[Topre]], [[Status]], [[Archive]], [[Free PCBs]]
@@ -125,7 +125,7 @@ MJ-4PP-9 (TRRS socket, we use PJ-320A as a substitute) pinout is counterintuitiv
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and I2C (floating) pad, but it doesn't affect data transfer.
 
-On some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) socket footprint used there already shorts Sleeve and Tip. See related issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
+On some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) socket footprint used there already shorts Sleeve and Tip so we only get 2 available pins. See related issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
 Note that TRS/TRRS don't support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
 
