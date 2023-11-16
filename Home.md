@@ -5,7 +5,7 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 * Firmware is here https://github.com/joric/qmk/wiki/jorne
 * Wiki articles in the reading order: [[Home]], [[Trackpoint]], [[Topre]], [[Status]], [[Archive]], [[Free PCBs]]
 
-Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki). Also see [MechDB](https://mechdb.net/keyboards?controller=Pro%20Micro), [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble), [Nijuni (RT-22)](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi).
+Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki). Also see [MechDB](https://mechdb.net/keyboards?controller=Pro%20Micro), [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards), [Dao Choc BLE](https://githFub.com/yumagulovrn/dao-choc-ble), [Nijuni (RT-22)](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi).
 
 ## Disclaimer
 
@@ -125,7 +125,7 @@ MJ-4PP-9 (TRRS socket, we use PJ-320A as a substitute) pinout is counterintuitiv
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and I2C (floating) pad, so it doesn't affect data transfer.
 
-On some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS shorts Sleeve, Tip and Ring2 (VCC and GND) together. See related issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
+On some keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short Sleeve, Tip and Ring2 (VCC and GND) together. See related issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
 Note that TRS/TRRS don't support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
 
