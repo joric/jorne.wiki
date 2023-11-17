@@ -638,9 +638,11 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 
 _Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 
+
 ![enZK-jOt7IE](https://github.com/joric/jorne/assets/852547/da15025b-4e8c-4466-84ee-5bad267f1a29)
 
 _Ну что за пиздец! Как на этом в игры играть?_
+
 
 ![ortho](https://github.com/joric/jorne/assets/852547/36d4164f-5fb4-46e2-9f50-5a76f9859e88)
 
