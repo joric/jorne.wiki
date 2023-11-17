@@ -120,7 +120,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 MJ-4PP-9 (TRRS socket, we use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
 
-![trrs](https://github.com/joric/jorne/assets/852547/9525da47-8994-4e65-b025-e2e4b5e37aea)
+![trrs](https://github.com/joric/jorne/assets/852547/69916d40-30d2-47b6-85ac-8ef472752e51)
 
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and I2C (floating) pad, but it doesn't affect data transfer.
