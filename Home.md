@@ -659,7 +659,7 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <br>_Look how they massacred my boy!_
 
 ![photo_2020-12-02_19-09-20](https://github.com/joric/jorne/assets/852547/662b2c1b-ab37-47d5-84da-14748440411e)
-<br>_klavaorgwork_
+<br>_Dumang DK6 vs Klavaorgwork_
 
 </details>
 
