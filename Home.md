@@ -634,31 +634,31 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <details>
 <summary>Click to expand</summary>
 
-![photo_2021-11-24_10-42-34](https://github.com/joric/jorne/assets/852547/f4f9935f-7454-4f51-8b73-1d7ef86b672b)
+![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
 <br>_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 
-![enZK-jOt7IE](https://github.com/joric/jorne/assets/852547/da15025b-4e8c-4466-84ee-5bad267f1a29)
+![enZK-jOt7IE](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276881737-da15025b-4e8c-4466-84ee-5bad267f1a29.jpg)
 <br>_Ну что за пиздец! Как на этом в игры играть?_ 
 
-![ortho](https://github.com/joric/jorne/assets/852547/36d4164f-5fb4-46e2-9f50-5a76f9859e88)
+![ortho](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277973811-36d4164f-5fb4-46e2-9f50-5a76f9859e88.jpg)
 <br>_Ортопедическая поебень_
 
-![photo_2020-03-16_16-53-56](https://github.com/joric/jorne/assets/852547/4e0d584f-9d25-462c-a189-107c9f636165)
+![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
 <br>_На этом можно в игры играть!_
 
-![photo_2020-07-15_06-36-09](https://github.com/joric/jorne/assets/852547/3c8acdc1-c224-4675-87e4-fc8790a45892)
+![photo_2020-07-15_06-36-09](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170904-3c8acdc1-c224-4675-87e4-fc8790a45892.jpg)
 <br>_Silent Hill_
 
-![photo_2020-12-19_21-27-52](https://github.com/joric/jorne/assets/852547/8f2b1e86-2ac2-4469-aeab-550730cb6c61)
+![photo_2020-12-19_21-27-52](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170993-8f2b1e86-2ac2-4469-aeab-550730cb6c61.jpg)
 <br>_Cyberpunk 2077 (jorne)_
 
-![photo_2020-12-15_19-29-29](https://github.com/joric/jorne/assets/852547/740fd962-65c6-46de-a3be-80de9d9cca5b)
+![photo_2020-12-15_19-29-29](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171506-740fd962-65c6-46de-a3be-80de9d9cca5b.jpg)
 <br>_Cyberpunk 2077 (headphones)_
 
-![photo_2020-06-13_16-15-17](https://github.com/joric/jorne/assets/852547/d03d60a4-b634-4a17-8744-a36d33c887fb)
+![photo_2020-06-13_16-15-17](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171368-d03d60a4-b634-4a17-8744-a36d33c887fb.jpg)
 <br>_Look how they massacred my boy!_
 
-![photo_2020-12-02_19-09-20](https://github.com/joric/jorne/assets/852547/662b2c1b-ab37-47d5-84da-14748440411e)
+![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
 <br>_Dumang DK6 vs Klavaorgwork_
 
 </details>
