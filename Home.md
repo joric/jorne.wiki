@@ -643,11 +643,29 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 ![ortho](https://github.com/joric/jorne/assets/852547/36d4164f-5fb4-46e2-9f50-5a76f9859e88)
 <br>_Ортопедическая поебень_
 
+![photo_2020-03-16_16-53-56](https://github.com/joric/jorne/assets/852547/4e0d584f-9d25-462c-a189-107c9f636165)
+<br>_На этом можно в игры играть!_
+
+![photo_2020-07-15_06-36-09](https://github.com/joric/jorne/assets/852547/3c8acdc1-c224-4675-87e4-fc8790a45892)
+<br>_Silent Hill_
+
+![photo_2020-12-19_21-27-52](https://github.com/joric/jorne/assets/852547/8f2b1e86-2ac2-4469-aeab-550730cb6c61)
+<br>_Cyberpunk 2077 (jorne)_
+
+![photo_2020-12-15_19-29-29](https://github.com/joric/jorne/assets/852547/740fd962-65c6-46de-a3be-80de9d9cca5b)
+<br>_Cyberpunk 2077 (headphones)_
+
+![photo_2020-06-13_16-15-17](https://github.com/joric/jorne/assets/852547/d03d60a4-b634-4a17-8744-a36d33c887fb)
+<br>_Look how they massacred my boy!_
+
+![photo_2020-12-02_19-09-20](https://github.com/joric/jorne/assets/852547/662b2c1b-ab37-47d5-84da-14748440411e)
+<br>_klavaorgwork_
+
 </details>
 
 ## Archive
 
-Steel plates and other files moved to a separate article, [[Archive]]. Also see [[Trackpoint]] and [[Status]] articles.
+Steel plates and other files moved to [[Archive]].
 
 ## Testimonials
 
