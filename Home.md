@@ -650,13 +650,13 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <br>_Silent Hill_
 
 ![photo_2020-12-19_21-27-52](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170993-8f2b1e86-2ac2-4469-aeab-550730cb6c61.jpg)
-<br>_Cyberpunk 2077 (jorne)_
+<br>_Cyberpunk 2077 (Jorne 3-d printed case)_
 
 ![photo_2020-12-15_19-29-29](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171506-740fd962-65c6-46de-a3be-80de9d9cca5b.jpg)
-<br>_Cyberpunk 2077 (headphones)_
+<br>_Cyberpunk 2077 (Sony XB950BT headphones)_
 
 ![photo_2020-06-13_16-15-17](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171368-d03d60a4-b634-4a17-8744-a36d33c887fb.jpg)
-<br>_Look how they massacred my boy!_
+<br>_Look how they massacred my boy_
 
 ![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
 <br>_Dumang DK6 vs Klavaorgwork_
