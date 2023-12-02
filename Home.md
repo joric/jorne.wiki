@@ -94,11 +94,11 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
 
-![Untitled-1](https://github.com/joric/jorne/assets/852547/be290d7a-ee32-4af8-9696-da14a9dd8595)
+![Untitled-1](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/283189333-be290d7a-ee32-4af8-9696-da14a9dd8595.jpg)
 
 The key (a spot or a line) on the diode should match the key on the footprint, e.g. for LL4148 diodes:
 
-![diodePosition](https://github.com/joric/jorne/assets/852547/dcb3db3c-8f81-41cc-9b78-64cdc5e7007a)
+![diodePosition](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/283185144-dcb3db3c-8f81-41cc-9b78-64cdc5e7007a.jpeg)
 
 ### Pro Micro
 
@@ -120,7 +120,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 MJ-4PP-9 (TRRS socket, we use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
 
-![trrs](https://github.com/joric/jorne/assets/852547/4a3133a0-1065-46ea-8573-df975511a192)
+![trrs](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/283805988-4a3133a0-1065-46ea-8573-df975511a192.jpg)
 
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and I2C (floating) pad, but it doesn't affect data transfer.
