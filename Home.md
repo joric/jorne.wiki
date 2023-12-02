@@ -650,7 +650,7 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <br>_Silent Hill_
 
 ![photo_2020-12-19_21-27-52](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170993-8f2b1e86-2ac2-4469-aeab-550730cb6c61.jpg)
-<br>_Cyberpunk 2077 (Jorne 3-d printed case)_
+<br>_Cyberpunk 2077 (Jorne 3D printed case)_
 
 ![photo_2020-12-15_19-29-29](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171506-740fd962-65c6-46de-a3be-80de9d9cca5b.jpg)
 <br>_Cyberpunk 2077 (Sony XB950BT headphones)_
