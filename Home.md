@@ -102,7 +102,7 @@ The key (a spot or a line) on the diode should match the key on the footprint, e
 
 ### Pro Micro
 
-TL;DR: **soldering is ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
+TL;DR: **footprints are ASYMMETRICAL**. One of the pro micros is shifted one row of pins closer towards the edge.
 
 ![assymetry](https://user-images.githubusercontent.com/852547/147859610-e139bc99-ffef-4e75-a7d8-5540b8793570.jpg)
 
