@@ -33,7 +33,7 @@ In short, 3.0 was added as a courtesy to Foostan just to have an option. I stron
 
 * 3.0 is more expensive, 3.0 PCB is not reversible so you need two different designs, it's about 2x the price.
 * 3.0 needs two LED types which may be less convenient. SK6812MINI-E are easier to solder, yes, but not by much.
-* South facing switches on 3.0 are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps on an RGB keyboard is stupid (they block 90% of the light). Side printed RGB work, but they are pretty rare.
+* South facing switches on 3.0 are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps on RGB keyboard is dumb (they block 90% of the light). Side-printed RGB caps are pretty rare.
 
 ## Bill of Materials
 
