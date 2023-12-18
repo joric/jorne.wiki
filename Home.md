@@ -29,11 +29,13 @@ The main idea behind Jorne is that it turns into Corne (same schematic/dimension
 
 ## 2.1 vs 3.0
 
-I still recommend version 2.1. Note that 3.0 uses 2 different (left and right) PCBs, 2 types of LEDs and south-facing switches.
+3.0 was introduced by foostan. I don't really like 3.0, and it's more expensive, 3.0 PCB is not reversible so you need two different designs, it's about 2x the price.
 
-* I don't really like 3.0 because it costs way more than 2.1. You can try [[Free PCBs]] for 2.1 but 3.0 sheets are too large.
-* 3.0 needs two types of LEDs, so more parts also cost you more. SK6812MINI-E are easier to solder, but not by much.
-* Most RGB caps have legends in the top half and don't work with south-facing switches (they block 90% of the light).
+3.0 needs two LED types which may be less convenient. SK6812MINI-E are easier to solder, yes, but not by much.
+
+South facing switches on 3.0 are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps on an RGB keyboard is stupid (they block 90% of the light). Side printed RGB work, but they are pretty rare.
+
+In short, 3.0 was added as a courtesy to Foostan just to have an option. I strongly recommend 2.1.
 
 ## Bill of Materials
 
