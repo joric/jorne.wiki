@@ -29,7 +29,7 @@ The main idea behind Jorne is that it turns into Corne (same schematic/dimension
 
 ## 2.1 vs 3.0
 
-In short, 3.0 was added as a courtesy to Foostan just to have an option. I strongly recommend 2.1.
+3.0 was added as a courtesy to Foostan just to have an option. I strongly recommend 2.1.
 
 * 3.0 is more expensive, 3.0 PCB is not reversible so you need two different designs, it's about 2x the price.
 * 3.0 needs two LED types which is also more expensive. SK6812MINI-E are easier to solder, yes, but not by much.
