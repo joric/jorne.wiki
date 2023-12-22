@@ -341,7 +341,7 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 
 ### Bestcreating
 
-* https://www.aliexpress.com/item/33058198443.html
+* https://aliexpress.ru/store/4415195
 
 Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders). Also cuts acrylic, steel, makes injection molding (ask for a quote at info@bestcreating.com).
 
