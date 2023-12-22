@@ -355,7 +355,7 @@ You can also contact foggy from geekhack he runs CNC miling joint prices could b
 
 * https://www.dadesin.com/cnc-machining.html
 
-Expensive high quality stuff. Untested.
+Expensive high quality stuff. Untested. Example keyboard: https://t.me/skimoboy/599
 
 ### ALLPCB
 
