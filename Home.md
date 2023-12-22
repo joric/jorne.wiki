@@ -351,6 +351,12 @@ Used for custom Corne cases by @bizunov. Costed about $200 total. Files are unav
 
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
 
+### Dadesign
+
+* https://www.dadesin.com/cnc-machining.html
+
+Expensive high quality stuff. Untested.
+
 ### ALLPCB
 
 Makes CNC now, not checked: https://www.allpcb.com/cncOrder/CncMillingService
