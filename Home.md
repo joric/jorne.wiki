@@ -361,9 +361,7 @@ Makes aluminum anodized CNC, see Ergonaut One model:
 
 It's claimed that it is several times cheaper and better quality than Bestcreating.
 
-Posted here (2 Jan 2024):
-
-* https://t.me/klavaorgwork/478324
+Posted here (2 Jan 2024): https://t.me/klavaorgwork/478324 (costed about $130 for 2 upper halves).
 
 ![ergonaut-one](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/293629602-880b8cb7-c110-41ca-8078-0673bb848986.jpg)
 
