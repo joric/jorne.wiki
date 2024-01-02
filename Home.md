@@ -357,7 +357,9 @@ Makes aluminum anodized CNC, see Ergonaut One model:
 
 * https://github.com/ergonautkb/one/blob/main/cases/3d/modern/stl/top.stl
 
-It's claimed that it is several times cheaper than Bestcreating. Posted here (2 Jan 2024):
+It's claimed that it is several times cheaper and better quality than Bestcreating.
+
+Posted here (2 Jan 2024):
 
 * https://t.me/klavaorgwork/478324
 
