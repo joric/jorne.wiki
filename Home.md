@@ -353,14 +353,15 @@ You can also contact foggy from geekhack he runs CNC miling joint prices could b
 
 ### JLCPCB
 
-Makes aluminum anodized CNC, see Ergonaut One model (this one, end of 2023):
+Makes aluminum anodized CNC, see Ergonaut One model:
 
 * https://github.com/ergonautkb/one/blob/main/cases/3d/modern/stl/top.stl
+
+It's claimed that it is several times cheaper than Bestcreating. Posted here (2 Jan 2024):
+
 * https://t.me/klavaorgwork/478324
 
 ![ergonaut-one](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/293629602-880b8cb7-c110-41ca-8078-0673bb848986.jpg)
-
-Exact price is unknown but it's claimed that it is several times cheaper than Bestcreating.
 
 ### Dadesign
 
