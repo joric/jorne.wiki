@@ -353,6 +353,8 @@ You can also contact foggy from geekhack he runs CNC miling joint prices could b
 
 ### JLCPCB
 
+* https://jlc3dp.com/cnc-machining
+
 Makes aluminum anodized CNC, see Ergonaut One model:
 
 * https://github.com/ergonautkb/one/blob/main/cases/3d/modern/stl/top.stl
