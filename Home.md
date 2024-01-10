@@ -680,6 +680,9 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 ![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
 <br>_Dumang DK6 vs Klavaorgwork_
 
+![photo_2024-01-10_19-30-30](https://github.com/joric/jorne/assets/852547/2d328046-59ef-4a8c-884c-5211336bbfbd)
+<br>Keyboard meetup in Vancouver, Matias factory
+
 ## Archive
 
 Steel plates and other files moved to [[Archive]].
