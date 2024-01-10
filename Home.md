@@ -653,9 +653,6 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 
 ## Memes
 
-<details>
-<summary>Click to expand</summary>
-
 ![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
 <br>_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 
@@ -682,8 +679,6 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 
 ![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
 <br>_Dumang DK6 vs Klavaorgwork_
-
-</details>
 
 ## Archive
 
