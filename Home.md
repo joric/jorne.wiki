@@ -703,4 +703,4 @@ Steel plates and other files moved to [[Archive]].
 * https://www.40percent.club/2016/07/diodes.html
 * [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
-* [Гайд по корпусам для разработчиков электроники (FORMLAB 2023, PDF)](https://github.com/joric/jorne/releases/download/v2.1/ferris-sweep-compact-gerbers.zip) ([habr]((https://habr.com/ru/post/476384)), [Blog](https://formlab.ru/blog))
+* [Гайд по корпусам для разработчиков электроники (FORMLAB 2023, PDF)](https://github.com/joric/jorne/releases/download/v2.1/formlab_guide_rus_v.2.2.pdf) ([habr]((https://habr.com/ru/post/476384)), [Blog](https://formlab.ru/blog))
