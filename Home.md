@@ -705,3 +705,4 @@ Steel plates and other files moved to [[Archive]].
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
 * [Как спроектировать корпус для прибора. Полное руководство (habr)](https://habr.com/ru/post/476384)
 * [Гайд по корпусам для разработчиков электроники, FORMLAB 2023 (PDF)](https://github.com/joric/jorne/releases/download/v2.1/formlab_guide_rus_v.2.2.pdf)
+* https://formlab.ru/blog
