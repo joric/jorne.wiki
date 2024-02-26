@@ -688,6 +688,9 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 ![photo_2024-01-10_19-30-30](https://github.com/joric/jorne/assets/852547/2d328046-59ef-4a8c-884c-5211336bbfbd)
 <br>_Keyboard meetup in Vancouver, Matias factory_
 
+![image](https://github.com/joric/jorne/assets/852547/81ce74f3-e9f3-4380-84e6-2bbad377d161)
+<br>_jopian (by @vandr0iy)_
+
 </details>
 
 ## Archive
