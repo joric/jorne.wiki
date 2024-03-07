@@ -721,8 +721,6 @@ I realized I didn't provide a list of keyboard generators and layout editors, so
 
 Lesser known:
 
-* https://kbplate.ai03.com - plate editor
-* https://github.com/ibnteo/zenpcb - PCB maker
 * https://github.com/soundmonster/samoklava PCB generator in github automation scripts
 * https://keyboardsimulator.xyz - shows KLE layouts in 3d
 
