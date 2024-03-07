@@ -710,6 +710,18 @@ Steel plates and other files moved to [[Archive]].
 * https://github.com/BenRoe/awesome-mechanical-keyboard
 * https://habr.com/ru/post/526338/
 
+## Links
+
+I realized I didn't provide a list of keyboard generators and layout editors, so here they are:
+
+* http://www.keyboard-layout-editor.com - (KLE) Most popular tool, exports to SVG
+* http://builder.swillkb.com - plate and case builder
+* https://kbfirmware.com - Keyboard Firmware Builder (makes QMK config, helps with handwiring)
+* https://kbplate.ai03.com - plate editor
+* https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
+* https://github.com/ibnteo/zenpcb - PCB maker
+* https://keyboardsimulator.xyz - shows KLE layouts in 3d
+
 ## References
 
 * Jorne software wiki: https://github.com/joric/qmk/wiki/jorne
