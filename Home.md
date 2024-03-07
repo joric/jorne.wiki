@@ -721,6 +721,7 @@ I realized I didn't provide a list of keyboard generators and layout editors, so
 * https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
 * https://github.com/ibnteo/zenpcb - PCB maker
 * https://keyboardsimulator.xyz - shows KLE layouts in 3d
+* https://github.com/soundmonster/samoklava PCB generator in github automation scripts
 
 ## References
 
