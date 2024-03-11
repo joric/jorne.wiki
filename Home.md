@@ -698,6 +698,9 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 ![U1dj8nq](https://github.com/joric/jorne/assets/852547/4e08d3c8-bdea-432f-a64c-33cf79bc6a32)
 <br>_[Unprofessional! Remove Immediately!](https://www.reddit.com/r/MechanicalKeyboards/comments/4lw3ua/photos_i_brought_my_atreus_to_work/)_
 
+![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
+<br>_Corne of the future!_
+
 </details>
 
 ## Archive
