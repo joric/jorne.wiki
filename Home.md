@@ -702,7 +702,7 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <br>_Corne of the future!_
 
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
-<br>_Про свинцовые припои и почему у меня нет друзей ([Паять - это просто! (PDF)](https://mightyohm.com/files/soldercomic/translations/Soldering%20is%20easy%20(RUS).pdf))_
+<br>_Про свинцовые припои и почему у меня нет друзей ([из PDF "Паять - это просто!"](https://mightyohm.com/files/soldercomic/translations/Soldering%20is%20easy%20(RUS).pdf))_
 
 </details>
 
