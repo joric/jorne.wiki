@@ -701,6 +701,9 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
 <br>_Corne of the future!_
 
+![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
+<br>_Почему у меня нет друзей_
+
 </details>
 
 ## Archive
