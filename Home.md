@@ -510,7 +510,7 @@ I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. I
 
 3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
 
-![jorne-tenting](https://i.imgur.com/aNGaJpM.jpg)
+![jorne-tenting](https://github.com/joric/jorne/assets/852547/91871075-f9e7-482e-ad6f-bfb3705063dc)
 
 You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
 
