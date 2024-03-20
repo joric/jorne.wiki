@@ -122,7 +122,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 MJ-4PP-9 (TRRS socket, we use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
 
-![trrs](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/283805988-4a3133a0-1065-46ea-8573-df975511a192.jpg)
+![trrs](https://github.com/joric/jorne/assets/852547/f71963d5-a5cd-4df3-b2da-a2cf0073307d)
 
 On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) footprint used there already shorts Sleeve and Tip so we only get 2 usable pins on TRS. See issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
