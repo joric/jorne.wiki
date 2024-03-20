@@ -690,7 +690,7 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <br>_Keyboard meetup in Vancouver, Matias factory_
 
 ![image](https://github.com/joric/jorne/assets/852547/81ce74f3-e9f3-4380-84e6-2bbad377d161)
-<br>_jopian (by @vandr0iy)_
+<br>_jopian (original keyboard by @vandr0iy)_
 
 ![photo_2023-11-01_00-49-27](https://github.com/joric/jorne/assets/852547/77c29380-a003-4aa2-bbad-04d972813825)
 <br>_[Manuform](https://geekhack.org/index.php?topic=46015.0) c номеронабирателем_
