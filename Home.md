@@ -666,7 +666,7 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <br>_Ну что за пиздец! Как на этом в игры играть?_ 
 
 ![ortho](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277973811-36d4164f-5fb4-46e2-9f50-5a76f9859e88.jpg)
-<br>_Ортопедическая поебень_
+<br>_Alice keyboard (Ортопедическая поебень)_
 
 ![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
 <br>_На этом можно в игры играть!_
