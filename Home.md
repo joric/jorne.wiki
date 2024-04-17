@@ -709,7 +709,7 @@ Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty coo
 <br>_Corne of the future!_
 
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
-<br>_Про свинцовые припои и почему у меня нет друзей ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Клавиатуры и дизайн](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
+<br>_Почему у меня нет друзей ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Клавиатуры и дизайн](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
 
 </details>
 
