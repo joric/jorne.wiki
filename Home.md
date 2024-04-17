@@ -485,7 +485,7 @@ Apparently sold by Xianyu (Taobao second hand market) user @wellxx. If you know 
 
 ![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
 
-####  Nusumi
+#####  Nusumi
 
 Nusumi is a new case, made from scratch, with Kunai used as an ispiration.
 
