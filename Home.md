@@ -487,7 +487,7 @@ Apparently sold by Xianyu (Taobao second hand market) user @wellxx. If you know 
 
 #####  Nusumi
 
-Nusumi is a new case, made from scratch, with Kunai used as an inspiration. The model is free and the topology is much better than Kunai.
+Nusumi is a new case, made from scratch, with Kunai used as an inspiration. The model is free and the shape and the topology is much better than Kunai.
 
 * https://www.printables.com/model/763144-nusumu-corne-keyboard-case
 
