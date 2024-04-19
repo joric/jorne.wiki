@@ -440,6 +440,16 @@ There is also Jorne hi-pro with tenting and m5 holes:
 
 ![jorne-m5](https://user-images.githubusercontent.com/852547/147506430-1384d122-7abf-424d-bc17-21118579e2d4.jpg)
 
+#### CRKBD / Jorne Keyboard Case v2
+
+By theoregnier. Available on printables.
+
+_I have added the slot for the extra key for Jorne Keyboard from model designed by Coumbaya. Also the tilted version..._
+
+* https://www.printables.com/model/481678-crkbd-jorne-keyboard-case-v2
+
+![large_display_272966427_289781063253167_1815938447000288489_n_481678](https://github.com/joric/jorne/assets/852547/df7d7cc9-565e-432d-bdf2-aa454a0f88cf)
+
 #### Corne cases
 
 There are also good Corne cases that you can use if you break off extra keys, namely:
