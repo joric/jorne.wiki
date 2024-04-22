@@ -653,9 +653,10 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 Rolio46 github mentions custom MBK keycaps with backlighting
 
 * https://fkcaps.com/custom/FGE2DW
-* https://github.com/MickiusMousius/Rolio46Keyboard
 
 ![FGE2DW](https://github.com/joric/jorne/assets/852547/a556cb24-f001-40a4-a405-ce8e67b62a39)
+
+* https://github.com/MickiusMousius/Rolio46Keyboard
 
 ![photo_2024-04-04_00-47-22](https://github.com/joric/jorne/assets/852547/aee6b879-7bff-4f9a-97ca-e4753f6eb6c9)
 
