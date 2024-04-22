@@ -656,7 +656,7 @@ Custom keycaps can be ordered on WASD website
 * http://www.cy384.com/projects/atreus-keyboard.html (wireless atreus example)
 * http://www.cy384.com/media/bin/atreus-keys.svg.zip (design SVG)
 
-Rolio46 github mentions custom MBK keycaps with backlighting
+Rolio46 keyboard uses custom MBK keycaps with backlighting:
 
 * https://fkcaps.com/custom/FGE2DW
 
