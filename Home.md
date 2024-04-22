@@ -294,7 +294,9 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ## Cases
 
-### Elecrow
+### Acrylic
+
+#### Elecrow
 
 * https://www.elecrow.com
 
@@ -318,15 +320,7 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
 
-### GDCTECH
-
-* https://www.aliexpress.com/item/32966756953.html
-
-Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for $33.04 total.
-
-![](https://i.imgur.com/48I8iua.jpg)
-
-### Ponoko
+#### Ponoko
 
 * https://make.ponoko.com
 
@@ -335,13 +329,27 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 
 ![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
 
-### Laserboost
+### Carbon
+
+#### GDCTECH
+
+* https://www.aliexpress.com/item/32966756953.html
+
+Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm sheets (one Jorne case), 1.5mm carbon fiber for $33.04 total.
+
+![](https://i.imgur.com/48I8iua.jpg)
+
+### Sheet Metal
+
+#### Laserboost
 
 * https://laserboost.com
 
 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
 
-### Bestcreating
+### CNC
+
+#### Bestcreating
 
 * https://aliexpress.com/store/4415195
 
@@ -353,7 +361,7 @@ Used for custom Corne cases by @bizunov. Costed about $200 total. Files are unav
 
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
 
-### JLCPCB
+#### JLCPCB
 
 * https://jlc3dp.com/cnc-machining
 
@@ -367,13 +375,13 @@ Posted here (2 Jan 2024): https://t.me/klavaorgwork/478324 (costed about $130 fo
 
 ![ergonaut-one](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/293629602-880b8cb7-c110-41ca-8078-0673bb848986.jpg)
 
-### Dadesign
+#### Dadesign
 
 * https://www.dadesin.com/cnc-machining.html
 
 Expensive high quality stuff. Untested. Example keyboard: https://t.me/skimoboy/599
 
-### ALLPCB
+#### ALLPCB
 
 * https://www.allpcb.com/cncOrder/CncMillingService
 
