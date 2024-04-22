@@ -650,6 +650,12 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 
 ### Custom legends
 
+Custom keycaps can be ordered on WASD website
+
+* http://www.wasdkeyboards.com/index.php/products/keycap-set/104-key-cherry-mx-keycap-set.html
+* http://www.cy384.com/projects/atreus-keyboard.html (wireless atreus example)
+* http://www.cy384.com/media/bin/atreus-keys.svg.zip (design SVG)
+
 Rolio46 github mentions custom MBK keycaps with backlighting
 
 * https://fkcaps.com/custom/FGE2DW
@@ -662,12 +668,7 @@ Rolio46 github mentions custom MBK keycaps with backlighting
 
 ### DIY legends
 
-Custom keycaps can be ordered on WASD website, see http://www.cy384.com/projects/atreus-keyboard.html "Due to the multiple fuctions and layers involved, I decided to have custom keycaps printed by WASD. You can grab my design SVG".
-
-* http://www.wasdkeyboards.com/index.php/products/keycap-set/104-key-cherry-mx-keycap-set.html
-* http://www.cy384.com/media/bin/atreus-keys.svg.zip
-
-You can also do your own dye-sublimation using dye-sublimation toner and curling flat iron (video):
+You can do your own dye-sublimation using dye-sublimation toner and curling flat iron (video):
 
 * https://youtu.be/jNZkzK4l0F8
 
