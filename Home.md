@@ -655,13 +655,14 @@ Custom Cherry MX keycaps can be ordered on WASD website:
 * http://www.wasdkeyboards.com/index.php/products/keycap-set/104-key-cherry-mx-keycap-set.html
 * http://www.cy384.com/projects/atreus-keyboard.html (example design svg)
 
+![atreus-keys](https://github.com/joric/jorne/assets/852547/5ea5ae71-c039-4138-b1b3-11e79917f762)
+
 Rolio46 keyboard uses custom MBK keycaps (choc profile) with backlighting:
 
 * https://fkcaps.com/custom/FGE2DW
+* https://github.com/MickiusMousius/Rolio46Keyboard
 
 ![FGE2DW](https://github.com/joric/jorne/assets/852547/a556cb24-f001-40a4-a405-ce8e67b62a39)
-
-* https://github.com/MickiusMousius/Rolio46Keyboard
 
 ![photo_2024-04-04_00-47-22](https://github.com/joric/jorne/assets/852547/aee6b879-7bff-4f9a-97ca-e4753f6eb6c9)
 
