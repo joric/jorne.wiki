@@ -653,14 +653,15 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 Custom Cherry MX keycaps can be ordered on WASD website:
 
 * http://www.wasdkeyboards.com/index.php/products/keycap-set/104-key-cherry-mx-keycap-set.html
-* http://www.cy384.com/projects/atreus-keyboard.html (example design svg)
+* http://www.cy384.com/projects/atreus-keyboard.html (example design)
 
 ![atreus-keys](https://github.com/joric/jorne/assets/852547/5ea5ae71-c039-4138-b1b3-11e79917f762)
+![atreus-revisited](https://github.com/joric/jorne/assets/852547/5218eaa9-e18b-47f0-ad79-ddc5a906c551)
 
 Rolio46 keyboard uses custom MBK keycaps (choc profile) with backlighting:
 
-* https://fkcaps.com/custom/FGE2DW
-* https://github.com/MickiusMousius/Rolio46Keyboard
+* https://fkcaps.com/custom/FGE2DW (example design)
+* https://github.com/MickiusMousius/Rolio46Keyboard (example keyboard)
 
 ![FGE2DW](https://github.com/joric/jorne/assets/852547/a556cb24-f001-40a4-a405-ce8e67b62a39)
 
