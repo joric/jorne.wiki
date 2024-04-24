@@ -508,6 +508,12 @@ Modeled after the original closed source case sold by Xianyu (Taobao second hand
 
 ![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
 
+There's an also an attempt to fix the (severely broken) Kunai:
+
+* https://makerworld.com/en/models/212790
+
+_The original model is a great design, thank you for mell0w's design sharing. However, there are many broken surfaces. Some of the broken surfaces, especially the large gap at the top, have been repaired based on the original model._
+
 #####  Nusumi
 
 Nusumi is a new case, made from scratch, with Kunai used as an inspiration. The model is free and the shape and the topology is much better than Kunai.
