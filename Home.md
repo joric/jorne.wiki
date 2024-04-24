@@ -524,7 +524,7 @@ Nusumu is a new case, made from scratch, with Kunai used as an inspiration. The 
 * https://www.printables.com/model/763144-nusumu-corne-keyboard-case
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1ca2arw/nusumu_corne_keyboard_tented_case/
 
-![nusumi](https://github.com/joric/jorne/assets/852547/29b4fe48-9026-40ed-a137-73d50b0ba857)
+![jxo8fo2rpyvc1](https://github.com/joric/jorne/assets/852547/576c670e-d66e-4f1a-9022-9488ad592672)
 
 #### Misc
 
