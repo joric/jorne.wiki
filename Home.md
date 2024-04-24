@@ -503,6 +503,12 @@ Really bad geometry (not recommended). Look for the Nusumu case below.
 
 ![20230625_160027](https://github.com/joric/jorne/assets/852547/2dbf9d3e-5c21-48ad-ac28-4e992ebf3fbb)
 
+There's an also an open source attempt to fix the (severely broken) Kunai:
+
+* https://makerworld.com/en/models/212790
+
+_The original model is a great design, thank you for mell0w's design sharing. However, there are many broken surfaces. Some of the broken surfaces, especially the large gap at the top, have been repaired based on the original model._
+
 Apparently there's a fixed closed source case sold by Xianyu (Taobao second hand market) user @wellxx. If you know where to get a model of that case with stickers, let me know. I'm not quite sure what case was first this one or Kunai, because it looks more recent.
 
 * https://www.zfrontier.com/app/flow/3aGkP9lbNraL (2023-04-05)
@@ -510,12 +516,6 @@ Apparently there's a fixed closed source case sold by Xianyu (Taobao second hand
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1cbopy2/the_evathemed_split_keyboard/
 
 ![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
-
-There's an also an attempt to fix the (severely broken) Kunai:
-
-* https://makerworld.com/en/models/212790
-
-_The original model is a great design, thank you for mell0w's design sharing. However, there are many broken surfaces. Some of the broken surfaces, especially the large gap at the top, have been repaired based on the original model._
 
 #####  Nusumu
 
