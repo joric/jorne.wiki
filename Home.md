@@ -496,17 +496,17 @@ plate | backplate
 
 The Kunai - Corne Case, Ergonomic Corne case designed to work with acrylic and FR4 Cornes plates by mell0w.
 
+* https://www.printables.com/en/model/317496-the-kunai-corne-case/files
+* [the-kunai-corne-case-model_files.zip](https://github.com/joric/jorne/files/13233726/the-kunai-corne-case-model_files.zip) (STL files)
+
+![20230625_160027](https://github.com/joric/jorne/assets/852547/2dbf9d3e-5c21-48ad-ac28-4e992ebf3fbb)
+
 Modeled after the original closed source case sold by Xianyu (Taobao second hand market) user @wellxx. If you know where to get a model, let me know.
 
 * https://www.zfrontier.com/app/flow/3aGkP9lbNraL
 * https://www.zfrontier.com/app/flow/ZbamNnObEWJY
 
 ![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
-
-* https://www.printables.com/en/model/317496-the-kunai-corne-case/files
-* [the-kunai-corne-case-model_files.zip](https://github.com/joric/jorne/files/13233726/the-kunai-corne-case-model_files.zip) (STL files)
-
-![20230625_160027](https://github.com/joric/jorne/assets/852547/2dbf9d3e-5c21-48ad-ac28-4e992ebf3fbb)
 
 #####  Nusumi
 
