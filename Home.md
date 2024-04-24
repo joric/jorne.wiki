@@ -507,6 +507,8 @@ There's an also an open source attempt to fix the (severely broken) Kunai:
 
 _The original model is a great design, thank you for mell0w's design sharing. However, there are many broken surfaces. Some of the broken surfaces, especially the large gap at the top, have been repaired based on the original model._
 
+**Chinese case**
+
 There's a Kunai-shaped closed source case sold by Xianyu (Taobao second hand market) user @wellxx. If you know where to get a model of that case, let me know. I'm not quite sure what case was first this one or Kunai, because these posts are more recent than the Kunai publishing date.
 
 * https://www.zfrontier.com/app/flow/3aGkP9lbNraL (2023-04-05)
