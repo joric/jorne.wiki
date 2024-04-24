@@ -498,15 +498,15 @@ The Kunai - Corne Case, Ergonomic Corne case designed to work with acrylic and F
 
 Really bad geometry (not recommended). Look for the Nusumu case below.
 
-* https://www.printables.com/en/model/317496-the-kunai-corne-case/files
+* https://www.printables.com/en/model/317496-the-kunai-corne-case/files (2022-10-18)
 * [the-kunai-corne-case-model_files.zip](https://github.com/joric/jorne/files/13233726/the-kunai-corne-case-model_files.zip) (STL files)
 
 ![20230625_160027](https://github.com/joric/jorne/assets/852547/2dbf9d3e-5c21-48ad-ac28-4e992ebf3fbb)
 
-Apparently modeled after the original closed source case sold by Xianyu (Taobao second hand market) user @wellxx. If you know where to get a model of that case with stickers, let me know.
+Apparently there's a fixed closed source case sold by Xianyu (Taobao second hand market) user @wellxx. If you know where to get a model of that case with stickers, let me know. I'm not quite sure what case was first this one or Kunai, because it looks more recent.
 
-* https://www.zfrontier.com/app/flow/3aGkP9lbNraL
-* https://www.zfrontier.com/app/flow/ZbamNnObEWJY
+* https://www.zfrontier.com/app/flow/3aGkP9lbNraL (2023-04-05)
+* https://www.zfrontier.com/app/flow/ZbamNnObEWJY (2023-04-05)
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1cbopy2/the_evathemed_split_keyboard/
 
 ![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
