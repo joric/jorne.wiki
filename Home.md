@@ -519,7 +519,7 @@ There's a Kunai-shaped closed source case sold by Xianyu (Taobao second hand mar
 
 #####  Nusumu
 
-Nusumu is a new case, made from scratch, with Kunai used as an inspiration. The model is free and the shape and the topology is much better than Kunai.
+Nusumu is a new case, made from scratch, with Kunai used as an inspiration. The model is free and the shape and the topology is better than Kunai.
 
 * https://www.printables.com/model/763144-nusumu-corne-keyboard-case
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1ca2arw/nusumu_corne_keyboard_tented_case/
