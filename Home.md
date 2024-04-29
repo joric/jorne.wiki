@@ -636,6 +636,8 @@ There are a lot of mouse pads and keyboard pads on Aliexpress that you can use a
 
 * https://aliexpress.ru/item/1005002329398554.html
 
+![](https://ae01.alicdn.com/kf/Hf69cc512be054d58b22c6946728e099eO/Ergonomic-Mouse-Pads-Silicon-Gel-Non-Slip-Streamline-Wrist-Rest-Support-Mat-Computer-Mouse-Pad-For.jpg)
+
 ## Alternative layouts
 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne.
