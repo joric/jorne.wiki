@@ -648,7 +648,7 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 * https://github.com/aroum/Watchman-layouts
 
-![](https://i.imgur.com/lEEkaxx.png)
+![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
 
 Also see mini layouts for Ferris/A-Dux (34-key):
 
