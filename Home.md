@@ -689,7 +689,7 @@ You can also do laser toner transfer using 3d printer with a laser etching mount
 
 * https://mysku.club/blog/diy/84746.html
 
-You can also do laser toner transfer with an clothing iron same way as you transfer toner for PCB etching, it works just as well.
+You can also do black laser toner transfer the same way as you do DIY PCB etching, it works just as well.
 
 ## Hall of fame
 
