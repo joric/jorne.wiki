@@ -632,6 +632,8 @@ A fancy wrist rest, with its own instagram page. It costs 70 eur a pair:
 
 ![deltahub](https://user-images.githubusercontent.com/852547/154852628-1ccde8c2-97d0-4fa8-bb4e-3e08248bb73c.jpg)
 
+# Other wrist rests
+
 There are a lot of mouse pads and keyboard pads on Aliexpress that you can use as wrist rests. This one looks interesting but it's only for the right hand:
 
 * https://aliexpress.ru/item/1005002329398554.html
