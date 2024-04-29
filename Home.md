@@ -638,7 +638,12 @@ There are a lot of mouse pads and keyboard pads on Aliexpress that you can use a
 
 * https://aliexpress.ru/item/1005002329398554.html
 
+<details>
+<summary>Picture</summary>
+
 ![](https://ae01.alicdn.com/kf/Hf69cc512be054d58b22c6946728e099eO/Ergonomic-Mouse-Pads-Silicon-Gel-Non-Slip-Streamline-Wrist-Rest-Support-Mat-Computer-Mouse-Pad-For.jpg)
+
+</details>
 
 ## Alternative layouts
 
