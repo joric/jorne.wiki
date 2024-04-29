@@ -646,11 +646,11 @@ There are a lot of mouse pads and keyboard pads on Aliexpress that you can use a
 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne.
 
-![42-buttons-is-enough](https://github.com/joric/jorne/assets/852547/25d6407c-8499-4a93-8af3-76e6a43ee0d2)
+![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
 
 * https://github.com/aroum/Watchman-layouts
 
-![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
+![](https://i.imgur.com/lEEkaxx.png)
 
 Also see mini layouts for Ferris/A-Dux (34-key):
 
