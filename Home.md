@@ -691,29 +691,22 @@ You can also do laser toner transfer using 3d printer with a laser etching mount
 
 You can also do black laser toner transfer the same way as you do DIY PCBs, it works just as well.
 
-## Hall of fame
-
-![](https://i.imgur.com/fxcWiB4.jpg)
-
-Also see (always check sizes before cutting, e.g. add outer size of the sheet or add a note that internal cutouts should be 14x14 mm):
-
-* https://www.reddit.com/r/MechanicalKeyboards/comments/exoatw/i_ordered_acrylic_cuts_for_3x3_pad_but/
-
-![](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
-
-Look, ma, no cutouts! (By ALLPCB, https://github.com/joric/jorne/wiki/Free-PCBs):
-
-![no-cutouts](https://user-images.githubusercontent.com/852547/181705172-11c45d1f-cb28-46e9-93f0-d51413d7e851.jpg)
-
-Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve):
-
-![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
-
 ## Memes
 
 <details>
 <summary>Expand</summary>
 
+![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
+<br>_Always check sizes before cutting (internal cutouts should be 14x14 mm)_
+
+![larger-numpad](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
+<br>_Slightly larger 3x3 numpad, see [reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/exoatw/i_ordered_acrylic_cuts_for_3x3_pad_but)_
+
+![no-cutouts](https://user-images.githubusercontent.com/852547/181705172-11c45d1f-cb28-46e9-93f0-d51413d7e851.jpg)
+<br>_Look, ma, no cutouts! (By ALLPCB, see https://github.com/joric/jorne/wiki/Free-PCBs)_
+
+![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
+<br>_Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve)_
 
 ![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
 <br>_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
