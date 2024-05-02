@@ -49,7 +49,7 @@ I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 * [Stay on Track and get to the Point!](https://www.reddit.com/r/MechanicalKeyboards/comments/ifolwm/stay_on_track_and_get_to_the_point)
 * https://github.com/manna-harbour/crkbd/tree/master/trackpoint
 
-Note that R61 comes in 2 parts naturally (T60 trackpoint is easier to get but it needs to be cut in half, this one is already split):
+Note that R61 comes in 2 parts (T60 trackpoint is easier to get but it needs to be cut in half, this one is already split):
 
 ![](https://i.imgur.com/XH3UUA5.jpg)
 
