@@ -379,7 +379,7 @@ Posted here (2 Jan 2024): https://t.me/klavaorgwork/478324 (costed about $130 fo
 
 * https://www.dadesin.com/cnc-machining.html
 
-Expensive high quality stuff. Untested. Example keyboard: https://t.me/skimoboy/599
+Expensive high quality stuff. Untested. Example keyboard: https://t.me/laversa_kbd/599
 
 #### ALLPCB
 
