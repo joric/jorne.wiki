@@ -31,7 +31,7 @@ The main idea behind Jorne is that it turns into Corne (same schematic/dimension
 
 How to order PCB if you are in the sanctioned Russia: https://t.me/devAlphaSierra/359
 
-## 2.1 vs 3.0
+### 2.1 vs 3.0
 
 3.0 was added as a courtesy to Foostan just to have an option. I strongly recommend 2.1.
 
