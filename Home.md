@@ -8,15 +8,15 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki). Also see [MechDB](https://mechdb.net/keyboards?controller=Pro%20Micro), [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards), [Dao](https://github.com/yumagulovrn/dao-choc-ble), [Nijuni (RT-22)](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu) and [Mriya](https://github.com/themaxbang/MRIYA).
 
+## TL;DR
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
+You can snap off pinky keys and use standard Corne cases, if needed. How to order PCBs if you are in the sanctioned Russia: https://t.me/devAlphaSierra/359
+
 ## Disclaimer
 
 _Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](https://youtu.be/7ix1l3GHVdY?t=2116))
 
 [![jorne_keyboard_2019-11-21_9skmn](https://user-images.githubusercontent.com/852547/178308360-b524a0ab-d786-4eb5-a4a7-77a7b2f412fe.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
-
-## TL;DR
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
-You can snap off pinky keys and use standard Corne cases, if needed. How to order PCBs if you are in the sanctioned Russia: https://t.me/devAlphaSierra/359
 
 ## Versions
 
