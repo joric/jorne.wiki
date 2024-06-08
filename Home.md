@@ -16,7 +16,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## TL;DR
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
-You can snap off pinky keys and use standard Corne cases, if needed.
+You can snap off pinky keys and use standard Corne cases, if needed. How to order PCB if you are in the sanctioned Russia: https://t.me/devAlphaSierra/359
 
 ## Versions
 
@@ -30,8 +30,6 @@ The main idea behind Jorne is that it turns into Corne (same schematic/dimension
 
 * Jorne is a remix of Corne (by [u/foostan](https://www.reddit.com/u/foostan)) and [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (by [u/KgOfHedgehogs](https://reddit.com/u/KgOfHedgehogs)).
 * Corne (Helidox) is a remix of [Minidox](https://github.com/That-Canadian/MiniDox_PCB) (by [u/That-Canadian](https://reddit.com/u/That-Canadian)) and [Helix](https://github.com/MakotoKurauchi/helix) by ([u/pluis9](https://www.reddit.com/u/pluis9/)).
-
-How to order PCB if you are in the sanctioned Russia: https://t.me/devAlphaSierra/359
 
 ### 2.1 vs 3.0
 
