@@ -16,7 +16,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## TL;DR
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
-You can snap off pinky keys and use 3rd-party corne cases if you want.
+You can snap off pinky keys and use standard corne cases, if needed.
 
 ## Versions
 
