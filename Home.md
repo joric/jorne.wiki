@@ -10,7 +10,7 @@ Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki). Also see 
 
 ## TL;DR
 Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
-You can snap off pinky keys and use standard Corne cases, if needed. How to order PCBs if you are in the sanctioned Russia: https://t.me/devAlphaSierra/359
+You can snap off pinky keys and use standard Corne case, if needed. How to order PCBs if you are in the sanctioned Russia: https://t.me/devAlphaSierra/359
 
 ## Disclaimer
 
