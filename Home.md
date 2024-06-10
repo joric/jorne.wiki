@@ -9,8 +9,7 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 Also check out [nRFMicro wiki](http://github.com/joric/nrfmicro/wiki). Also see [MechDB](https://mechdb.net/keyboards?controller=Pro%20Micro), [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards), [Dao](https://github.com/yumagulovrn/dao-choc-ble), [Nijuni (RT-22)](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu) and [Mriya](https://github.com/themaxbang/MRIYA).
 
 ## TL;DR
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read this wiki for two weeks. Get your PCBs in the mail.
-You can snap off pinky keys and use standard Corne case, if needed. How to order PCBs if you are in the sanctioned countries: https://t.me/devAlphaSierra/359
+Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Order parts on Aliexpress. Read this wiki for two weeks. Get the mail. You can snap off pinky keys and use standard Corne case, if needed. How to order PCBs if you are in the sanctioned countries: https://t.me/devAlphaSierra/359
 
 ## Disclaimer
 
