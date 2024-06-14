@@ -284,6 +284,11 @@ There is also a thumb version of ploopy mouse:
 
 ![ploopy-thumb](https://i.redd.it/gs0yd75lbtr71.jpg)
 
+Ploopy also makes headphones. I laughed so hard at this. https://github.com/ploopyco/headphones/wiki/Part-2%3A-Drivers
+
+![photo_2024-06-14_22-23-56](https://github.com/joric/jorne/assets/852547/a6c6e87e-2bda-4e33-866f-7a17bac683a0)
+
+
 ## Encoders
 
 ### EVQWGD001
