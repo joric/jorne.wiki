@@ -766,7 +766,7 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 <br>_Atreus vs thumbs_
 
 [![](https://img.youtube.com/vi/eI4qHdzCdo8/0.jpg)](https://youtu.be/eI4qHdzCdo8)
-<br>_Почему Ergodox в 2019 - отстой (Video)_
+<br>_[Почему Ergodox в 2019 - отстой (Video)](https://youtu.be/eI4qHdzCdo8)_
 
 </details>
 
