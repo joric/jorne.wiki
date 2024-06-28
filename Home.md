@@ -765,8 +765,8 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
 <br>_Почему у меня нет друзей ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Клавиатуры и дизайн](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
 
-[![](https://img.youtube.com/vi/eI4qHdzCdo8/maxresdefault.jpg)](https://youtu.be/eI4qHdzCdo8)
-<br>_[Почему Ergodox в 2019 - отстой (Video)](https://youtu.be/eI4qHdzCdo8)_
+[![](https://img.youtube.com/vi/eI4qHdzCdo8/0.jpg)](https://youtu.be/eI4qHdzCdo8)
+<br>_[Почему Ergodox в 2019 - отстой](https://youtu.be/eI4qHdzCdo8) (Video)_
 
 </details>
 
