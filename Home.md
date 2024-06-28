@@ -756,14 +756,14 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 ![U1dj8nq](https://github.com/joric/jorne/assets/852547/4e08d3c8-bdea-432f-a64c-33cf79bc6a32)
 <br>_[Unprofessional! Remove Immediately!](https://www.reddit.com/r/MechanicalKeyboards/comments/4lw3ua/photos_i_brought_my_atreus_to_work/) (reddit)_
 
+![atreus](https://github.com/joric/jorne/assets/852547/2ec1f57e-1dc5-40b2-b205-850244059b48)
+<br>_Atreus vs thumbs_
+
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
 <br>_Corne of the future!_
 
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
 <br>_Почему у меня нет друзей ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Клавиатуры и дизайн](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
-
-![atreus](https://github.com/joric/jorne/assets/852547/2ec1f57e-1dc5-40b2-b205-850244059b48)
-<br>_Atreus vs thumbs_
 
 [![](https://img.youtube.com/vi/eI4qHdzCdo8/0.jpg)](https://youtu.be/eI4qHdzCdo8)
 <br>_[Почему Ergodox в 2019 - отстой (Video)](https://youtu.be/eI4qHdzCdo8)_
