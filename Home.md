@@ -121,7 +121,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 ### TRRS
 
-MJ-4PP-9 (TRRS socket, we use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
+MJ-4PP-9 (TRRS socket, I use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
 
 ![trrs](https://github.com/joric/jorne/assets/852547/059b7a6f-1f2b-47cb-82c9-49da0815513f)
 
