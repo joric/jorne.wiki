@@ -696,7 +696,7 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 
 ## Memes
 
-<de/tails>
+<details>
 <summary>Click to expand</summary>
 
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
