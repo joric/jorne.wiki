@@ -696,8 +696,8 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 
 ## Memes
 
-<details>
-<summary>Expand</summary>
+<de/tails>
+<summary>Click to expand</summary>
 
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
 <br>_Always check sizes before cutting (internal cutouts should be 14x14 mm)_
