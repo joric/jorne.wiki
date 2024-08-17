@@ -369,6 +369,15 @@ _Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: N
 * https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
 * https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
 
+## Misc
+
+See https://github.com/joric/jorne/issues/20
+
+- [Sprintek SK8707](https://github.com/joric/jorne/wiki/Trackpoint#sk8707). In the wiki, the link leads to "once upon a time" subreddit. It's mostly dead, but it leads to a lovely discord channel where you can meet smart trackpoint enthusiasts who will be happy to help. That being said, it is worth mentioning the discord channel (not the subreddit) but ultimately everything you need to know about this particular module can be boiled down to two resources:
+    - Sprintek shop: [https://www.sprintek.com/en/products/PointingStick.aspx](https://www.sprintek.com/en/products/PointingStick.aspx)
+    - Datasheet. For instance, this one: [https://cscott.net/DS0046%20SK8707%20Pointing%20Stick%20Module%20Datasheet.pdf](https://cscott.net/DS0046%20SK8707%20Pointing%20Stick%20Module%20Datasheet.pdf) (blame on Sprintek not publishing it)
+- [USB Trackpoints](https://github.com/joric/jorne/wiki/Trackpoint#usb-trackpoints) can be easily sourced from Amazon, Walmart, AliExpress and more. The problem is that it's relatively new product on the market and the pinout is not well documented online, however it's no longer a mystery. I've mapped it myself (see [here](https://imgur.com/a/03jCaPE)) and some people mentioned that this module has been documented in ZMK community (no proof). I hope I can contribute to the [Trackpoint page on deskthority](https://deskthority.net/wiki/TrackPoint_Hardware) after I get my account approved but I can't predict when it will happen. In the meantime, I believe the readers of this repo's wiki can benefit from learning the pinout without having to do additional research.
+
 ## References
 
 * https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
