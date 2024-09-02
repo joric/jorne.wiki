@@ -808,3 +808,4 @@ Lesser known:
 * [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
 * [Гайд по корпусам для разработчиков электроники](https://formlab.ru/blog-page/199-razrabotke-korpusov) (FORMLAB 2023, Rus, PDF download form below)
+* https://dtf.ru/u/970007-duhovnaya-nishanka/2954764-lyudi-realno-polzuyutsya-takimi-klaviaturami-i-schitayut-chto-vse-normalno
