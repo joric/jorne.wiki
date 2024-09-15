@@ -242,6 +242,15 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 ![](https://i.imgur.com/9H5cdyA.png)
 
+### ProxSense TP565
+
+* Datasheet: https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf
+* Twitter: https://x.com/DRB_lab/status/1834955578604765415?t=VUzjEhkJhUM3LRYePaw1tA&s=19
+
+![GXcRuo1bwAQ7xUN](https://github.com/user-attachments/assets/e5a9f842-2320-4afa-92d3-2326ee27827b)
+
+Looks like it can be manufactured on JLCPCB but it doesn't seem open source just yet.
+
 ## Trackballs
 
 ### Blackberry trackball
