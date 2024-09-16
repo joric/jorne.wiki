@@ -251,6 +251,19 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 Looks like it can be manufactured on JLCPCB but it doesn't seem open source just yet.
 
+Azotek also makes controllers, such as TPS65 and IQS550
+
+* https://www.azoteq.com/product/iqs550-b000/
+
+The IQS550 is a projected capacitive touch and proximity trackpad/touchscreen controller implementation on the IQS5XX platform. 
+
+### TPS65
+
+* https://www.reddit.com/r/ErgoMechKeyboards/comments/10hbco2/added_a_tps65_touchpad_to_eskarp/
+
+![01m4t8ar1ada1](https://github.com/user-attachments/assets/bcf58475-c483-4f74-9ed4-35a3ce8e8d5c)
+
+
 ## Trackballs
 
 ### Blackberry trackball
