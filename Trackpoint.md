@@ -255,9 +255,9 @@ Azotek also makes controllers, such as TPS65 and IQS550
 
 * https://www.azoteq.com/product/iqs550-b000/
 
-The IQS550 is a projected capacitive touch and proximity trackpad/touchscreen controller implementation on the IQS5XX platform. 
+_The IQS550 is a projected capacitive touch and proximity trackpad/touchscreen controller implementation on the IQS5XX platform._
 
-### TPS65
+Another example of TPS65:
 
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/10hbco2/added_a_tps65_touchpad_to_eskarp/
 
