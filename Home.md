@@ -791,7 +791,10 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 <br>_https://github.com/pseudoku/ErgoWarp_
 
 ![warp](https://github.com/user-attachments/assets/52bd2df0-1a65-448c-92b4-04dbc393d399)
-<br>_It's not even my final form! https://www.reddit.com/r/MechanicalKeyboards/comments/b9k9s5/warp/_
+<br>_[It's not even my final form!](https://www.reddit.com/r/MechanicalKeyboards/comments/b9k9s5/warp/) (Reddit)_
+
+![g8cqayvhopva1](https://github.com/user-attachments/assets/efda8802-65ba-4584-83b4-45f7c6be2e0e)
+<br>_[Anyone tried the ErgoWarp?](https://www.reddit.com/r/ErgoMechKeyboards/comments/12wbog1/anyone_tried_the_ergowarp/) (Reddit)_
 
 </details>
 
