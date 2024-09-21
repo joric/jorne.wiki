@@ -622,6 +622,22 @@ There are much more:
 
 * https://aliexpress.com/wholesale?SearchText=laptop+legs
 
+## Totem
+
+Legs used for the Totem keyboard (tenting version)
+
+* https://github.com/BertPlasschaert/TOTEM-Tenting
+* https://github.com/GEIGEIGEIST/TOTEM
+* https://youtu.be/rvM2BthjEI4
+
+![Screenshot 2024-09-21 124130](https://github.com/user-attachments/assets/871f06aa-2779-42c7-85aa-e08f19dab426)
+
+You can just search for "Universal Laptop Stand Mini" on Aliexpress, they are very cheap (about $1-$2 a piece):
+
+* https://aliexpress.com/item/1005005445341882.html
+* https://aliexpress.com/item/1005005861392427.html
+* https://aliexpress.com/item/1005006462062888.html
+
 ## Wrist Rests
 
 ### Deltahub
