@@ -797,7 +797,7 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 <br>_[Anyone tried the ErgoWarp?](https://www.reddit.com/r/ErgoMechKeyboards/comments/12wbog1/anyone_tried_the_ergowarp/) (Reddit)_
 
 ![photo_2022-08-31_19-23-43](https://github.com/user-attachments/assets/6374fa00-2067-4487-9e84-162793097d2f)
-<br>_https://en.wikipedia.org/wiki/Chav_
+<br>_https://en.wikipedia.org/wiki/Chav vs Marks & Spencer Jacket_
 
 </details>
 
