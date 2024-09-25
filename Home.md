@@ -799,6 +799,15 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 ![photo_2022-08-31_19-23-43](https://github.com/user-attachments/assets/6374fa00-2067-4487-9e84-162793097d2f)
 <br>_Only chavs wear Marks & Spencer jackets https://en.wikipedia.org/wiki/Neil_Bratchpiece_
 
+![smaller_ass](https://github.com/user-attachments/assets/80094cf2-6ff2-4443-a894-4629240ce19b)
+<br>_Some infographics on HHKB 2019 classic and hybrid models ([Big ass](https://deskthority.net/viewtopic.php?p=456948#p456948))_
+
+![hunchback](https://github.com/user-attachments/assets/14190b40-3e5e-449a-b486-9841db006866)
+<br>[Quasimodo vs Esmeralda](https://deskthority.net/viewtopic.php?p=456948#p456948)_
+
+![zoomer](https://github.com/user-attachments/assets/4b3a2ba6-3289-4628-be8a-f266de73b4a5)
+<br>[Boomer + zoomer](https://deskthority.net/viewtopic.php?p=456948#p456948)_
+
 </details>
 
 ## Archive
