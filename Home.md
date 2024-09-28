@@ -851,4 +851,7 @@ Lesser known:
 ![photo_2024-04-05_20-09-07](https://github.com/user-attachments/assets/11314b09-de2f-4806-b0fe-42f447042bee)
 <br>_Enki ([Telegram](https://t.me/kbdAE/5353))_
 
+![photo_2021-08-31_09-39-02](https://github.com/user-attachments/assets/11ac054a-9276-4e12-945a-744813b5f757)
+<br>_Why it doesn't work I wonder_
+
 </details>
