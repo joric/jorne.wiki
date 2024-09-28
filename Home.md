@@ -710,6 +710,43 @@ You can also do laser toner transfer using 3d printer with a laser etching mount
 
 You can also do black laser toner transfer the same way as you do DIY PCBs, it works just as well.
 
+## Archive
+
+Steel plates and other files moved to [[Archive]].
+
+## Testimonials
+
+* http://xahlee.info/kbd/corne_jorne_keyboard.html
+* https://github.com/BenRoe/awesome-mechanical-keyboard
+* https://habr.com/ru/post/526338/
+
+## Links
+
+I realized I didn't provide a list of keyboard generators and layout editors, so here they are:
+
+* http://www.keyboard-layout-editor.com - (KLE) Most popular tool, exports to SVG
+* http://builder.swillkb.com - plate and case builder
+* https://kbfirmware.com - Keyboard Firmware Builder (makes QMK config, helps with handwiring)
+* https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
+
+Lesser known:
+
+* https://github.com/soundmonster/samoklava PCB generator in github automation scripts
+* https://keyboardsimulator.xyz - shows KLE layouts in 3d
+
+## References
+
+* Jorne software wiki: https://github.com/joric/qmk/wiki/jorne
+* https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
+* [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
+* [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
+* https://yushakobo.jp/shop/a01mc-00/ (spring headers)
+* https://www.40percent.club/2016/07/diodes.html
+* [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
+* https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
+* [Гайд по корпусам для разработчиков электроники](https://formlab.ru/blog-page/199-razrabotke-korpusov) (FORMLAB 2023, Rus, PDF download form below)
+* https://dtf.ru/u/970007-duhovnaya-nishanka/2954764-lyudi-realno-polzuyutsya-takimi-klaviaturami-i-schitayut-chto-vse-normalno
+
 ## Memes
 
 <details>
@@ -812,40 +849,3 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 <br>_I make a dongle display for my retro Cygnus keyboard ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/1brjqy0/i_make_a_zmk_keyboard_macintosh_dongle_display/)) ([Github](https://github.com/rain2813/zmk-cygnus-oled))_
 
 </details>
-
-## Archive
-
-Steel plates and other files moved to [[Archive]].
-
-## Testimonials
-
-* http://xahlee.info/kbd/corne_jorne_keyboard.html
-* https://github.com/BenRoe/awesome-mechanical-keyboard
-* https://habr.com/ru/post/526338/
-
-## Links
-
-I realized I didn't provide a list of keyboard generators and layout editors, so here they are:
-
-* http://www.keyboard-layout-editor.com - (KLE) Most popular tool, exports to SVG
-* http://builder.swillkb.com - plate and case builder
-* https://kbfirmware.com - Keyboard Firmware Builder (makes QMK config, helps with handwiring)
-* https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
-
-Lesser known:
-
-* https://github.com/soundmonster/samoklava PCB generator in github automation scripts
-* https://keyboardsimulator.xyz - shows KLE layouts in 3d
-
-## References
-
-* Jorne software wiki: https://github.com/joric/qmk/wiki/jorne
-* https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
-* [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
-* [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
-* https://yushakobo.jp/shop/a01mc-00/ (spring headers)
-* https://www.40percent.club/2016/07/diodes.html
-* [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
-* https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
-* [Гайд по корпусам для разработчиков электроники](https://formlab.ru/blog-page/199-razrabotke-korpusov) (FORMLAB 2023, Rus, PDF download form below)
-* https://dtf.ru/u/970007-duhovnaya-nishanka/2954764-lyudi-realno-polzuyutsya-takimi-klaviaturami-i-schitayut-chto-vse-normalno
