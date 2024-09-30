@@ -1,5 +1,3 @@
-## Tilting/Tenting
-
 What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
 
 ![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
