@@ -293,10 +293,6 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
-## Cases
-
-Moved to [[Cases]].
-
 ## Alternative layouts
 
 ### Watchman
@@ -386,6 +382,14 @@ Lesser known:
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
 * [Гайд по корпусам для разработчиков электроники](https://formlab.ru/blog-page/199-razrabotke-korpusov) (FORMLAB 2023, Rus, PDF download form below)
 * https://dtf.ru/u/970007-duhovnaya-nishanka/2954764-lyudi-realno-polzuyutsya-takimi-klaviaturami-i-schitayut-chto-vse-normalno
+
+## Cases
+
+Moved to [[Cases]].
+
+## 3D Printing
+
+Moved to [[3D Printing]].
 
 ## Memes
 
