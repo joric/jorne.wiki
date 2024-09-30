@@ -297,10 +297,6 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 Moved to [[Cases]].
 
-## Tilting/Tenting
-
-Moved to [[Tenting]].
-
 ## Wrist Rests
 
 ### Deltahub
