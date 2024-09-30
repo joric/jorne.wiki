@@ -58,22 +58,22 @@
 ![photo_2020-06-13_16-15-17](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171368-d03d60a4-b634-4a17-8744-a36d33c887fb.jpg)
 <br>_Look how they massacred my boy_
 
-### Clay
+### Klavaorg Clay
 
 ![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
 <br>_Dumang DK6 vs Klavaorg_
 
-### Sticks
+### Klavaorg Sticks
 
 ![photo_2024-04-29_17-12-35](https://github.com/joric/jorne/assets/852547/4220cf77-bb43-44c7-9e29-8586a64f655e)
 <br>_Ice-cream-stick keyboards (from https://t.me/klavaorgwork/90128)_
 
-### As Seen By
+### As Seen By Klavaorg
 
 ![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
 <br>_As seen by Klavaorg_
 
-### Meetup
+### Wancouver Meetup
 
 ![photo_2024-01-10_19-30-30](https://github.com/joric/jorne/assets/852547/2d328046-59ef-4a8c-884c-5211336bbfbd)
 <br>_Keyboard meetup in Vancouver, Matias factory_
