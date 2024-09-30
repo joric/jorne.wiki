@@ -102,6 +102,14 @@ Makes CNC now. Untested.
 
 It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
 
+## Screen Protectors
+
+You can buy glass screen protectors separately on Keyhive (there are LOTS of them!):
+
+* https://keyhive.xyz/shop/corne-helidox-oled-acrylic-covers
+
+![image](https://user-images.githubusercontent.com/852547/124509587-b47bd700-ddeb-11eb-9e95-4dff5b326c07.png)
+
 ## 3D Printing
 
 Moved to [[3D Printing]].
