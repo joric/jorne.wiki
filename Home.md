@@ -411,7 +411,7 @@ Moved to [[3D Printing]].
 
 ## Tilting/Tenting
 
-Moved to [[Tilting/Tenting]].
+Moved to [[Tenting]].
 
 ## Wrist Rests
 
