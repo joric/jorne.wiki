@@ -166,4 +166,4 @@
 ### Jorne Soldering
 
 ![photo_2021-08-31_09-39-02](https://github.com/user-attachments/assets/11ac054a-9276-4e12-945a-744813b5f757)
-<br>_Why it doesn't work I wonder ([Telegram](https://t.me/toxickb/1853))_
+<br>_Why it doesn't work ([Telegram](https://t.me/toxickb/1853))_
