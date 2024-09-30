@@ -1,5 +1,3 @@
-For 3D printed cases see [[3D Printing]].
-
 ### Acrylic
 
 #### Elecrow
