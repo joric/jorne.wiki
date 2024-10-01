@@ -293,7 +293,9 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 * https://github.com/ChuseCubr/mini-ryoku (34-key)
 * https://github.com/aroum/keeper-layouts (34-key) by Watchman
 
-Also see [[Keycaps]] article about custom keycaps.
+## Keycaps
+
+See [[Keycaps]] article about custom keycaps.
 
 ## Archive
 
