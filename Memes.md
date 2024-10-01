@@ -108,7 +108,7 @@
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
 <br>_Почему у меня нет друзей ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Клавиатуры и дизайн](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
 
-### Small HHKB
+### 40% HHKB
 
 ![hhkb](https://github.com/user-attachments/assets/79bfb90c-fe15-4527-9481-617e0961e987)
 <br>_midjourney, нарисуй 40% hhkb (ххкб без цифр)_
