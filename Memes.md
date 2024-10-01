@@ -3,7 +3,7 @@
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
 <br>_Always check sizes before cutting (internal cutouts should be 14x14 mm)_
 
-### Large Numpad
+### Extra Large Numpad
 
 ![larger-numpad](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
 <br>_Slightly larger 3x3 numpad, see [reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/exoatw/i_ordered_acrylic_cuts_for_3x3_pad_but)_
