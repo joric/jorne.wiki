@@ -244,6 +244,7 @@ There are 3D printed parts for them:
 
 * https://www.printables.com/model/472993-raised-wrist-rest-stand
 * https://www.reddit.com/r/MechanicalKeyboards/comments/6ncw5x/dactyl_is_evolving_update_to_extended_bottom_case/
+* https://www.thingiverse.com/thing:2436848
 
 ![q4cT088](https://github.com/user-attachments/assets/f9f529a4-f42b-4a85-90de-cac216af1e10)
 
