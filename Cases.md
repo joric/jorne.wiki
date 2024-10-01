@@ -109,25 +109,6 @@ You can buy glass screen protectors separately on Keyhive (there are LOTS of the
 
 ![image](https://user-images.githubusercontent.com/852547/124509587-b47bd700-ddeb-11eb-9e95-4dff5b326c07.png)
 
-## Wrist Rests
-
-### Deltahub
-
-A fancy wrist rest, with its own instagram page. It costs 70 eur a pair:
-
-* https://deltahub.io
-* https://www.instagram.com/deltahub.io
-
-![deltahub](https://user-images.githubusercontent.com/852547/154852628-1ccde8c2-97d0-4fa8-bb4e-3e08248bb73c.jpg)
-
-### Other wrist rests
-
-There are a lot of mouse pads and keyboard pads on Aliexpress that you can use as wrist rests. This one looks interesting but it's only for the right hand:
-
-* https://aliexpress.ru/item/1005002329398554.html
-
-![wrist-rests](https://github.com/joric/jorne/assets/852547/7595e01c-445e-47c6-8619-04cdaf47136e)
-
 ## Tilting/Tenting
 
 What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
@@ -228,6 +209,25 @@ You can just search for "Universal Laptop Stand Mini" on Aliexpress, they are ve
 * https://aliexpress.com/item/1005005445341882.html
 * https://aliexpress.com/item/1005005861392427.html
 * https://aliexpress.com/item/1005006462062888.html
+
+## Wrist Rests
+
+### Deltahub
+
+A fancy wrist rest, with its own instagram page. It costs 70 eur a pair:
+
+* https://deltahub.io
+* https://www.instagram.com/deltahub.io
+
+![deltahub](https://user-images.githubusercontent.com/852547/154852628-1ccde8c2-97d0-4fa8-bb4e-3e08248bb73c.jpg)
+
+### Other wrist rests
+
+There are a lot of mouse pads and keyboard pads on Aliexpress that you can use as wrist rests. This one looks interesting but it's only for the right hand:
+
+* https://aliexpress.ru/item/1005002329398554.html
+
+![wrist-rests](https://github.com/joric/jorne/assets/852547/7595e01c-445e-47c6-8619-04cdaf47136e)
 
 
 ## 3D Printing
