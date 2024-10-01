@@ -279,26 +279,6 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 Steel plates and other files moved to [[Archive]].
 
-## Testimonials
-
-* http://xahlee.info/kbd/corne_jorne_keyboard.html
-* https://github.com/BenRoe/awesome-mechanical-keyboard
-* https://habr.com/ru/post/526338/
-
-## Links
-
-I realized I didn't provide a list of keyboard generators and layout editors, so here they are:
-
-* http://www.keyboard-layout-editor.com - (KLE) Most popular tool, exports to SVG
-* http://builder.swillkb.com - plate and case builder
-* https://kbfirmware.com - Keyboard Firmware Builder (makes QMK config, helps with handwiring)
-* https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
-
-Lesser known:
-
-* https://github.com/soundmonster/samoklava PCB generator in github automation scripts
-* https://keyboardsimulator.xyz - shows KLE layouts in 3d
-
 ## References
 
 * Jorne software wiki: https://github.com/joric/qmk/wiki/jorne
@@ -310,6 +290,21 @@ Lesser known:
 * [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
 * [Гайд по корпусам для разработчиков электроники](https://formlab.ru/blog-page/199-razrabotke-korpusov) (FORMLAB 2023, Rus, PDF download form below)
+
+### Testimonials
+
+* http://xahlee.info/kbd/corne_jorne_keyboard.html
+* https://github.com/BenRoe/awesome-mechanical-keyboard
+* https://habr.com/ru/post/526338/
+
+### Keyboard Editors
+
+* http://www.keyboard-layout-editor.com - (KLE) Most popular tool, exports to SVG
+* http://builder.swillkb.com - plate and case builder
+* https://kbfirmware.com - Keyboard Firmware Builder (makes QMK config, helps with handwiring)
+* https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
+* https://github.com/soundmonster/samoklava PCB generator in github automation scripts
+* https://keyboardsimulator.xyz - shows KLE layouts in 3d
 
 ## Cases
 
