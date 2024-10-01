@@ -275,10 +275,6 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
-## Keycaps
-
-See [[Keycaps]] article about custom keycaps.
-
 ## Archive
 
 Steel plates and other files moved to [[Archive]].
@@ -322,6 +318,10 @@ Moved to [[Cases]].
 ## 3D Printing
 
 Moved to [[3D Printing]].
+
+## Keycaps
+
+Moved to [[Keycaps]].
 
 ## Memes
 
