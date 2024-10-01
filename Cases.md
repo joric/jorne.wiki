@@ -231,9 +231,9 @@ There are a lot of mouse pads and keyboard pads on Aliexpress that you can use a
 
 ![wrist-rests](https://github.com/joric/jorne/assets/852547/7595e01c-445e-47c6-8619-04cdaf47136e)
 
-### Silicone Wrist Rests
+### Gel Wrist Rests
 
-AKA Gel Wrist Rest Cushion
+AKA Silicone Gel Wrist Rest Cushion
 
 * https://www.amazon.com/dp/B08PB2G34D
 * https://www.ebay.com/itm/403771291539
