@@ -1,5 +1,3 @@
-## Keycaps
-
 ### Custom legends
 
 Custom Cherry MX keycaps can be ordered on WASD website:
