@@ -243,10 +243,10 @@ AKA Gel Wrist Rest Cushion
 There are 3D printed parts for them:
 
 * https://www.printables.com/model/472993-raised-wrist-rest-stand
+* https://www.reddit.com/r/MechanicalKeyboards/comments/6ncw5x/dactyl_is_evolving_update_to_extended_bottom_case/
 
-And even a whole keyboards:
+![q4cT088](https://github.com/user-attachments/assets/f9f529a4-f42b-4a85-90de-cac216af1e10)
 
-![photo_2024-09-26_16-51-31](https://github.com/user-attachments/assets/68d3370c-9072-456e-8fd8-fdc6008e4e5a)
 
 ## 3D Printing
 
