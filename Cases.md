@@ -223,7 +223,7 @@ A fancy wrist rest, with its own instagram page. It costs 70 eur a pair:
 
 ![deltahub](https://user-images.githubusercontent.com/852547/154852628-1ccde8c2-97d0-4fa8-bb4e-3e08248bb73c.jpg)
 
-### Other wrist rests
+### Mouse Pads
 
 There are a lot of mouse pads and keyboard pads on Aliexpress that you can use as wrist rests. This one looks interesting but it's only for the right hand:
 
@@ -231,6 +231,22 @@ There are a lot of mouse pads and keyboard pads on Aliexpress that you can use a
 
 ![wrist-rests](https://github.com/joric/jorne/assets/852547/7595e01c-445e-47c6-8619-04cdaf47136e)
 
+### Silicone Wrist Rests
+
+AKA Gel Wrist Rest Cushion
+
+* https://www.amazon.com/dp/B08PB2G34D
+* https://www.ebay.com/itm/403771291539
+
+![61Ga2TRCtcL _AC_SL1280_](https://github.com/user-attachments/assets/336b50cf-e2c1-40a0-a2f1-b52728612ad3)
+
+There are 3D printed parts for them:
+
+* https://www.printables.com/model/472993-raised-wrist-rest-stand
+
+And even a whole keyboards:
+
+![photo_2024-09-26_16-51-31](https://github.com/user-attachments/assets/68d3370c-9072-456e-8fd8-fdc6008e4e5a)
 
 ## 3D Printing
 
