@@ -73,7 +73,7 @@
 ![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
 <br>_As seen by Klavaorg_
 
-### Wancouver Meetup
+### Vancouver Meetup
 
 ![photo_2024-01-10_19-30-30](https://github.com/joric/jorne/assets/852547/2d328046-59ef-4a8c-884c-5211336bbfbd)
 <br>_Keyboard meetup in Vancouver, Matias factory_
