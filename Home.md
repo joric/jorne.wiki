@@ -281,14 +281,15 @@ Steel plates and other files moved to [[Archive]].
 
 ## References
 
-* Jorne software wiki: https://github.com/joric/qmk/wiki/jorne
+### Pictures
+
 * https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
+
+### Guides
+
 * [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
 * [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
-* https://yushakobo.jp/shop/a01mc-00/ (spring headers)
-* https://www.40percent.club/2016/07/diodes.html
 * [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
-* https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
 * [Гайд по корпусам для разработчиков электроники](https://formlab.ru/blog-page/199-razrabotke-korpusov) (FORMLAB 2023, Rus, PDF download form below)
 
 ### Testimonials
@@ -305,6 +306,12 @@ Steel plates and other files moved to [[Archive]].
 * https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
 * https://github.com/soundmonster/samoklava PCB generator in github automation scripts
 * https://keyboardsimulator.xyz - shows KLE layouts in 3d
+
+### Miscellaneous
+
+* https://yushakobo.jp/shop/a01mc-00/ (spring headers)
+* https://www.40percent.club/2016/07/diodes.html
+* https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
 
 ## Cases
 
