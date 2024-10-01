@@ -143,7 +143,7 @@
 ![smaller_ass](https://github.com/user-attachments/assets/80094cf2-6ff2-4443-a894-4629240ce19b)
 <br>_Some infographics on HHKB 2019 classic and hybrid models: Big ass ([Deskthority](https://deskthority.net/viewtopic.php?p=456948#p456948))_
 
-### Quasimodo HHKB
+### Quasimodo vs Esmeralda
 
 ![hunchback](https://github.com/user-attachments/assets/14190b40-3e5e-449a-b486-9841db006866)
 <br>_Quasimodo vs Esmeralda ([Deskthority](https://deskthority.net/viewtopic.php?p=456948#p456948))_
