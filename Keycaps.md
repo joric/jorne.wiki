@@ -1,20 +1,4 @@
-## Alternative layouts
-
-### Watchman
-
-There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne.
-
-![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
-
-* https://github.com/aroum/Watchman-layouts
-
-![](https://i.imgur.com/lEEkaxx.png)
-
-Also see mini layouts for Ferris/A-Dux (34-key):
-
-* https://github.com/manna-harbour/miryoku (36/34-key)
-* https://github.com/ChuseCubr/mini-ryoku (34-key)
-* https://github.com/aroum/keeper-layouts (34-key) by Watchman
+## Legends
 
 ### Custom legends
 
@@ -48,3 +32,21 @@ You can also do laser toner transfer using 3d printer with a laser etching mount
 * https://mysku.club/blog/diy/84746.html
 
 You can also do black laser toner transfer the same way as you do DIY PCBs, it works just as well.
+
+## Alternative layouts
+
+### Watchman
+
+There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne.
+
+![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
+
+* https://github.com/aroum/Watchman-layouts
+
+![](https://i.imgur.com/lEEkaxx.png)
+
+Also see mini layouts for Ferris/A-Dux (34-key):
+
+* https://github.com/manna-harbour/miryoku (36/34-key)
+* https://github.com/ChuseCubr/mini-ryoku (34-key)
+* https://github.com/aroum/keeper-layouts (34-key) by Watchman
