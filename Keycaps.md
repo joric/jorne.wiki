@@ -1,3 +1,5 @@
+This is an article about custom keycaps. For the stock keycaps see BOM section of the [[Home]] article.
+
 ## Legends
 
 ### Custom legends
