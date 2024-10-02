@@ -98,4 +98,4 @@ You can just search for "Universal Laptop Stand Mini" on Aliexpress, they are ve
 * https://aliexpress.com/item/1005005861392427.html
 * https://aliexpress.com/item/1005006462062888.html
 
-Also see [[3D Printing]], [[Pads]].
+Also see [[Cases]], [[3D Printing]], [[Pads]].
