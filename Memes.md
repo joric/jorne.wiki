@@ -167,3 +167,8 @@
 
 ![photo_2021-08-31_09-39-02](https://github.com/user-attachments/assets/11ac054a-9276-4e12-945a-744813b5f757)
 <br>_Why it doesn't work ([Telegram](https://t.me/toxickb/1853))_
+
+### Spyderco
+
+![photo_2023-01-17_00-41-26](https://github.com/user-attachments/assets/7eb2f6ad-2aab-41bb-9b11-ca341216bde0)
+<br>_Я с моим любимым ножом, Spyderco Harpy. Очень удобно доставать и кушать огурцы из банки.
