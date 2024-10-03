@@ -35,5 +35,3 @@ There are 3D printed parts for them:
 * https://www.thingiverse.com/thing:2436848
 
 ![q4cT088](https://github.com/user-attachments/assets/f9f529a4-f42b-4a85-90de-cac216af1e10)
-
-Also see [[Cases]], [[Legs]], [[3D Printing]].
