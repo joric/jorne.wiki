@@ -317,10 +317,6 @@ Steel plates and other files moved to [[Archive]].
 
 Moved to [[Cases]].
 
-## 3D Printing
-
-Moved to [[3D Printing]].
-
 ## Keycaps
 
 Moved to [[Keycaps]].
