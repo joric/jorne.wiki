@@ -275,10 +275,6 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
-## Archive
-
-Steel plates and other files moved to [[Archive]].
-
 ## References
 
 ### Pictures
@@ -312,6 +308,10 @@ Steel plates and other files moved to [[Archive]].
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
 * https://www.40percent.club/2016/07/diodes.html
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
+
+## Archive
+
+Moved to [[Archive]].
 
 ## Cases
 
