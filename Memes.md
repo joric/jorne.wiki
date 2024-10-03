@@ -58,22 +58,22 @@
 ![photo_2020-06-13_16-15-17](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171368-d03d60a4-b634-4a17-8744-a36d33c887fb.jpg)
 <br>_Look how they massacred my boy_
 
-### Klavaorg Clay
+### Clay
 
 ![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
 <br>_Dumang DK6 vs Klavaorg_
 
-### Klavaorg Sticks
+### Sticks
 
 ![photo_2024-04-29_17-12-35](https://github.com/joric/jorne/assets/852547/4220cf77-bb43-44c7-9e29-8586a64f655e)
 <br>_Ice-cream-stick keyboards (from https://t.me/klavaorgwork/90128)_
 
-### As Seen By Klavaorg
+### As Seen By
 
 ![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
 <br>_As seen by Klavaorg_
 
-### Vancouver Meetup
+### Matias
 
 ![photo_2024-01-10_19-30-30](https://github.com/joric/jorne/assets/852547/2d328046-59ef-4a8c-884c-5211336bbfbd)
 <br>_Keyboard meetup in Vancouver, Matias factory_
@@ -83,7 +83,7 @@
 ![image](https://github.com/joric/jorne/assets/852547/81ce74f3-e9f3-4380-84e6-2bbad377d161)
 <br>_jopian (original keyboard by @vandr0iy)_
 
-### Manuform Rotary
+### Manuform
 
 ![photo_2023-11-01_00-49-27](https://github.com/joric/jorne/assets/852547/77c29380-a003-4aa2-bbad-04d972813825)
 <br>_[Manuform](https://geekhack.org/index.php?topic=46015.0) c номеронабирателем_
@@ -93,27 +93,27 @@
 ![U1dj8nq](https://github.com/joric/jorne/assets/852547/4e08d3c8-bdea-432f-a64c-33cf79bc6a32)
 <br>_[Unprofessional! Remove Immediately!](https://www.reddit.com/r/MechanicalKeyboards/comments/4lw3ua/photos_i_brought_my_atreus_to_work/) (reddit)_
 
-### Atreus Thumbs
+### Atreus
 
 ![atreus](https://github.com/joric/jorne/assets/852547/2ec1f57e-1dc5-40b2-b205-850244059b48)
 <br>_Atreus vs thumbs_
 
-### Corne of the Future
+### Corne
 
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
 <br>_Corne of the future! (Note the left display isn't even a display, it's a note holder.)_
 
-### No Friends
+### Friends
 
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
 <br>_Почему у меня нет друзей ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Клавиатуры и дизайн](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
 
-### 40% HHKB
+### HHKB
 
 ![hhkb](https://github.com/user-attachments/assets/79bfb90c-fe15-4527-9481-617e0961e987)
 <br>_midjourney, нарисуй 40% hhkb (ххкб без цифр)_
 
-### Ergodox 2019
+### Ergodox
 
 [![](https://img.youtube.com/vi/eI4qHdzCdo8/0.jpg)](https://youtu.be/eI4qHdzCdo8)
 <br>_[Почему Ergodox в 2019 - отстой](https://youtu.be/eI4qHdzCdo8) (Video)_
@@ -128,7 +128,7 @@
 ![warp](https://github.com/user-attachments/assets/52bd2df0-1a65-448c-92b4-04dbc393d399)
 <br>_[It's not even my final form!](https://www.reddit.com/r/MechanicalKeyboards/comments/b9k9s5/warp/) (Reddit)_
 
-### Wooden Handle
+### Handle
 
 ![g8cqayvhopva1](https://github.com/user-attachments/assets/efda8802-65ba-4584-83b4-45f7c6be2e0e)
 <br>_[Anyone tried the ErgoWarp?](https://www.reddit.com/r/ErgoMechKeyboards/comments/12wbog1/anyone_tried_the_ergowarp/) (Reddit)_
@@ -138,37 +138,37 @@
 ![photo_2022-08-31_19-23-43](https://github.com/user-attachments/assets/6374fa00-2067-4487-9e84-162793097d2f)
 <br>_Only chavs wear Marks & Spencer jackets https://en.wikipedia.org/wiki/Neil_Bratchpiece_
 
-### Big Ass HHKB
+### Big Ass
 
 ![smaller_ass](https://github.com/user-attachments/assets/80094cf2-6ff2-4443-a894-4629240ce19b)
 <br>_Some infographics on HHKB 2019 classic and hybrid models: Big ass ([Deskthority](https://deskthority.net/viewtopic.php?p=456948#p456948))_
 
-### Quasimodo vs Esmeralda
+### Quasimodo
 
 ![hunchback](https://github.com/user-attachments/assets/14190b40-3e5e-449a-b486-9841db006866)
 <br>_Quasimodo vs Esmeralda ([Deskthority](https://deskthority.net/viewtopic.php?p=456948#p456948))_
 
-### Boomer vs Zoomer
+### Zoomer
 
 ![zoomer](https://github.com/user-attachments/assets/4b3a2ba6-3289-4628-be8a-f266de73b4a5)
 <br>_Boomer + zoomer ([Deskthority](https://deskthority.net/viewtopic.php?p=456948#p456948))_
 
-### Retro Cygnus
+### Cygnus
 
 ![j6mrve8ohhrc1](https://github.com/user-attachments/assets/efcdf48d-1813-427e-8009-a3f1b2bef330)
 <br>_I make a dongle display for my retro Cygnus keyboard ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/1brjqy0/i_make_a_zmk_keyboard_macintosh_dongle_display/)) ([Github](https://github.com/rain2813/zmk-cygnus-oled))_
 
-### Industrial Enki
+### Enki
 
 ![photo_2024-04-05_20-09-07](https://github.com/user-attachments/assets/11314b09-de2f-4806-b0fe-42f447042bee)
 <br>_Enki natural environment ([Telegram](https://t.me/kbdAE/5353))_
 
-### Jorne Soldering
+### Soldering
 
 ![photo_2021-08-31_09-39-02](https://github.com/user-attachments/assets/11ac054a-9276-4e12-945a-744813b5f757)
 <br>_Why it doesn't work ([Telegram](https://t.me/toxickb/1853))_
 
-### Spyderco
+### Knife
 
 ![photo_2023-01-17_00-41-26](https://github.com/user-attachments/assets/7eb2f6ad-2aab-41bb-9b11-ca341216bde0)
 <br>_Я с моим любимым ножом, Spyderco Harpy. Очень удобно доставать огурцы из банки._
