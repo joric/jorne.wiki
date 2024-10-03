@@ -13,17 +13,17 @@
 ![no-cutouts](https://user-images.githubusercontent.com/852547/181705172-11c45d1f-cb28-46e9-93f0-d51413d7e851.jpg)
 <br>_Look, ma, no cutouts! (By ALLPCB, see https://github.com/joric/jorne/wiki/Free-PCBs)_
 
-### Cursed Moonlander
+### Moonlander
 
 ![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
 <br>_Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve)_
 
-### Jorne by Joric
+### Joric
 
 ![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
 <br>_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 
-### How to Play
+### Games
 
 ![enZK-jOt7IE](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276881737-da15025b-4e8c-4466-84ee-5bad267f1a29.jpg)
 <br>_Ну что за пиздец! Как на этом в игры играть?_ 
@@ -33,7 +33,7 @@
 ![ortho](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277973811-36d4164f-5fb4-46e2-9f50-5a76f9859e88.jpg)
 <br>_Alice keyboard (Ортопедическая поебень), [Geekhack](https://geekhack.org/index.php?topic=95009.msg2587179#msg2587179)_
 
-### Can Play
+### Approve
 
 ![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
 <br>_На этом можно в игры играть!_
