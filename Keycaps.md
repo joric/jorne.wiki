@@ -35,7 +35,9 @@ You can also do laser toner transfer using 3d printer with a laser etching mount
 
 You can also do black laser toner transfer the same way as you do DIY PCBs, it works just as well.
 
-## Layouts
+## Alternative Layouts
+
+For the stock layout see https://github.com/joric/qmk/wiki/jorne
 
 ### Watchman
 
