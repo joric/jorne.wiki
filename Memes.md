@@ -3,12 +3,12 @@
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
 <br>_Always check sizes before cutting (internal cutouts should be 14x14 mm)_
 
-### Extra Large Numpad
+### Numpad
 
 ![larger-numpad](https://preview.redd.it/af3w24h5hie41.jpg?width=1024&auto=webp&s=6cbac82540386133ddfa27af9105ed624a237c3d)
 <br>_Slightly larger 3x3 numpad, see [reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/exoatw/i_ordered_acrylic_cuts_for_3x3_pad_but)_
 
-### No Cutouts
+### Cutouts
 
 ![no-cutouts](https://user-images.githubusercontent.com/852547/181705172-11c45d1f-cb28-46e9-93f0-d51413d7e851.jpg)
 <br>_Look, ma, no cutouts! (By ALLPCB, see https://github.com/joric/jorne/wiki/Free-PCBs)_
