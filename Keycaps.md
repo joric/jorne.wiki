@@ -1,8 +1,8 @@
 This is an article about custom keycaps and custom legends. For the stock keycaps see the BOM section of the [[Home]] article.
 
-## Legends
+## Custom Legends
 
-### Custom legends
+### WASD
 
 Custom Cherry MX keycaps can be ordered on WASD website:
 
@@ -11,6 +11,8 @@ Custom Cherry MX keycaps can be ordered on WASD website:
 
 ![atreus-keys](https://github.com/joric/jorne/assets/852547/5ea5ae71-c039-4138-b1b3-11e79917f762)
 ![atreus-revisited](https://github.com/joric/jorne/assets/852547/5218eaa9-e18b-47f0-ad79-ddc5a906c551)
+
+### FKCaps
 
 Rolio46 keyboard uses custom MBK keycaps (choc profile) with backlighting:
 
