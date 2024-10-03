@@ -171,4 +171,4 @@
 ### Spyderco
 
 ![photo_2023-01-17_00-41-26](https://github.com/user-attachments/assets/7eb2f6ad-2aab-41bb-9b11-ca341216bde0)
-<br>_Я с моим любимым ножом, Spyderco Harpy. Очень удобно доставать и кушать огурцы из банки.
+<br>_Я с моим любимым ножом, Spyderco Harpy. Очень удобно доставать огурцы из банки._
