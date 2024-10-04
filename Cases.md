@@ -111,4 +111,4 @@ You can buy glass screen protectors separately on Keyhive (there are LOTS of the
 
 ![image](https://user-images.githubusercontent.com/852547/124509587-b47bd700-ddeb-11eb-9e95-4dff5b326c07.png)
 
-Also see [[Legs]], [[Pads]], [[3D Printing]].
+Also see [[Legs]], [[Rests]], [[3D Printing]].
