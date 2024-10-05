@@ -175,4 +175,4 @@
 
 ### Couch
 ![RDvKg](https://github.com/user-attachments/assets/c54c4c7c-cf0e-4fae-8757-82c65bcb960c)
-<br>_Ёжик сломал диван - I hate pull-out couches ([Reddit](https://www.reddit.com/r/pics/comments/f8h50/i_hate_pullout_couches/))_
+<br>_I hate pull-out couches ([Reddit](https://www.reddit.com/r/pics/comments/f8h50/i_hate_pullout_couches/))_
