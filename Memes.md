@@ -172,3 +172,7 @@
 
 ![photo_2023-01-17_00-41-26](https://github.com/user-attachments/assets/7eb2f6ad-2aab-41bb-9b11-ca341216bde0)
 <br>_Я с моим любимым ножом, Spyderco Harpy. Очень удобно доставать огурцы из банки._
+
+### Couch
+![RDvKg](https://github.com/user-attachments/assets/c54c4c7c-cf0e-4fae-8757-82c65bcb960c)
+<br>_Ёжик сломал диван - I hate pull-out couches ([Reddit](https://www.reddit.com/r/pics/comments/f8h50/i_hate_pullout_couches/))_
