@@ -153,7 +153,7 @@
 ![zoomer](https://github.com/user-attachments/assets/4b3a2ba6-3289-4628-be8a-f266de73b4a5)
 <br>_Boomer + zoomer ([Deskthority](https://deskthority.net/viewtopic.php?p=456948#p456948))_
 
-### Mac
+### Cygnus
 
 ![j6mrve8ohhrc1](https://github.com/user-attachments/assets/efcdf48d-1813-427e-8009-a3f1b2bef330)
 <br>_I make a dongle display for my retro Cygnus keyboard ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/1brjqy0/i_make_a_zmk_keyboard_macintosh_dongle_display/)) ([Github](https://github.com/rain2813/zmk-cygnus-oled))_
