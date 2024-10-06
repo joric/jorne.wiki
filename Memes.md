@@ -176,3 +176,12 @@
 ### Couch
 ![RDvKg](https://github.com/user-attachments/assets/c54c4c7c-cf0e-4fae-8757-82c65bcb960c)
 <br>_I hate pull-out couches ([Reddit](https://www.reddit.com/r/pics/comments/f8h50/i_hate_pullout_couches/))_
+
+### 3D printing 
+![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
+<br>_I made it with my bum_
+
+### Split
+![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
+<br>_Зарождение сплита_
+
