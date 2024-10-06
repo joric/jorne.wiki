@@ -1,3 +1,5 @@
+![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/094a90a0-761d-40d1-8a24-49f850dcdc13)
+
 ## DIY Cases
 
 ### Acrylic
