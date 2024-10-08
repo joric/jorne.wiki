@@ -1,5 +1,3 @@
-## Archive
-
 These are mostly old, outdated files. Use [[Home]] page or repo readme https://github.com/joric/jorne
 
 ## Archived case files
