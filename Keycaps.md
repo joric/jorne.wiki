@@ -62,8 +62,6 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 
 ### Mriya
 
-Mriya Keymap
-
 * https://github.com/themaxbang/MRIYA
 * https://raw.githubusercontent.com/themaxbang/mriya-zmk-config/refs/heads/master/images/mriya-keymap.png
 
