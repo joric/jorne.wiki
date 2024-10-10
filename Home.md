@@ -10,7 +10,7 @@ Also see my [nRFMicro Wiki](http://github.com/joric/nrfmicro/wiki) and [Jorian](
 
 ## TL;DR
 Consider [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are hundreds of prebuilt splits (even wireless).
-Download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Order parts on Aliexpress. Read this wiki for two weeks. Get the mail. You can snap off pinky keys and use standard Corne case, if needed. How to order PCBs if you are in the sanctioned countries: https://t.me/devAlphaSierra/359
+Or, download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Order parts on Aliexpress. Read this wiki for two weeks. Get the mail. You can snap off pinky keys and use standard Corne case, if needed. How to order PCBs if you are in the sanctioned countries: https://t.me/devAlphaSierra/359
 
 ## Disclaimer
 
