@@ -10,6 +10,11 @@ I've forked the tilted case for Crkbd. You may download beta version here (uploa
 
 ![jorne-tilted-case](https://cdn.thingiverse.com/assets/bd/8d/63/85/42/featured_preview_jorne_left.png)
 
+Video:
+
+[![](http://img.youtube.com/vi/IVRFgFwTAo8/hqdefault.jpg)](https://youtu.be/IVRFgFwTAo8)
+
+
 BTW the thingiverse site is terrible. I heard the site is written in lua. there were some lua error messages. A bit unusual. also heavy caching. I can see updated page as anonymous but not as logged in. Hope they redesign the site soon. You can try https://www.printables.com by Josef Prusa, it's much better but doesn't have much stuff.
 
 #### Aliexpress case
