@@ -39,7 +39,9 @@ You can also do black laser toner transfer the same way as you do DIY PCBs, it w
 
 ## Layouts
 
-For the stock layout see https://github.com/joric/qmk/wiki/jorne
+### Jorne
+
+* https://github.com/joric/qmk/wiki/jorne
 
 ![68747470733a2f2f6b6c652d72656e6465722e6865726f6b756170702e636f6d2f6170692f64663139666261383035303064313137396466646138633431623966323231613f31](https://github.com/user-attachments/assets/6fca4810-2a31-4a9b-b948-195d96602ea2)
 
