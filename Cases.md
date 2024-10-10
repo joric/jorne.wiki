@@ -61,7 +61,7 @@ Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm 
 
 Cuts anodized aluminum CNC cases. $200 with shipping for the Corne IMK case clone (I don't have design files for anything). Cheaper in bulks (e.g. $800 for 10 orders). Also cuts acrylic, steel, makes injection molding (ask for a quote at info@bestcreating.com).
 
-Used for custom Corne cases by @bizunov. Costed about $200 total. Files are unavailable.
+Used for custom Corne cases by @bizunov. Costed about $200 total. Files are unavailable so you'd have to make the case first.
 
 ![photo_2020-01-15_21-37-22](https://user-images.githubusercontent.com/852547/160249871-eb461836-edb1-4553-a211-616da7976df6.jpg)
 
