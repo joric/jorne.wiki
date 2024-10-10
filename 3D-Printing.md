@@ -1,4 +1,4 @@
-Kind of last resort, because it's never a consumer quality (it's not a prototyping quality either).
+Kind of last resort, because it's never a consumer quality (it's not really a prototyping quality either).
 
 ![spider](https://user-images.githubusercontent.com/852547/152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1.jpg)
 
