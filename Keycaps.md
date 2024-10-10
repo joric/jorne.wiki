@@ -56,3 +56,14 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 * https://github.com/manna-harbour/miryoku (36/34-key)
 * https://github.com/ChuseCubr/mini-ryoku (34-key)
 * https://github.com/aroum/keeper-layouts (34-key) by Watchman
+
+### Mriya
+
+Mriya Keymap
+
+* https://github.com/themaxbang/MRIYA
+* https://raw.githubusercontent.com/themaxbang/mriya-zmk-config/refs/heads/master/images/mriya-keymap.png
+
+![mriya-keymap](https://github.com/user-attachments/assets/4e3087b7-befc-4b68-9184-69dc34386047)
+
+
