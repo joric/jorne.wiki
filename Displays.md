@@ -7,6 +7,18 @@ Regular OLED display, very cheap, about $1-1.5. Energy consumption is about 20mA
 * https://www.aliexpress.com/item/32798439084.html
 * https://bitbanksoftware.blogspot.com/2019/06/how-much-current-do-oled-displays-use.html
 
+| Type          | Display Off | On, but Black | Contrast 31, 50% pixels lit | Contrast 127, 50% pixels lit | Contrast 255, 50% pixels lit | Contrast 31, 100% pixels lit | Contrast 127, 100% pixels lit | Contrast 255, 100% pixels lit |
+| ------------- | ----------- | ------------- | --------------------------- | ---------------------------- | ---------------------------- | ---------------------------- | ----------------------------- | ----------------------------- |
+| 128x128 1.12” | 5mA         | 7.1mA         | 49.5mA                      | 104.0mA                      | 108.0mA                      | 89.9mA                       | 104.0mA                       | 104.0mA                       |
+| 128x64 1.3”   | 490uA       | 490uA         | 15.4mA                      | 26.1mA                       | 31.4mA                       | 20.6mA                       | 33.7mA                        | 39.1mA                        |
+| 128x64 0.96”  | 26uA        | 469uA         | 5.6mA                       | 8.1mA                        | 11.0mA                       | 10.3mA                       | 15.1mA                        | 20.7mA                        |
+| 128x32 0.91”  | 6uA         | 6uA           | 12.1mA                      | 16.2mA                       | 21.1mA                       | 21.3mA                       | 29.0mA                        | 38.7mA                        |
+| 128x32 0.91”  | 4uA         | 4uA           | 16.2mA                      | 19.7mA                       | 21.7mA                       | 27.5mA                       | 33.8mA                        | 36.0mA                        |
+| 96x16 0.69”   | 7uA         | 7uA           | 4.45mA                      | 5.62mA                       | 6.96mA                       | 7.23mA                       | 9.44mA                        | 12.11mA                       |
+| 64x32 0.49”   | 6uA         | 6uA           | 1.56mA                      | 2.71mA                       | 3.11mA                       | 2.49mA                       | 4.63mA                        | 5.17mA                        |
+| 72x40 0.42”   | 4uA         | 230uA\*       | 630uA\*                     | N/A                          | N/A                          | 93                           | N/A          
+
+
 #### E-ink
 
 Corne-ish Zen uses E-ink (Sharp GDEW0102T4). Nice!view uses LCD (Sharp LS011B7DH03), see [discord](https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110) (_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_).
