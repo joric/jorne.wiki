@@ -7,7 +7,7 @@ Regular 128x32 0.96" OLED display is very cheap, about $1-1.5. Energy consumptio
 * https://www.aliexpress.com/item/32798439084.html
 * https://bitbanksoftware.blogspot.com/2019/06/how-much-current-do-oled-displays-use.html
 
-| Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Display Off | On, but Black | Contrast 31, 50% pixels lit | Contrast 127, 50% pixels lit | Contrast 255, 50% pixels lit | Contrast 31, 100% pixels lit | Contrast 127, 100% pixels lit | Contrast 255, 100% pixels lit |
+| Type&nbsp;of&nbsp;Display | Display Off | On, but Black | Contrast 31, 50% pixels lit | Contrast 127, 50% pixels lit | Contrast 255, 50% pixels lit | Contrast 31, 100% pixels lit | Contrast 127, 100% pixels lit | Contrast 255, 100% pixels lit |
 | ------------- | ----------- | ------------- | --------------------------- | ---------------------------- | ---------------------------- | ---------------------------- | ----------------------------- | ----------------------------- |
 | 128x128 1.12” | 5mA         | 7.1mA         | 49.5mA                      | 104.0mA                      | 108.0mA                      | 89.9mA                       | 104.0mA                       | 104.0mA                       |
 | 128x64 1.3”   | 490uA       | 490uA         | 15.4mA                      | 26.1mA                       | 31.4mA                       | 20.6mA                       | 33.7mA                        | 39.1mA                        |
