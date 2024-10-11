@@ -2,7 +2,7 @@
 
 ### OLED
 
-Regular 128x32 0.96" OLED display is very cheap, about $1-1.5. Energy consumption is about 20mA on average:
+Regular 128x32 0.91" OLED display is very cheap, about $1-1.5. Energy consumption is about 20mA on average:
 
 * https://www.aliexpress.com/item/32798439084.html
 * https://bitbanksoftware.blogspot.com/2019/06/how-much-current-do-oled-displays-use.html
