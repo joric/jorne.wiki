@@ -183,5 +183,5 @@
 
 ### Split
 ![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
-<br>_Зарождение сплита_
+<br>_The birth of a split_
 
