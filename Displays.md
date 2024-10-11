@@ -4,6 +4,7 @@
 
 Regular OLED display, very cheap, about $1. Average energy consumption is 5-20mA:
 
+* https://www.aliexpress.com/item/32798439084.html
 * https://bitbanksoftware.blogspot.com/2019/06/how-much-current-do-oled-displays-use.html
 
 #### E-ink
