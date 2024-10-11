@@ -16,7 +16,7 @@ Regular 128x32 0.96" OLED display is very cheap, about $1-1.5. Energy consumptio
 | 128x32 0.91”  | 4uA         | 4uA           | 16.2mA                      | 19.7mA                       | 21.7mA                       | 27.5mA                       | 33.8mA                        | 36.0mA                        |
 | 96x16 0.69”   | 7uA         | 7uA           | 4.45mA                      | 5.62mA                       | 6.96mA                       | 7.23mA                       | 9.44mA                        | 12.11mA                       |
 | 64x32 0.49”   | 6uA         | 6uA           | 1.56mA                      | 2.71mA                       | 3.11mA                       | 2.49mA                       | 4.63mA                        | 5.17mA                        |
-| 72x40 0.42”   | 4uA         | 230uA\*       | 630uA\*                     | N/A                          | N/A                          | 93                           | N/A          
+| 72x40 0.42”   | 4uA         | 230uA\*       | 630uA\*                     | N/A                          | N/A                          | 93                           | N/A          | N/A
 
 
 #### E-ink
