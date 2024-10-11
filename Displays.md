@@ -1,8 +1,14 @@
 ### Displays
 
-Corne-ish Zen uses E-ink (Sharp GDEW0102T4). Nice!view uses LCD (Sharp LS011B7DH03), see [discord](https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110) (_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_).
+### OLED
+
+Regular OLED display, very cheap, about $1. Average energy consumption is 5-20mA:
+
+* https://bitbanksoftware.blogspot.com/2019/06/how-much-current-do-oled-displays-use.html
 
 #### E-ink
+
+Corne-ish Zen uses E-ink (Sharp GDEW0102T4). Nice!view uses LCD (Sharp LS011B7DH03), see [discord](https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110) (_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_).
 
 * https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
 * https://github.com/Nicell/epaper-102 Nicell open sourced 1.02" display module PCB to use with ZMK ([discord](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831))
