@@ -3,7 +3,7 @@ Welcome to the Jorne keyboard hardware wiki!
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
 * Hardware is here https://github.com/joric/jorne, firmware is here https://github.com/joric/qmk/wiki/jorne
-* Articles in reading order: [[Home]], [[Cases]], [[Legs]], [[Rests]], [[3D Printing]], [[Keycaps]], [[Trackpoint]], [[Topre]], [[Status]], [[Free PCBs]], and [[Memes]].
+* Articles in reading order: [[Cases]], [[Legs]], [[Rests]], [[3D Printing]], [[Keycaps]], [[Displays]], [[Trackpoint]], [[Topre]], [[Status]], [[Free PCBs]], and [[Memes]].
 * **New!** Corne v4 Pro Micro edition: https://github.com/klouderone/cornev4promicroedition
 
 Also see my [nRFMicro Wiki](http://github.com/joric/nrfmicro/wiki) and [Jorian](https://github.com/joric/jorian/wiki). Also see [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards), [Dao](https://github.com/yumagulovrn/dao-choc-ble), [Nijuni (RT-22)](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), and [Mriya](https://github.com/themaxbang/MRIYA).
