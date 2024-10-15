@@ -19,6 +19,9 @@ Regular 128x32 0.91" OLED display is very cheap, about $1-1.5. Energy consumptio
 | 72x40 0.42”   | 4uA         | 230uA\*       | 630uA\*                     | N/A                          | N/A                          | 93                           | N/A          | N/A
 
 
+![Hd735f97737d64ed3bcc7f25463a84dbbj](https://github.com/user-attachments/assets/8b2b25af-3b62-4d1b-a660-75d9220c1311)
+
+
 E-ink and LCD screens consume virtually nothing, less than 0.1mA on refresh.
 
 ### E-ink
