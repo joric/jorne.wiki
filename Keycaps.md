@@ -1,4 +1,4 @@
-This is (yet) an article mostly about custom legends. For the stock keycaps see the BOM section of the [[Home]] article.
+This is an article about custom legends. For the stock keycaps see the BOM section of the [[Home]] article.
 
 ## Custom Legends
 
