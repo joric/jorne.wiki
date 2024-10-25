@@ -85,6 +85,8 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
 * **WARNING! Don't use 1.5mm acrylic for the top plate, it's too fragile. Use FR4, steel or aluminum.**
 * **Don't use 6mm standoffs for 1.5mm plate because they are too short! Use 8 mm standoffs.**
 
+See https://github.com/joric/nrfmicro/wiki/Sockets
+
 ## Build guide
 
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
