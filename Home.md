@@ -125,7 +125,7 @@ MJ-4PP-9 (TRRS socket, I use PJ-320A as a substitute) pinout is counterintuitive
 
 ![trrs](https://github.com/joric/jorne/assets/852547/059b7a6f-1f2b-47cb-82c9-49da0815513f)
 
-On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) footprint used there already shorts Sleeve and Tip so we only get 3 usable pins on TRRS. See issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
+On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) footprint used there already shorts Sleeve and Tip so we get 3 usable pins only on TRRS. See issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and I2C (floating) pad, but it doesn't affect data transfer.
