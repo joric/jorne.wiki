@@ -242,7 +242,7 @@ You can also try MPR121 sensors from aliexpress organize them into a grid. they 
 
 ![](https://i.imgur.com/9H5cdyA.png)
 
-### ProxSense TP565
+### ProxSense TPS65
 
 * Datasheet: https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf
 * Twitter: https://x.com/DRB_lab/status/1834955578604765415?t=VUzjEhkJhUM3LRYePaw1tA&s=19
