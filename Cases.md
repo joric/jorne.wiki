@@ -2,9 +2,9 @@
 
 **If you break extra keys off you get 100% original Corne**, then it can use Corne cases from these manufacturers:
 
-* https://www.littlekeyboards.com/collections/corne-cases
 * https://keyhive.xyz/corne
 * https://shop.beekeeb.com/product-category/case-plate
+* https://www.littlekeyboards.com/collections/corne-cases
 
 It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
 
