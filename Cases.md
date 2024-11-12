@@ -1,3 +1,13 @@
+## Factory-made
+
+**If you break extra keys off you get 100% original Corne**, then it can use Corne cases from these manufacturers:
+
+* https://www.littlekeyboards.com/collections/corne-cases
+* https://keyhive.xyz/corne
+* https://shop.beekeeb.com/product-category/case-plate
+
+It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
+
 ## Screen Protectors
 
 You can buy glass screen protectors separately on Keyhive (there are LOTS of them!):
@@ -98,16 +108,6 @@ Expensive high quality stuff. Untested. Example keyboard: https://t.me/laversa_k
 * https://www.allpcb.com/cncOrder/CncMillingService
 
 Makes CNC now. Untested.
-
-## Factory-made
-
-**If you break extra keys off you get 100% original Corne**, then it can use Corne cases from these manufacturers:
-
-* https://www.littlekeyboards.com/collections/corne-cases
-* https://keyhive.xyz/corne
-* https://shop.beekeeb.com/product-category/case-plate
-
-It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
 
 ## 3D Printed
 
