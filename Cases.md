@@ -93,7 +93,7 @@ Expensive high quality stuff. Untested. Example keyboard: https://t.me/laversa_k
 
 Makes CNC now. Untested.
 
-### Factory-made Cases
+## Factory-made Cases
 
 **If you break extra keys off you get 100% original Corne**, then it can use Corne cases from these manufacturers:
 
@@ -111,7 +111,7 @@ You can buy glass screen protectors separately on Keyhive (there are LOTS of the
 
 ![image](https://user-images.githubusercontent.com/852547/124509587-b47bd700-ddeb-11eb-9e95-4dff5b326c07.png)
 
-## 3D Printing
+## 3D Printed Cases
 
 Kind of last resort, because it's never a consumer quality (it's not really a prototyping quality either).
 
