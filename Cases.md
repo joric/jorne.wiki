@@ -1,8 +1,6 @@
-## DIY Cases
+## Acrylic
 
-### Acrylic
-
-#### Elecrow
+### Elecrow
 
 * https://www.elecrow.com
 
@@ -26,7 +24,7 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
 
-#### Ponoko
+### Ponoko
 
 * https://make.ponoko.com
 
@@ -35,9 +33,9 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 
 ![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
 
-### Carbon
+## Carbon
 
-#### GDCTECH
+### GDCTECH
 
 * https://www.aliexpress.com/item/32966756953.html
 
@@ -45,17 +43,17 @@ Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet. Quoted 2 154x154mm 
 
 ![](https://i.imgur.com/48I8iua.jpg)
 
-### Sheet Metal
+## Sheet Metal
 
-#### Laserboost
+### Laserboost
 
 * https://laserboost.com
 
 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
 
-### CNC
+## CNC
 
-#### Bestcreating
+### Bestcreating
 
 * https://aliexpress.com/store/4415195
 
@@ -67,7 +65,7 @@ Used for custom Corne cases by @bizunov. Costed about $200 total. Files are unav
 
 You can also contact foggy from geekhack he runs CNC miling joint prices could be even better.
 
-#### JLCPCB
+### JLCPCB
 
 * https://jlc3dp.com/cnc-machining
 
@@ -81,7 +79,7 @@ Posted here (2 Jan 2024): https://t.me/klavaorgwork/478324 (costed about $130 fo
 
 ![ergonaut-one](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/293629602-880b8cb7-c110-41ca-8078-0673bb848986.jpg)
 
-#### Dadesign
+### Dadesign
 
 * https://www.dadesin.com/cnc-machining.html
 
@@ -93,7 +91,7 @@ Expensive high quality stuff. Untested. Example keyboard: https://t.me/laversa_k
 
 Makes CNC now. Untested.
 
-## Factory-made Cases
+## Factory-made
 
 **If you break extra keys off you get 100% original Corne**, then it can use Corne cases from these manufacturers:
 
@@ -103,13 +101,13 @@ Makes CNC now. Untested.
 
 It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
 
-## 3D Printed Cases
+## 3D Printed
 
 Kind of last resort, because it's never a consumer quality (it's not really a prototyping quality either).
 
 ![spider](https://user-images.githubusercontent.com/852547/152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1.jpg)
 
-#### Jorne Tented Case
+### Jorne Tented Case
 
 I've forked the tilted case for Crkbd. You may download beta version here (uploaded 2020-12-23):
 
@@ -124,7 +122,7 @@ Video:
 
 BTW the thingiverse site is terrible. I heard the site is written in lua. there were some lua error messages. A bit unusual. also heavy caching. I can see updated page as anonymous but not as logged in. Hope they redesign the site soon. You can try https://www.printables.com by Josef Prusa, it's much better but doesn't have much stuff.
 
-#### Aliexpress case
+### Aliexpress case
 
 ![Jorne-Corne-case-for-ergo-split-DIY-keyboard-plastic-3D-printing-3D-printing-Keyboard-keyboard-case (1)](https://user-images.githubusercontent.com/852547/162370004-e6e975f5-b377-4b03-868a-36989cc5445e.jpg)
 
@@ -142,7 +140,7 @@ Jorne 3d printed case by CaseKraken Store. Aliexpress link:
 
 ![](https://i.imgur.com/3D8PJZN.jpg)
 
-#### Jorne split keyboard thick plates
+### Jorne split keyboard thick plates
 
 There are also Jorne plate and backplates by kabbi (February 12, 2021):
 
@@ -152,7 +150,7 @@ plate|backplate
 ---|---
 ![](https://cdn.thingiverse.com/assets/53/d9/5d/fb/6a/featured_preview_cherryplate.png) | ![](https://cdn.thingiverse.com/assets/38/a1/2c/f3/05/featured_preview_backplate-nofeet.png)
 
-#### Jorne Hi-Pro with m5 tenting
+### Jorne Hi-Pro with m5 tenting
 
 There is also Jorne hi-pro with tenting and m5 holes:
 
@@ -160,7 +158,7 @@ There is also Jorne hi-pro with tenting and m5 holes:
 
 ![jorne-m5](https://user-images.githubusercontent.com/852547/147506430-1384d122-7abf-424d-bc17-21118579e2d4.jpg)
 
-#### CRKBD / Jorne Keyboard Case v2
+### CRKBD / Jorne Keyboard Case v2
 
 By theoregnier. Available on printables.
 
@@ -170,11 +168,11 @@ _I have added the slot for the extra key for Jorne Keyboard from model designed 
 
 ![large_display_272966427_289781063253167_1815938447000288489_n_481678](https://github.com/joric/jorne/assets/852547/df7d7cc9-565e-432d-bdf2-aa454a0f88cf)
 
-#### Corne cases
+### Corne cases
 
 There are also good Corne cases that you can use if you break off extra keys, namely:
 
-##### Lenbok
+#### Lenbok
 
 Tall IMK-like corne case with integrated plate by Lenbok:
 
@@ -182,7 +180,7 @@ Tall IMK-like corne case with integrated plate by Lenbok:
 
 ![](https://i.imgur.com/z279Kfy.jpg)
 
-##### Hatzelencio
+#### Hatzelencio
 
 Crkbd case with standoffs by hatzelencio:
 
@@ -198,7 +196,7 @@ plate | backplate
 
 ![photo_2021-07-27_19-14-17](https://user-images.githubusercontent.com/852547/169654367-a33fd1a5-eade-48bb-901d-c88fa89dd855.jpg)
 
-##### Kunai
+#### Kunai
 
 The Kunai - Corne Case, Ergonomic Corne case designed to work with acrylic and FR4 Cornes plates by mell0w.
 
@@ -223,7 +221,7 @@ There's a Kunai-shaped closed source case sold by Xianyu (Taobao second hand mar
 
 ![4715f42da885647af0bef7272f7a8c05-cover960](https://github.com/joric/jorne/assets/852547/bd51521b-61ae-4706-890c-dbebde21bb65)
 
-#####  Nusumu
+####  Nusumu
 
 Nusumu is a new case, made from scratch, with Kunai used as an inspiration. The model is free and the shape and the topology is better than Kunai.
 
@@ -232,7 +230,7 @@ Nusumu is a new case, made from scratch, with Kunai used as an inspiration. The 
 
 ![nusumu_over](https://github.com/joric/jorne/assets/852547/f72dda49-342b-48a9-9fb3-da1cba1cb5ab)
 
-#### Misc
+### Misc
 
 Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless controllers and ZMK, namely:
 
