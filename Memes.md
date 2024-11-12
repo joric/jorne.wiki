@@ -1,7 +1,3 @@
-
-![photo_2024-10-12_13-23-37](https://github.com/user-attachments/assets/0784f9e3-e054-4361-b069-fbdefb5e6f46)
-
-
 ### Size Mismatch
 
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
