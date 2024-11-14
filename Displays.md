@@ -1,5 +1,7 @@
 ### Displays
 
+Note that Jorne only uses 4-pin displays. It doesn't support 5-pin (niceview) displays.
+
 ### OLED
 
 Regular 128x32 0.91" OLED display is very cheap, about $1-1.5. Energy consumption is about 20mA on average:
