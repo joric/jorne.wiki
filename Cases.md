@@ -1,21 +1,3 @@
-## Factory-made
-
-**If you break extra keys off you get 100% original Corne**, then it can use Corne cases from these manufacturers:
-
-* https://keyhive.xyz/corne
-* https://shop.beekeeb.com/product-category/case-plate
-* https://www.littlekeyboards.com/collections/corne-cases
-
-It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
-
-## Screen Protectors
-
-You can buy glass screen protectors separately on Keyhive (there are LOTS of them!):
-
-* https://keyhive.xyz/shop/corne-helidox-oled-acrylic-covers
-
-![image](https://user-images.githubusercontent.com/852547/124509587-b47bd700-ddeb-11eb-9e95-4dff5b326c07.png)
-
 ## Acrylic
 
 ### Elecrow
@@ -237,6 +219,24 @@ Nusumu is a new case, made from scratch, with Kunai used as an inspiration. The 
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1ca2arw/nusumu_corne_keyboard_tented_case/
 
 ![nusumu_over](https://github.com/joric/jorne/assets/852547/f72dda49-342b-48a9-9fb3-da1cba1cb5ab)
+
+## Factory-made
+
+**If you break extra keys off you get 100% original Corne**, then it can use Corne cases from these manufacturers:
+
+* https://keyhive.xyz/corne
+* https://shop.beekeeb.com/product-category/case-plate
+* https://www.littlekeyboards.com/collections/corne-cases
+
+It's also fully firmware-compatible with the original Crkbd (the extra key is on the thumb row so it doesn't change the matrix).
+
+## Screen Protectors
+
+You can buy glass screen protectors separately on Keyhive (there are LOTS of them!):
+
+* https://keyhive.xyz/shop/corne-helidox-oled-acrylic-covers
+
+![image](https://user-images.githubusercontent.com/852547/124509587-b47bd700-ddeb-11eb-9e95-4dff5b326c07.png)
 
 ### Misc
 
