@@ -5,6 +5,7 @@ AKA Silicone Gel Wrist Rest Cushion
 * https://www.amazon.com/dp/B08PB2G34D
 * https://www.ebay.com/itm/403771291539
 * https://aliexpress.com/item/1005006901679578.html
+* https://aliexpress.com/item/1005006760251640.html
 
 ![61Ga2TRCtcL _AC_SL1280_](https://github.com/user-attachments/assets/336b50cf-e2c1-40a0-a2f1-b52728612ad3)
 
