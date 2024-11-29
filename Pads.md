@@ -32,6 +32,6 @@ There are a lot of mouse pads and keyboard pads on Aliexpress that you can use a
 
 "Mouse Pad Wrist Rest Support Wrist Cushion For Apex Legends Gamerr Ergonomic Mouse Pad Hot Mat Computer Mousepad"
 
-* https://aliexpress.ru/item/1005005535579683.html
+* https://aliexpress.com/item/1005005535579683.html
 
 ![wrist-rests](https://github.com/joric/jorne/assets/852547/7595e01c-445e-47c6-8619-04cdaf47136e)
