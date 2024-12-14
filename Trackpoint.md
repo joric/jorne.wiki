@@ -15,17 +15,6 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are INPUT pins to pass to the trackpoint PS/2 output), so just define left and right mouse buttons in your layout.
 
-## Alternatives
-
-Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
-
-* https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
-* https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
-* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
-* https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
-
-![](https://i.imgur.com/yVH0Zcf.jpg)
-
 ## Trackpoints
 
 I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
@@ -197,6 +186,17 @@ Need USB interface, so basically unusable for DIY (need at least USB-hub, or USB
 * https://aliexpress.com/item/1005004854742973.html
 
 ![usb-trackpoint](https://user-images.githubusercontent.com/852547/217457099-2a532130-105c-49b0-9ffa-de66a66a4eeb.jpg)
+
+## Alternatives
+
+Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
+
+* https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
+* https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
+* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
+* https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
+
+![](https://i.imgur.com/yVH0Zcf.jpg)
 
 ## Touchpads
 
