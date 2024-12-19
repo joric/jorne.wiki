@@ -85,10 +85,11 @@ Posted here (2 Jan 2024): https://t.me/klavaorgwork/478324 (costed about $130 fo
 
 * Design is available: https://www.thingiverse.com/thing:4283322
 
+The cost was $139.95 without shipping.
+
 Order details:
 
 ![image](https://github.com/user-attachments/assets/a03cf778-6121-4a07-aeb6-2fc00ccf6b15)
-
 
 ### Dadesign
 
@@ -119,7 +120,6 @@ I've forked the tilted case for Crkbd. You may download beta version here (uploa
 Video:
 
 [![](http://img.youtube.com/vi/IVRFgFwTAo8/hqdefault.jpg)](https://youtu.be/IVRFgFwTAo8)
-
 
 BTW the thingiverse site is terrible. I heard the site is written in lua. there were some lua error messages. A bit unusual. also heavy caching. I can see updated page as anonymous but not as logged in. Hope they redesign the site soon. You can try https://www.printables.com by Josef Prusa, it's much better but doesn't have much stuff.
 
