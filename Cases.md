@@ -79,6 +79,17 @@ Posted here (2 Jan 2024): https://t.me/klavaorgwork/478324 (costed about $130 fo
 
 ![ergonaut-one](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/293629602-880b8cb7-c110-41ca-8078-0673bb848986.jpg)
 
+**New!** https://www.reddit.com/r/crkbd/comments/1hgyegr/corne_v3_with_aluminium_case_from_jlccnc/
+
+![q3anj8hbyk7e1](https://github.com/user-attachments/assets/d47408bd-1d14-421f-968d-caec41fedf04)
+
+* Design is available: https://www.thingiverse.com/thing:4283322
+
+Order details:
+
+![image](https://github.com/user-attachments/assets/a03cf778-6121-4a07-aeb6-2fc00ccf6b15)
+
+
 ### Dadesign
 
 * https://www.dadesin.com/cnc-machining.html
