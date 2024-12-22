@@ -244,7 +244,7 @@ Don't pay them! Say there's one design, and they need to look once more, it usua
 
 #### FR4 plates
 
-You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (ambient won't be as bright as with acrylic but still shines through the sides).
+You can also order FR4 top and bottom plates in the same order, it's probably the cheapest way to make a hotswap version (hotswap needs 1.5 mm plate to snap onto). Ambient won't be as bright as with acrylic but still visible.
 
 ![](https://i.imgur.com/Tj88tbv.jpg)
 
