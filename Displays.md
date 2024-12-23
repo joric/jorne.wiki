@@ -1,6 +1,6 @@
 ### Displays
 
-Note that Jorne only uses 4-pin displays. It doesn't support 5-pin (niceview) displays.
+Note that Jorne only uses 4-pin displays. It doesn't support 5-pin (niceview) displays (you would have to solder an extra wire).
 
 ### OLED
 
