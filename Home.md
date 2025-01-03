@@ -319,9 +319,9 @@ Moved to [[Archive]].
 
 Moved to [[Cases]].
 
-## Legends
+## Keycaps
 
-Moved to [[Legends]].
+Moved to [[Keycaps]].
 
 ## Memes
 
