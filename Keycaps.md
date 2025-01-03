@@ -1,5 +1,13 @@
 This is an article about layouts and custom legends. For the stock keycaps see the BOM section of the [[Home]] article.
 
+## Profiles
+
+TL;DR: the best profile is still OEM (or Cherry, if you want a profile that is little bit lower).
+Though countored profiles for small keyboards (it's just 3 rows) don't matter that much.
+You could easly get away with DSA or XDA, if you really like them.
+
+See [[Home#BOM]] for commercially available keycaps.
+
 ## Custom Legends
 
 ### WASD
