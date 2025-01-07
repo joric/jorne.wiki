@@ -165,6 +165,12 @@
 ![photo_2024-04-05_20-09-07](https://github.com/user-attachments/assets/11314b09-de2f-4806-b0fe-42f447042bee)
 <br>_Enki natural environment ([Telegram](https://t.me/kbdAE/5353))_
 
+### Legs
+
+![photo_2025-01-07_21-15-34](https://github.com/user-attachments/assets/b56c52a4-5a53-4588-b589-c510cc5c4716)
+
+<br>_Do you really want your keyboard to move around while you're typing?_
+
 ### Soldering
 
 ![photo_2021-08-31_09-39-02](https://github.com/user-attachments/assets/11ac054a-9276-4e12-945a-744813b5f757)
