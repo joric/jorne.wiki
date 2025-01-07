@@ -168,7 +168,6 @@
 ### Legs
 
 ![photo_2025-01-07_21-15-34](https://github.com/user-attachments/assets/b56c52a4-5a53-4588-b589-c510cc5c4716)
-
 <br>_Do you really want your keyboard to move around while you're typing?_
 
 ### Soldering
