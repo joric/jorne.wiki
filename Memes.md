@@ -168,7 +168,7 @@
 ### FSB
 
 [![](https://i3.ytimg.com/vi/lsNYygrkYOU/maxresdefault.jpg)](https://youtu.be/lsNYygrkYOU)
-<br>_Consul (Tesla) 259.6 terminal keyboard, made in Czechoslovakia (clickable), with the FSB key
+<br>_Consul (Tesla) 259.6 terminal keyboard, made in Czechoslovakia (clickable), with the FSB key_
 
 ### Legs
 
