@@ -165,6 +165,11 @@
 ![photo_2024-04-05_20-09-07](https://github.com/user-attachments/assets/11314b09-de2f-4806-b0fe-42f447042bee)
 <br>_Enki natural environment ([Telegram](https://t.me/kbdAE/5353))_
 
+### FSB
+
+[![](https://i3.ytimg.com/vi/lsNYygrkYOU/maxresdefault.jpg)](https://youtu.be/lsNYygrkYOU)
+<br>_Consul (Tesla) 259.6 terminal keyboard, made in Czechoslovakia (clickable), with the FSB key
+
 ### Legs
 
 ![photo_2025-01-07_21-15-34](https://github.com/user-attachments/assets/b56c52a4-5a53-4588-b589-c510cc5c4716)
