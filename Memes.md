@@ -83,7 +83,7 @@
 ### Jopian
 
 ![image](https://github.com/joric/jorne/assets/852547/81ce74f3-e9f3-4380-84e6-2bbad377d161)
-<br>_jopian (original keyboard by @vandr0iy) *upd.* the next iteration ([photo_2025-01-17_13-40-40](https://github.com/user-attachments/assets/328b6544-b7c7-4f83-9b07-92b8ed44b0f8)) ([via](https://t.me/klavaorgwork/686918))_
+<br>_jopian (original keyboard by @vandr0iy) *upd.* the next iteration ([image](https://github.com/user-attachments/assets/328b6544-b7c7-4f83-9b07-92b8ed44b0f8)) ([via](https://t.me/klavaorgwork/686918))_
 
 ### Manuform
 
