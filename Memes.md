@@ -170,7 +170,7 @@
 ![](https://i3.ytimg.com/vi/lsNYygrkYOU/maxresdefault.jpg)
 <br>_Consul (Tesla) 259.6 terminal keyboard, made in Czechoslovakia (clickable), with the FSB key. (https://youtu.be/lsNYygrkYOU)_
 
-### Yesenpad
+### Yessenpad
 
 ![ingenar](https://github.com/user-attachments/assets/5b982830-2b78-4486-9360-b9df6edbf1f6)
 <br>_Я проектировщик инженар изобретатель (https://youtu.be/UkNm7UdVzLA)_
