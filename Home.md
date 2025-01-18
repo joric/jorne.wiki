@@ -124,7 +124,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 ### TRRS
 
 * Q: Do I need TRRS (4-wire) cable?
-* A: FUCK NO! Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits (except ergogen i.e. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) use 3-wire Duplex serial, TRS stereo cable is enough.
+* A: FUCK NO! Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits (except [Ergogen](https://ergogen.xyz/), i.e. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) use 3-wire Duplex serial, TRS stereo cable is enough.
 
 MJ-4PP-9 (TRRS socket, I use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
 
