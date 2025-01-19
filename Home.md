@@ -128,7 +128,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 MJ-4PP-9 (TRRS socket, I use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
 
-![trrs-update](https://github.com/user-attachments/assets/e13e7e09-82a0-4f88-9b95-25faa448bd8b)
+![trrs-update](https://github.com/user-attachments/assets/f3706408-b9ec-40c7-9abd-4ca94bc44a13)
 
 So, as you can see, unless firmware forces i2c communication, we only need pins BCD (234), namely DATA, GND and VCC.
 
