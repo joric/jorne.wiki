@@ -163,7 +163,7 @@
 ### Enki
 
 ![photo_2024-04-05_20-09-07](https://github.com/user-attachments/assets/11314b09-de2f-4806-b0fe-42f447042bee)
-<br>_Enki natural environment ([Telegram](https://t.me/kbdAE/5353))_
+<br>_Enki natural environment ([Telegram](https://t.me/kbdAE/5353)) Also see [comment](https://dtf.ru/u/683787-not-a-redume/2473399-sobral-kastomnuyu-mehanicheskuyu-split-klaviaturu-jorne?comment=43743409])_
 
 ### FSB
 
