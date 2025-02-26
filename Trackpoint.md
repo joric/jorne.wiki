@@ -325,6 +325,10 @@ Examples:
 
 ![](https://kbd.news/pic/2021/26/627.jpg)
 
+Bonus keyboard [Rolio46](https://github.com/MickiusMousius/Rolio46Keyboard). Sexy! Also Pro Micro compatible.
+
+![](https://github.com/MickiusMousius/Rolio46Keyboard/raw/main/images/main.png?raw=true)
+
 ## Wireless version
 
 It's confirmed that trackpoints work with 3.3V. I'll post updates here:
