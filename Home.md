@@ -9,7 +9,7 @@ Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://
 
 
 ## TL;DR
-Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki. Order parts on Aliexpress. Get the mail. You can snap off pinky keys and use Corne case, if needed. Ordering PCBs in the sanctioned countries: [NextPCB](https://www.nextpcb.com/) (redirects to [Aliexpress](https://aliexpress.ru/item/1005007581555445.html) on payment), [Telegram](https://t.me/devAlphaSierra/359).
+Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki. Order parts on Aliexpress. Get the mail. You can snap off pinky keys and use Corne case, if needed. Ordering PCBs in the sanctioned countries: [NextPCB](https://www.nextpcb.com/) (redirects to [Aliexpress](https://aliexpress.ru/item/1005007581555445.html)), [PCBWave](https://www.pcbwave.com)  (allows MIR), [Telegram](https://t.me/devAlphaSierra/359).
 
 ## Disclaimer
 
