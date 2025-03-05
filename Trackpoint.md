@@ -144,6 +144,14 @@ Exotic (e.g. Arabic) keyboards are usually cheaper.
 
 ![latin](https://user-images.githubusercontent.com/852547/154567974-8cc5aa21-0444-4acb-a539-ddf2c3082162.jpg)
 
+### USB Adapter
+
+You can try making a standalone keyboard out of Thinkpad keyboard, see https://www.instructables.com/Make-a-ThinkPad-keyboard-USB-adapter-with-Arduino/
+
+_T60 keyboard matrix uses 8 rows and 16 columns, 1 for the hotkey (FN), TrackPoint uses a clock line, data line and a reset line. In total, it needs 28 digital pins while Arduino Micro/Leonardo only have 20._
+
+![FNI6ZTUHUFW66XF](https://github.com/user-attachments/assets/2e87fe87-1b1b-47c2-9e33-0ee4e6572137)
+
 ### Flexpoint module
 Aka Yoda trackpoint module. Sells for $9-$10.
 
