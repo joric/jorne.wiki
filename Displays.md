@@ -7,6 +7,7 @@ Note that Jorne only uses 4-pin displays. It doesn't support 5-pin (niceview) di
 Regular 128x32 0.91" OLED display is very cheap, about $1-1.5. Energy consumption is about 20mA on average:
 
 * https://www.aliexpress.com/item/32798439084.html
+* https://aliexpress.ru/wholesale?SearchText=OLED+0.96
 * https://bitbanksoftware.blogspot.com/2019/06/how-much-current-do-oled-displays-use.html
 
 | Type&nbsp;of&nbsp;Display | Display Off | On, but Black | Contrast 31, 50% pixels lit | Contrast 127, 50% pixels lit | Contrast 255, 50% pixels lit | Contrast 31, 100% pixels lit | Contrast 127, 100% pixels lit | Contrast 255, 100% pixels lit |
@@ -55,4 +56,4 @@ Nice!view | Karnadii
 ---|---
 ![niceview](https://github.com/joric/nrfmicro/assets/852547/11f38237-1468-464a-9758-922dcbdda76a)|![karnadii](https://github.com/joric/nrfmicro/assets/852547/f6188229-1314-4264-b58b-f176cf257b9f)
 
-**Upd.** 2024-10-03: you can buy them on Aliexpress now ("Nice View Low Power Screen 1.08-inch Display Screen 160 X68 for ZMK Mechanical Keyboard Nrf52840 Nice!nano V2 Zmk Master Control"): https://aliexpress.com/item/1005007797630509.html
+**Upd.** 2024-10-03: you can buy them on Aliexpress now ("Nice View Low Power Screen 1.08-inch Display Screen 160 X68 for ZMK Mechanical Keyboard Nrf52840 Nice!nano V2 Zmk Master Control"): https://aliexpress.com/item/1005007797630509.html https://aliexpress.ru/wholesale?SearchText=Nice+View
