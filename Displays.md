@@ -56,4 +56,12 @@ Nice!view | Karnadii
 ---|---
 ![niceview](https://github.com/joric/nrfmicro/assets/852547/11f38237-1468-464a-9758-922dcbdda76a)|![karnadii](https://github.com/joric/nrfmicro/assets/852547/f6188229-1314-4264-b58b-f176cf257b9f)
 
-**Upd.** 2024-10-03: you can buy them on Aliexpress now ("Nice View Low Power Screen 1.08-inch Display Screen 160 X68 for ZMK Mechanical Keyboard Nrf52840 Nice!nano V2 Zmk Master Control"): https://aliexpress.com/item/1005007797630509.html https://aliexpress.ru/item/1005007972384358.html https://aliexpress.ru/wholesale?SearchText=nice+view+display 
+**Upd.** 2024-10-03: you can buy them on Aliexpress now ("Nice View Low Power Screen 1.08-inch Display Screen 160 X68 for ZMK Mechanical Keyboard Nrf52840 Nice!nano V2 Zmk Master Control")
+
+* https://aliexpress.com/item/1005007797630509.html
+* https://aliexpress.ru/item/1005007972384358.html
+* https://aliexpress.ru/wholesale?SearchText=nice+view+display 
+* https://sl.aliexpress.ru/p?key=iAmdG3K
+* https://sl.aliexpress.ru/p?key=vAmdGEA
+* https://sl.aliexpress.ru/p?key=tTmdG3p
+* https://sl.aliexpress.ru/p?key=qTmdGZt
