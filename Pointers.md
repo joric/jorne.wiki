@@ -36,6 +36,64 @@ I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
 
+## Firmware changes
+
+I only was able to run busywait mode, interrupt mode didn't work for some reason.
+There's an interrupt version here: https://github.com/okke-formsma/qmk_firmware/tree/master/keyboards/handwired/test but it uses pd2 and pd3 pins that are reserved for LEDs and TRRS connection on Corne and the matrix scan frequency is still only 100 (same as busywait).
+
+Busywait version:
+
+rules.mk:
+```conf
+PS2_MOUSE_ENABLE = yes
+PS2_USE_BUSYWAIT = yes
+```
+
+config.h:
+```cpp
+//#define SSD1306OLED // no display (in favor of trackpoint)
+
+#ifdef PS2_USE_BUSYWAIT
+#   define PS2_CLOCK_PORT  PORTD
+#   define PS2_CLOCK_PIN   PIND
+#   define PS2_CLOCK_DDR   DDRD
+#   define PS2_CLOCK_BIT   0
+#   define PS2_DATA_PORT   PORTD
+#   define PS2_DATA_PIN    PIND
+#   define PS2_DATA_DDR    DDRD
+#   define PS2_DATA_BIT    1
+#endif
+
+#define PS2_MOUSE_INVERT_Y
+#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
+```
+
+ps2_mouse.c:
+```cpp
+static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report) {
+...
+#ifdef PS2_MOUSE_SWAP_XY
+    uint8_t tmp = mouse_report->x;
+    mouse_report->x = mouse_report->y;
+    mouse_report->y = tmp;
+#endif
+}
+```
+
+![](https://i.imgur.com/O1XTOhJ.jpg)
+
+## ARM support
+
+PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
+
+_Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
+
+* https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
+* https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
+* https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
+* https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
+* https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
+
 ### Where to buy
 
 * X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
@@ -356,66 +414,6 @@ Bonus keyboard [Rolio46](https://github.com/MickiusMousius/Rolio46Keyboard). Sex
 It's confirmed that trackpoints work with 3.3V. I'll post updates here:
 
 * https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
-
-## Firmware changes
-
-I only was able to run busywait mode, interrupt mode didn't work for some reason.
-There's an interrupt version here: https://github.com/okke-formsma/qmk_firmware/tree/master/keyboards/handwired/test but it uses pd2 and pd3 pins that are reserved for LEDs and TRRS connection on Corne and the matrix scan frequency is still only 100 (same as busywait).
-
-Busywait version:
-
-rules.mk:
-```conf
-PS2_MOUSE_ENABLE = yes
-PS2_USE_BUSYWAIT = yes
-```
-
-config.h:
-```cpp
-//#define SSD1306OLED // no display (in favor of trackpoint)
-
-#ifdef PS2_USE_BUSYWAIT
-#   define PS2_CLOCK_PORT  PORTD
-#   define PS2_CLOCK_PIN   PIND
-#   define PS2_CLOCK_DDR   DDRD
-#   define PS2_CLOCK_BIT   0
-#   define PS2_DATA_PORT   PORTD
-#   define PS2_DATA_PIN    PIND
-#   define PS2_DATA_DDR    DDRD
-#   define PS2_DATA_BIT    1
-#endif
-
-#define PS2_MOUSE_INVERT_Y
-#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
-```
-
-ps2_mouse.c:
-```cpp
-static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report) {
-...
-#ifdef PS2_MOUSE_SWAP_XY
-    uint8_t tmp = mouse_report->x;
-    mouse_report->x = mouse_report->y;
-    mouse_report->y = tmp;
-#endif
-}
-```
-
-![](https://i.imgur.com/O1XTOhJ.jpg)
-
-
-
-## ARM support
-
-PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
-
-_Just checked it ends with /protocol/ps2_mouse.c:19:19: fatal error: avr/io.h: No such file or directory. nRF52 is ARM, not AVR, needs patching tmk_core/ps2_mouse.c. there are also ps2_io_avr.c and ps2_io_mbed.c the latter isn't used anywhere in the build files. So yeah you'd need some time and elbow grease to port it to ARM. I'm not interested just yet._
-
-* https://www.reddit.com/r/olkb/comments/bteu7b/ps2_mouse_with_teensy_and_echibios/
-* https://github.com/qmk/qmk_firmware/issues/5218 (Proton C when using PS2_MOUSE_ENABLE)
-* https://github.com/pelrun/qmk_firmware/tree/ps2-port (PS/2 ARM port, from issue 5218)
-* https://github.com/qmk/qmk_firmware/pull/6490 (someone got the bulk of the work done)
-* https://github.com/JohSchneider/yamsek.qmk_firmware/blob/33f99188f62d5aabea04dc9ddbf3188c1cf49d4d/docs/feature_ps2_mouse.md
 
 ## Misc
 
