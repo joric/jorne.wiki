@@ -1,1 +1,1 @@
-Moved to [[Pointers]].
+Moved to [[Pointing Devices]].
