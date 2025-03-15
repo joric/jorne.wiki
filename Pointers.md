@@ -1,21 +1,21 @@
-The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. They need a solid base (tilted Corne is especially prone to caving in).
-
-It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so wireless builds are also possible.
-
 **New!**
 
 * [@Rfong](https://github.com/rfong) wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
 * Crkbd trackpoint mounted between the keys https://github.com/joh/crkbd-trackpoint
 
-## Video
+Video:
 
 [![](http://img.youtube.com/vi/n0glg52_nSw/hqdefault.jpg)](https://youtu.be/n0glg52_nSw)
+
+## Trackpoints
+
+The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. They need a solid base (tilted Corne is especially prone to caving in).
+
+It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so wireless builds are also possible.
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins are INPUT pins to pass to the trackpoint PS/2 output), so just define left and right mouse buttons in your layout.
-
-## Trackpoints
 
 I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 
