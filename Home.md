@@ -3,7 +3,7 @@ Welcome to the Jorne keyboard hardware wiki!
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
 * Hardware is here https://github.com/joric/jorne, firmware is here https://github.com/joric/qmk/wiki/jorne
-* Other articles in reading order: [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Pointers]], [[Topre]], [[Free PCBs]], and [[Memes]].
+* Other articles in reading order: [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Pointing Devices]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
 Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://github.com/joric/jorian/wiki) and [QMK](https://github.com/joric/qmk/wiki) wikis. Look for the other Pro-Micro-based keyboars at [golem](https://golem.hu/boards/) and [dimdeep](https://github.com/diimdeep/awesome-split-keyboards). Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 Pro-Micro edition](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one) ([XIAO](https://github.com/joric/nrfmicro/wiki/Alternatives#xiao)-based) and [Mriya](https://github.com/themaxbang/MRIYA).
 
