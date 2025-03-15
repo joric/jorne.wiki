@@ -7,7 +7,9 @@ Video:
 
 [![](http://img.youtube.com/vi/n0glg52_nSw/hqdefault.jpg)](https://youtu.be/n0glg52_nSw)
 
-## Alternatives
+## Overview
+
+The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. They need a solid base (tilted Corne is especially prone to caving in).
 
 Besides trackpoints and trackpads, there are alternative input devices such as blackberry trackballs and trackpads and PSP joysticks. Most of them are not suitable as pointing devices, as they either reqiure too much space or not precise enough.
 
@@ -19,8 +21,6 @@ Besides trackpoints and trackpads, there are alternative input devices such as b
 ![](https://i.imgur.com/yVH0Zcf.jpg)
 
 ## Trackpoints
-
-The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. They need a solid base (tilted Corne is especially prone to caving in).
 
 It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint) article), so wireless builds are also possible.
 
