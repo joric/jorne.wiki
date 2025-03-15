@@ -243,6 +243,13 @@ Module similar to TEX yoda, groupbuy was here:
 
 ![](https://preview.redd.it/lxrolq8t48f61.jpg?width=375&auto=webp&s=1102e8115faf231ca3b9277651a41a1e45a1e3a8)
 
+
+See https://github.com/joric/jorne/issues/20
+
+- About Sprintek SK8707. In the wiki, the link leads to "once upon a time" subreddit. It's mostly dead, but it leads to a lovely discord channel where you can meet smart trackpoint enthusiasts who will be happy to help. That being said, it is worth mentioning the discord channel (not the subreddit) but ultimately everything you need to know about this particular module can be boiled down to two resources:
+    - Sprintek shop: [https://www.sprintek.com/en/products/PointingStick.aspx](https://www.sprintek.com/en/products/PointingStick.aspx)
+    - Datasheet. For instance, this one: [https://cscott.net/DS0046%20SK8707%20Pointing%20Stick%20Module%20Datasheet.pdf](https://cscott.net/DS0046%20SK8707%20Pointing%20Stick%20Module%20Datasheet.pdf) (blame on Sprintek not publishing it)
+
 ### Namando K9
 
 Sells for $10 in small batches, $7 in bulks.
@@ -269,6 +276,10 @@ Need USB interface, so basically unusable for DIY (need at least USB-hub, or USB
 * https://aliexpress.com/item/1005004854742973.html
 
 ![usb-trackpoint](https://user-images.githubusercontent.com/852547/217457099-2a532130-105c-49b0-9ffa-de66a66a4eeb.jpg)
+
+From https://github.com/joric/jorne/issues/20:
+
+_USB Trackpoints can be easily sourced from Amazon, Walmart, AliExpress and more. The problem is that it's relatively new product on the market and the pinout is not well documented online, however it's no longer a mystery. I've mapped it myself (see [here](https://imgur.com/a/03jCaPE)) and some people mentioned that this module has been documented in ZMK community (no proof). I hope I can contribute to the [Trackpoint page on deskthority](https://deskthority.net/wiki/TrackPoint_Hardware) after I get my account approved but I can't predict when it will happen. In the meantime, I believe the readers of this repo's wiki can benefit from learning the pinout without having to do additional research._
 
 ## Touchpads
 
@@ -414,15 +425,6 @@ Examples:
 Bonus keyboard [Rolio46](https://github.com/MickiusMousius/Rolio46Keyboard). Sexy! Also Pro Micro compatible and open-source.
 
 ![](https://github.com/MickiusMousius/Rolio46Keyboard/raw/main/images/main.png?raw=true)
-
-## Misc
-
-See https://github.com/joric/jorne/issues/20
-
-- [Sprintek SK8707](https://github.com/joric/jorne/wiki/Trackpoint#sk8707). In the wiki, the link leads to "once upon a time" subreddit. It's mostly dead, but it leads to a lovely discord channel where you can meet smart trackpoint enthusiasts who will be happy to help. That being said, it is worth mentioning the discord channel (not the subreddit) but ultimately everything you need to know about this particular module can be boiled down to two resources:
-    - Sprintek shop: [https://www.sprintek.com/en/products/PointingStick.aspx](https://www.sprintek.com/en/products/PointingStick.aspx)
-    - Datasheet. For instance, this one: [https://cscott.net/DS0046%20SK8707%20Pointing%20Stick%20Module%20Datasheet.pdf](https://cscott.net/DS0046%20SK8707%20Pointing%20Stick%20Module%20Datasheet.pdf) (blame on Sprintek not publishing it)
-- [USB Trackpoints](https://github.com/joric/jorne/wiki/Trackpoint#usb-trackpoints) can be easily sourced from Amazon, Walmart, AliExpress and more. The problem is that it's relatively new product on the market and the pinout is not well documented online, however it's no longer a mystery. I've mapped it myself (see [here](https://imgur.com/a/03jCaPE)) and some people mentioned that this module has been documented in ZMK community (no proof). I hope I can contribute to the [Trackpoint page on deskthority](https://deskthority.net/wiki/TrackPoint_Hardware) after I get my account approved but I can't predict when it will happen. In the meantime, I believe the readers of this repo's wiki can benefit from learning the pinout without having to do additional research.
 
 ## References
 
