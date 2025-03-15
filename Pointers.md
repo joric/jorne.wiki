@@ -7,7 +7,7 @@ Video:
 
 [![](http://img.youtube.com/vi/n0glg52_nSw/hqdefault.jpg)](https://youtu.be/n0glg52_nSw)
 
-## Overview
+## Alternatives
 
 Besides trackpoints and trackpads, there are alternative input devices such as blackberry trackballs and trackpads and PSP joysticks. Most of them are not suitable as pointing devices, as they either reqiure too much space or not precise enough.
 
