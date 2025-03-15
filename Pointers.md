@@ -9,7 +9,7 @@ Video:
 
 ## Overview
 
-Most of alternative input devices such as blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
+Besides trackpoints and trackpads, there are alternative input devices such as blackberry trackballs and trackpads and PSP joysticks. Most of them are not suitable as pointing devices, as they either reqiure too much space or not precise enough.
 
 * https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
 * https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
