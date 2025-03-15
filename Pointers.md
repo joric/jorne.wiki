@@ -296,7 +296,7 @@ Also come as [ICSH044A modules](https://aliexpress.search/wholesale?SearchText=I
 
 Also come as [Pimoroni trackballs](https://shop.pimoroni.com/products/trackball-breakout) (all the mechanics is absolutely identical).
 
-![pimoroni](https://github.com/user-attachments/assets/6d8bcb97-38cd-49f8-b1dd-c3d3f33ccfbf)
+![pimoroni](https://github.com/user-attachments/assets/c9614324-d5ff-4174-a443-7542961a492b)
 
 ### PMW3360DM-T2QU
 
