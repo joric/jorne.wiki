@@ -286,6 +286,18 @@ Video by Germ @ gboards.ca:
 
 [![](http://img.youtube.com/vi/Q4Fka2BuQ8c/0.jpg)](https://youtu.be/Q4Fka2BuQ8c)
 
+#### ICSH044A module
+
+Also come as [ICSH044A modules](https://aliexpress.search/wholesale?SearchText=IC+SH044A).
+
+![Sc3bef8ed0daf49239b412400b50df099U](https://github.com/user-attachments/assets/0f4f353b-88e1-4f93-922a-f60e6bf5a8d0)
+
+#### Pimoroni Trackball
+
+Also come as [Pimoroni trackballs](https://shop.pimoroni.com/products/trackball-breakout) (all the mechanics is absolutely identical).
+
+![Trackball_1_of_4_1500x1500_crop_center](https://github.com/user-attachments/assets/3363923b-b2a0-4815-8e6b-967b9db17fa5)
+
 ### PMW3360DM-T2QU
 
 #### Keyball46
