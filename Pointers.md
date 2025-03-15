@@ -290,7 +290,7 @@ Video by Germ @ gboards.ca:
 
 #### ICSH044A module
 
-Also come as [ICSH044A modules](https://aliexpress.ru/wholesale?SearchText=IC+SH044A).
+Also come as [ICSH044A modules](https://aliexpress.com/wholesale?SearchText=ICSH044A).
 
 ![ICSH044A](https://github.com/user-attachments/assets/b557d469-5f50-4c0b-8663-a821043ef43f)
 
