@@ -36,7 +36,7 @@ I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
 
-## Firmware changes
+### Firmware changes
 
 I only was able to run busywait mode, interrupt mode didn't work for some reason.
 There's an interrupt version here: https://github.com/okke-formsma/qmk_firmware/tree/master/keyboards/handwired/test but it uses pd2 and pd3 pins that are reserved for LEDs and TRRS connection on Corne and the matrix scan frequency is still only 100 (same as busywait).
@@ -82,7 +82,7 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 
 ![](https://i.imgur.com/O1XTOhJ.jpg)
 
-## ARM support
+### ARM support
 
 PS/2 only works on AVR's at the moment, see https://github.com/joric/jorne/issues/1
 
