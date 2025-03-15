@@ -209,7 +209,7 @@ You may also try cutting T400 in half, there's no vital traces on the back side,
 
 ![](https://i.imgur.com/37y6uub.jpg)
 
-### Misc
+### Other Sources
 
 There are also other modules you can buy in bulks. They don't look much smaller or cheaper or easier to get than thinkpad modules.
 
@@ -219,7 +219,7 @@ Exotic (e.g. Arabic) keyboards are usually cheaper.
 
 ![latin](https://user-images.githubusercontent.com/852547/154567974-8cc5aa21-0444-4acb-a539-ddf2c3082162.jpg)
 
-### USB Adapter
+### USB Keyboard Adapter
 
 You can try making a standalone keyboard out of Thinkpad keyboard, see https://www.instructables.com/Make-a-ThinkPad-keyboard-USB-adapter-with-Arduino/
 
