@@ -36,12 +36,6 @@ I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
 
-### Wireless version
-
-It's confirmed that trackpoints work with 3.3V. I'll post updates here:
-
-* https://github.com/joric/nrfmicro/wiki/ZMK#trackpoint
-
 ### Firmware changes
 
 I only was able to run busywait mode, interrupt mode didn't work for some reason.
