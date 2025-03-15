@@ -4,7 +4,7 @@ It's confirmed that Lenovo trackpoints work fine both at 5V and 3.3V (see [ZMK](
 
 **New!**
 
-* @Rfong wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
+* [@Rfong](https://github.com/rfong) wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
 * Crkbd trackpoint mounted between the keys https://github.com/joh/crkbd-trackpoint
 
 ## Video
