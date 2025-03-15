@@ -7,6 +7,17 @@ Video:
 
 [![](http://img.youtube.com/vi/n0glg52_nSw/hqdefault.jpg)](https://youtu.be/n0glg52_nSw)
 
+## Overview
+
+Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
+
+* https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
+* https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
+* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
+* https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
+
+![](https://i.imgur.com/yVH0Zcf.jpg)
+
 ## Trackpoints
 
 The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. They need a solid base (tilted Corne is especially prone to caving in).
@@ -194,17 +205,6 @@ Need USB interface, so basically unusable for DIY (need at least USB-hub, or USB
 * https://aliexpress.com/item/1005004854742973.html
 
 ![usb-trackpoint](https://user-images.githubusercontent.com/852547/217457099-2a532130-105c-49b0-9ffa-de66a66a4eeb.jpg)
-
-## Alternatives
-
-Most of those blackberry trackballs and trackpads and PSP joysticks are not suitable as pointing devices, they either reqiure too much space or not precise enough.
-
-* https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
-* https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
-* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
-* https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
-
-![](https://i.imgur.com/yVH0Zcf.jpg)
 
 ## Touchpads
 
