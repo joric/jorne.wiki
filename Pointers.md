@@ -276,7 +276,7 @@ Another example of TPS65:
 
 ### Blackberry trackball
 
-Modern trackballs use optical sensor at the bottom, miniature trackballs use hall sensors and [magnetic rollers](https://forums.crackberry.com/blackberry-curve-series-f52/trackball-magnetic-rollers-193137/). It ought to be less precise than mechanical mice, because of the size of the ball and the overall design.
+Large trackballs use optical sensor at the bottom, miniature trackballs use hall sensors and [magnetic rollers](https://forums.crackberry.com/blackberry-curve-series-f52/trackball-magnetic-rollers-193137/). It ought to be less precise than mechanical mice, because of the size of the ball and the overall design.
 
 Miniature blackberry trackballs are the worst. They use complex kinematics and 4 hall sensors, but don't really support diagonal motion.
 
