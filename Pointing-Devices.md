@@ -11,7 +11,7 @@ Video:
 
 The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. They need a solid base (tilted Corne is especially prone to caving in).
 
-Besides trackpoints and trackpads, there are alternative input devices such as blackberry trackballs and trackpads and PSP joysticks. Most of them are not suitable as pointing devices, as they either reqiure too much space or not precise enough.
+Besides trackpoints and trackpads, there are blackberry trackballs and (PSP) joysticks. Most of them are not suitable as computer pointing devices, as they either reqiure too much space or not precise enough.
 
 * https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
 * https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
