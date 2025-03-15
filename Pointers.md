@@ -296,7 +296,7 @@ Also come as [ICSH044A modules](https://aliexpress.search/wholesale?SearchText=I
 
 #### Pimoroni Trackball
 
-Also come as [Pimoroni trackballs](https://shop.pimoroni.com/products/trackball-breakout) (they have i2c interface but all the mechanics is absolutely identical).
+Also come as [Pimoroni trackballs](https://shop.pimoroni.com/products/trackball-breakout) (they have i2c interface but the mechanics is just as bad).
 
 ![pimoroni](https://github.com/user-attachments/assets/c9614324-d5ff-4174-a443-7542961a492b)
 
