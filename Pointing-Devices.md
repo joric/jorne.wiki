@@ -402,7 +402,8 @@ Ploopy also makes headphones. I laughed so hard at this. https://github.com/ploo
 
 Panasonic barrel encoder, EVQWGD001, pretty popular lately, sells on Aliexpres:
 
-* https://www.aliexpress.com/item/32990950196.html
+* https://www.aliexpress.ru/item/32990950196.html
+* https://aliexpress.ru/wholesale?SearchText=EVQWGD001 (search)
 
 Examples:
 
