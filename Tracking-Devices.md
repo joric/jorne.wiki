@@ -1,4 +1,4 @@
-This article is about pointing devices, such as Trackpoints, Trackpads, Trackballs, Touchpads, etc.
+This article is about tracking devices, such as trackpoints, trackpads, trackballs, touchpads, encoders, etc.
 
 * **New!** [@Rfong](https://github.com/rfong) wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
 * Crkbd trackpoint mounted between the keys https://github.com/joh/crkbd-trackpoint
