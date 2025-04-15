@@ -65,3 +65,17 @@ Nice!view | Karnadii
 * https://sl.aliexpress.ru/p?key=vAmdGEA
 * https://sl.aliexpress.ru/p?key=tTmdG3p
 * https://sl.aliexpress.ru/p?key=qTmdGZt
+
+### Halcyon
+
+A TFT LCD colour display with a resolution of 135 by 240 pixels and a diagonal of 1.14 inches, which supports displaying up to 262k unique colours.
+The display is driven by a ST7789 controller, and is thus supported by QMK and Vial through the Quantum Painter feature.
+
+* https://splitkb.com/products/halcyon-tft-lcd-display-module
+* https://splitkb.com/products/halcyon-kyria
+* https://aliexpress.ru/item/1005003772191934.html
+* https://aliexpress.ru/wholesale?SearchText=st7789+135+240
+
+Display | Keyboard
+---|---
+![HalcyonDisplay_New_1620x1080](https://github.com/user-attachments/assets/35076936-9199-4bab-852f-a8f9e7f65816)|![HLC-FRS-CHC-LFT_bda6220a-4247-411e-8642-3c671b5d080d_696x464](https://github.com/user-attachments/assets/6d6cd224-d1e4-438f-a8e7-738f58448670)
