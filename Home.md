@@ -5,7 +5,7 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 * Hardware is here https://github.com/joric/jorne, firmware is here https://github.com/joric/qmk/wiki/jorne
 * Other articles in reading order: [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
-Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 Pro-Micro edition](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one) ([XIAO](https://github.com/joric/nrfmicro/wiki/Alternatives#xiao)-based) and [Mriya](https://github.com/themaxbang/MRIYA). Also check out [Split keyboard database](https://golem.hu/boards/) and [Awesome Split Keyboards](https://github.com/diimdeep/awesome-split-keyboards).
+Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 Pro-Micro edition](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one) ([XIAO](https://github.com/joric/nrfmicro/wiki/Alternatives#xiao)-based) and [Mriya](https://github.com/themaxbang/MRIYA).
 
 
 ## TL;DR
@@ -316,6 +316,11 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 * https://yushakobo.jp/shop/a01mc-00/ (spring headers)
 * https://www.40percent.club/2016/07/diodes.html
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
+
+### Split Keyboard Databases
+
+* https://golem.hu/boards/ Split keyboard database
+* https://github.com/diimdeep/awesome-split-keyboards/ Awesome Split Keyboards
 
 ## Archive
 
