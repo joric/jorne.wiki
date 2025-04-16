@@ -19,7 +19,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Versions
 
-There are 3 base versions of Jorne (all versions are 44 keys, RGB, MX spacing):
+There are 3 versions of Jorne (all versions are 44 keys, RGB, MX spacing):
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, soldering only (no hotswap), Cherry MX or Kailh LP, north-facing. Cheapest.
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap only (needs Cherry MX sockets, no LP support), north-facing.
