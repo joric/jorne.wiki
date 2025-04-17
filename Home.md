@@ -5,7 +5,7 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 * Hardware is here https://github.com/joric/jorne, firmware is here https://github.com/joric/qmk/wiki/jorne
 * Other articles in reading order: [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
-Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 Pro-Micro edition](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one) ([XIAO](https://github.com/joric/nrfmicro/wiki/Alternatives#xiao)-based) and [Mriya](https://github.com/themaxbang/MRIYA).
+Also see [Dark Matter](https://hackaday.com/tag/dark-matter-keyboard/), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 Pro-Micro edition](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one) ([XIAO](https://github.com/joric/nrfmicro/wiki/Alternatives#xiao)-based) and [Mriya](https://github.com/themaxbang/MRIYA).
 
 
 ## TL;DR
