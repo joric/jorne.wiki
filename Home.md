@@ -2,7 +2,7 @@ Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/jor
 
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
-* Hardware is here https://github.com/joric/jorne, firmware is here https://github.com/joric/qmk/wiki/jorne
+* Firmware is here: https://github.com/joric/qmk/wiki/jorne, hardware is here: https://github.com/joric/jorne
 * Other articles in reading order: [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
 Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 PME](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [PNCATEHO](https://github.com/aroum/PNCATEHO), [Lapka](https://github.com/braindefender/lapka), and [Mriya](https://github.com/themaxbang/MRIYA).
