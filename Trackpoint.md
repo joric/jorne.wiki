@@ -1,1 +1,1 @@
-Moved to [[Tracking]].
+Moved to [[Tracking#trackpoints]].
