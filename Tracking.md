@@ -417,7 +417,7 @@ Examples:
 
 Bonus keyboard [Rolio46](https://github.com/MickiusMousius/Rolio46Keyboard). Sexy! Also Pro Micro compatible and open-source.
 
-![](https://github.com/MickiusMousius/Rolio46Keyboard/raw/main/images/main.png?raw=true)
+![photo_2024-07-05_10-50-44](https://github.com/user-attachments/assets/38704344-5576-48ab-84f1-140543855524)
 
 ## References
 
