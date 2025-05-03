@@ -30,7 +30,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (mouse button pins
 
 I would really recommend R61/T60/T61 Trackpoint, it comes in 2 parts naturally.
 
-* https://deskthority.net/wiki/TrackPoint_Hardware (Deskthority wiki)
+* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
