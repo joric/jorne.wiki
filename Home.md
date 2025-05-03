@@ -231,7 +231,7 @@ You may select panel by customer, 2 designs so you will be charged extra $4 auto
 
 ![](https://i.imgur.com/am01i5A.png)
 
-It's cheaper to order 10 reversible PCBs (2.1) than 5 paired ones (Feb 2021):
+10 reversible PCBs (2.1) cost $15.10 (Feb 2021):
 
 ![](https://i.imgur.com/95nBuWA.png)
 
