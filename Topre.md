@@ -105,6 +105,17 @@ NIZ 108 ([NIZ x108 White](https://www.nizkeyboard.com/products/niz-2019-new-x108
 
 ![](https://i.imgur.com/StUbbSf.png)
 
+## Switches
+
+"Tecsee Gel Pad Noise Reduction Free Setting Pre-travel Electro-capacitive (EC) 2-in-1 Mechanical Keyboard Magnetic Mute Switches"
+
+* https://aliexpress.ru/item/1005008848937676.html
+
+Got to check them out but they look like Topre in MX switch case
+
+![Sb61073c74dc844a791e503d55017671fH jpg_640x640](https://github.com/user-attachments/assets/5a3aad29-c99f-47ee-b7d9-cc3ada106632)
+
+
 ## References
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/lfomvh/my_first_electro_capacitive_keyboard/
