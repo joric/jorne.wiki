@@ -96,6 +96,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 * https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
 
 ### Diodes
+I use S4 (1N5819), I have a LOT of them from nRFMicro. But I recommend T4 (1N4148) or M4 (1N4004), they are cheaper.
 
 You can use any type of diodes, except LEDs, they do not work as diodes in a keyboard matrix (voltage drop is too high).
 
@@ -106,9 +107,6 @@ _When a switch is pressed that column (data pin) is pulled to ground through the
 S4 (1N5819) | T4 (1N1448) | M4 (1N4004) | Red LED | White LED
 ---|---|---|---|---
 ![image](https://github.com/user-attachments/assets/07d84997-7a26-4457-878a-7705b7ddb0cd)|![image](https://github.com/user-attachments/assets/f26e5fbc-44e6-4714-baea-da08400bb604)|![image](https://github.com/user-attachments/assets/d97ce4b2-d927-4f1b-b857-9a545737333f)|![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
-
-
-I use S4 (1N5819), I have a LOT of them from nRFMicro. But I recommend T4 (1N4148) or M4 (1N4004), they are cheaper.
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
 
