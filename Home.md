@@ -107,7 +107,7 @@ BYV10-40 | 1N34A | 1N4148 | 1N4001 | Red LED | White LED
 
 I use S4 (1N5819), got a LOT of them from nRFMicro. They may be replaced with the cheaper T4 (1N4148) or M4 (1N4004).
 
-Regarding the power consumtion 1N4148 has a slightly higher forward voltage drop than the 1N5819, which means more current is turned into heat, thus it has a higher energy consumption overall. Diodes are not resistors, they don't lower the current and voltage drop turns into direct heat dissipation.
+Regarding the power consumption 1N4148 has a slightly higher forward voltage drop than the 1N5819, which means more current is turned into heat, thus it has a higher energy consumption overall. Diodes are not resistors, they don't lower the current and voltage drop turns into direct heat dissipation.
 
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
