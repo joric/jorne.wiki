@@ -97,7 +97,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 ### Diodes
 
-You can use any type of diodes, except LEDs, they do not work as diodes in a keyboard matrix (reverse voltage must be below 0.9V).
+You can use any type of diodes, except LEDs, they do not work as diodes in a keyboard matrix (voltage drop is too high).
 
 * https://www.40percent.club/2016/07/diodes.html (lots of charts and keyboard science)
 
