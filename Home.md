@@ -99,7 +99,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 I use S4 (1N5819), I have a LOT of them from nRFMicro. But I recommend T4 (1N4148) or M4 (1N4004), they are cheaper.
 
-There are a few types (rectifier, switching, schottky, etc). Keyboard matrix can use any type, except LEDs (voltage drop is too high). See https://www.40percent.club/2016/07/diodes.html (lots of charts and keyboard science).
+There are a few types of diodes (rectifier, switching, schottky, etc). Keyboard matrix is pretty slow and can use any type, except LEDs (voltage drop is too high). See https://www.40percent.club/2016/07/diodes.html (lots of charts and keyboard science).
 
 _When a switch is pressed that column (data pin) is pulled to ground through the diode and should read as low. When no switch is pressed that column remains in a high state, pulled to Vcc through a built in resistor. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
 
