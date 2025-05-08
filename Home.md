@@ -105,7 +105,7 @@ BYV10-40 | 1N34A | 1N4148 | 1N4001 | Red LED | White LED
 ---|---|---|---|---|---
 ![image](https://github.com/user-attachments/assets/07d84997-7a26-4457-878a-7705b7ddb0cd)|![image](https://github.com/user-attachments/assets/571ad913-5904-41bc-a106-d6c6a25a5497)|![image](https://github.com/user-attachments/assets/f26e5fbc-44e6-4714-baea-da08400bb604)|![image](https://github.com/user-attachments/assets/d97ce4b2-d927-4f1b-b857-9a545737333f)|![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-I use S4 (1N5819), got a LOT of them from nRFMicro. They may be replaced with a cheaper T4 (1N4148) or M4 (1N4004) diodes.
+I use S4 (1N5819), got a LOT of them from nRFMicro. You may use the cheaper T4 (1N4148) or M4 (1N4004) diodes.
 
 1N4148 has a slightly higher forward voltage drop than the 1N5819, which means more current is turned into heat, thus it has a higher energy consumption overall. Diodes are not resistors, that are like a step regulators, below their forward voltage they conduct nothing but as soon as you go above it current grows exponentially.
 
