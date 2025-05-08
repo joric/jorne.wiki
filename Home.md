@@ -109,7 +109,7 @@ I use S4 (1N5819), got a LOT of them from nRFMicro. The cheaper substitutes woul
 
 1N4148 has a slightly higher forward voltage drop than the 1N5819, which means more current is turned into heat, thus it has a higher energy consumption overall. Diodes are not resistors, they are like step regulators, below their forward voltage they conduct nothing but as soon as you go above it current grows exponentially but you are lowered by the forward voltage.
 
-_in general, I’d guess the 1N5819 "wasting" less energy. Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
+_In general, I’d guess the 1N5819 "wasting" less energy. Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
 
