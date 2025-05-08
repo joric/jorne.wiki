@@ -101,6 +101,13 @@ You can use any type of diodes, except LEDs, they do not work as diodes in a key
 
 * https://www.40percent.club/2016/07/diodes.html (lots of charts and keyboard science)
 
+_When a switch is pressed that column (data pin) is pulled to ground through the diode and should read as low. When no switch is pressed that column remains in a high state, pulled to Vcc through a built in resistor. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
+
+S4 (1N5819) | T4 (1N1448) | M4 (1N4004) | Red LED | White LED
+---|---|---|---|---
+![image](https://github.com/user-attachments/assets/07d84997-7a26-4457-878a-7705b7ddb0cd)|![image](https://github.com/user-attachments/assets/f26e5fbc-44e6-4714-baea-da08400bb604)|![image](https://github.com/user-attachments/assets/d97ce4b2-d927-4f1b-b857-9a545737333f)|![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
+
+
 I use S4 (1N5819), I have a LOT of them from nRFMicro. But I recommend T4 (1N4148) or M4 (1N4004), they are cheaper.
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
