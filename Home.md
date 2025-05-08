@@ -101,7 +101,7 @@ You can use any type of diodes, except LED's (voltage drop is too high).
 
 * https://www.40percent.club/2016/07/diodes.html (LEDs do not work as diodes in a keyboard matrix)
 
-I personally use S4 (1N5819) because I have a LOT of them after the nRFMicro. But I'd rather recommend T4 (1N4148), they are cheaper.
+I personally use S4 (1N5819) because I have a LOT of them after the nRFMicro. But I recommend T4 (1N4148), they are cheaper.
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
 
