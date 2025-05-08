@@ -96,9 +96,10 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 * https://thomasbaart.nl/2018/11/26/corne-keyboard-helidox-build-log
 
 ### Diodes
+
 I use S4 (1N5819), I have a LOT of them from nRFMicro. But I recommend T4 (1N4148) or M4 (1N4004), they are cheaper.
 
-You can use any type of diodes, except LEDs, they do not work as diodes in a keyboard matrix (voltage drop is too high).
+There are a few types (rectifier, switching, schottky, etc). Keyboard matrix can use any type, except LEDs (voltage drop is too high).
 
 * https://www.40percent.club/2016/07/diodes.html (lots of charts and keyboard science)
 
