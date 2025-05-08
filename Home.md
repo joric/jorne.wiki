@@ -105,7 +105,7 @@ BYV10-40 | 1N34A | 1N1448 | 1N4001 | Red LED | White LED
 ---|---|---|---|---|---
 ![image](https://github.com/user-attachments/assets/07d84997-7a26-4457-878a-7705b7ddb0cd)|![image](https://github.com/user-attachments/assets/571ad913-5904-41bc-a106-d6c6a25a5497)|![image](https://github.com/user-attachments/assets/f26e5fbc-44e6-4714-baea-da08400bb604)|![image](https://github.com/user-attachments/assets/d97ce4b2-d927-4f1b-b857-9a545737333f)|![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-I use S4 (1N5819), I have a LOT of them from nRFMicro. They may be replaced with the cheaper T4 (1N4148) or M4 (1N4004).
+I use S4 (1N5819), got a LOT of them from nRFMicro. They may be replaced with the cheaper T4 (1N4148) or M4 (1N4004).
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
 
