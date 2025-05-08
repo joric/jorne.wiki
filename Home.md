@@ -97,7 +97,7 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 ### Diodes
 
-There are a few types of diodes (rectifier, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (voltage drop is too high). See https://www.40percent.club/2016/07/diodes.html (lots of keyboard science).
+There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (voltage drop is too high). See https://www.40percent.club/2016/07/diodes.html (lots of keyboard science).
 
 _When a switch is pressed that column (data pin) is pulled to ground through the diode and should read as low. When no switch is pressed that column remains in a high state, pulled to Vcc through a built in resistor. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
 
