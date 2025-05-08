@@ -112,7 +112,9 @@ _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect
 * If the diode is mostly in forward conduction (e.g., active keyboard use), the 1N5819 is more efficient.
 * If the diode is reverse-biased most of the time (e.g., standby/low-activity), the 1N4148 might save more energy.
 
-TL;DR: 1N5819 leaks more due to it's 1000x larger reverse leakage (1 mA in 1N5819 vs 1uA in 1N4148).
+TL;DR: apparently 1N5819 leaks more due to its 1000x larger reverse leakage (1 mA in 1N5819 vs 1uA in 1N4148).
+
+Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
 
