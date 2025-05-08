@@ -99,6 +99,10 @@ See Corne (Helidox) build guides (the PCB is the same, except pinky key that can
 
 Diodes are polarized components, they have a specific orientation that has to be connected properly in order to work.
 
+You can use any type of diodes, except LED's (voltage drop is too high), see https://www.40percent.club/2016/07/diodes.html
+
+I personally use S4 (1N5819) because I have a LOT of them after the nRFMicro. But I'd rather recommend T4 (1N4148), they are cheaper.
+
 ![Untitled-1](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/283189333-be290d7a-ee32-4af8-9696-da14a9dd8595.jpg)
 
 The key (a spot or a line) on the diode should match the key on the footprint, e.g. for LL4148 diodes:
