@@ -1,6 +1,7 @@
 This article is about tracking devices, such as trackpoints, trackpads, trackballs, touchpads, encoders, etc.
 
-* **New!** [@Rfong](https://github.com/rfong) wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
+* **New!** https://youtu.be/dJFibIELm0c The Ultimate Keyboard: Adding a TrackPoint and Going Wireless! by Auryn Codes
+* [@Rfong](https://github.com/rfong) wrote a blog post on dismantling R61 https://rfong.github.io/rflog/2021/10/18/r61-trackpoint-pt1/
 * Crkbd trackpoint mounted between the keys https://github.com/joh/crkbd-trackpoint
 
 Video:
