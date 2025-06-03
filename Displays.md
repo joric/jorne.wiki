@@ -79,3 +79,8 @@ The display is driven by a ST7789 controller, and is thus supported by QMK and V
 Display | Keyboard
 ---|---
 ![433681195-35076936-9199-4bab-852f-a8f9e7f65816](https://github.com/user-attachments/assets/457da954-b464-4ddf-a310-fccf28b279c7)|![HLC-FRS-CHC-LFT_bda6220a-4247-411e-8642-3c671b5d080d_696x464](https://github.com/user-attachments/assets/6d6cd224-d1e4-438f-a8e7-738f58448670)
+
+## Dongles
+
+Moved to https://github.com/joric/nrfmicro/wiki/Alternatives#dongles
+
