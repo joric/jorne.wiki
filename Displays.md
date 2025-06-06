@@ -50,7 +50,7 @@ Corne-ish Zen uses E-ink (Sharp GDEW0102T4). Nice!view uses LCD (Sharp LS011B7DH
 * https://github.com/MickiusMousius/Rolio46Keyboard/issues/13 Vista272 screens
 * https://aliexpress.com/item/1005007797630509.html Aliexpress
 
-The SHARP LS011B7DH03 LCDs are "Memory LCD", they are a bit more expensive but they consume about 0.8% of the power of the conventional LCDs.
+The SHARP LS011B7DH03 LCDs are [Memory LCD](https://sharpdevices.com/memory-lcd/), they are a bit more expensive than the conventional ones but they require just 1/40 ～ 1/80 of an STN-LCD's power consumption and 1/1000 of an AM-TFT LCD's power consumption.
 
 Careful with the screens, there are screens for direct soldering, they have different pitch/spacing. Mind that open source board is slightly thicker, because of another connector. Board dimensions are slightly different too. Main branch also has an incompatible pinout. Nice!view compatible branch here: https://github.com/karnadii/sharp_memory_display_breakout/releases
 
