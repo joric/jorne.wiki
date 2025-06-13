@@ -103,7 +103,7 @@
 ### Corne
 
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
-<br>_Прогноз из 1967-го года о том, как будет выглядеть рабочее место в 2000-ом году. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/))_
+<br>_Прогноз из 1967-го года о том, как будет выглядеть рабочее место в 2000-м году. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/))_
 
 ### Friends
 
