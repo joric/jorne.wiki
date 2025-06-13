@@ -103,7 +103,7 @@
 ### Corne
 
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
-<br>_Corne of the future! (Note the left display isn't even a display, it's a note holder.)_
+<br>_Corne of the future! (Note the left display isn't even a display, it's a note holder.) ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/))_
 
 ### Friends
 
