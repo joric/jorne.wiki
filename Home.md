@@ -105,7 +105,7 @@ Diodes are polarized components, they have a specific orientation that has to be
 
 ![Untitled-1](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/283189333-be290d7a-ee32-4af8-9696-da14a9dd8595.jpg)
 
-The key (a spot or a line) on the diode should match the key on the footprint, e.g. for LL4148 diodes:
+The key (a spot or a line) on the diode should match the key on the footprint, e.g. it's a black ring on the LL4148 diodes:
 
 ![diodePosition](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/283185144-dcb3db3c-8f81-41cc-9b78-64cdc5e7007a.jpeg)
 
