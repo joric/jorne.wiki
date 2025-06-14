@@ -132,7 +132,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 Unless firmware forces i2c communication (which is NEVER), we only need pins 2,3 and 4 - DATA, GND and VCC.
 
-Some keyboards use fucked up footrpint (e.g. [Ergogen](https://ergogen.xyz/)/[A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) so you'd need TRRS there. But in most cases (Corne/Jorne/whatever) TRS is enough.
+Some keyboards use fucked up (symmetrical) footrpint (e.g. [Ergogen](https://ergogen.xyz/)/[A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) so you'd need TRRS there. But in most cases (Corne/Jorne/whatever) TRS is enough.
 
 The pinout is counterintuitive, so here is a picture:
 
