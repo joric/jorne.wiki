@@ -132,13 +132,11 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 Unless firmware forces i2c communication (which is NEVER), we only need pins 2,3 and 4 - DATA, GND and VCC.
 
-Some keyboards use fucked up (symmetrical) footrpint (e.g. [Ergogen](https://ergogen.xyz/)/[A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) so you'd need TRRS there. But in most cases (Corne/Jorne/whatever) TRS is enough.
+On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) footprint used there already shorts Sleeve and Tip so on TRS we only get 2 pins total. See issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
 The pinout is counterintuitive, so here is a picture:
 
 ![trrs-update](https://github.com/user-attachments/assets/c70acabe-60c5-46eb-a779-83d3c0f8d53b)
-
-On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) footprint used there already shorts Sleeve and Tip so on TRS we only get 2 pins total. See issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
 QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
 TRS connectors short together DATA (RX) pad and I2C (floating) pad, but it doesn't affect data transfer.
