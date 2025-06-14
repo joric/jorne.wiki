@@ -128,11 +128,11 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 ### TRRS
 
 * Q: Do I need TRRS (4-pin) cable?
-* A: FUCK NO. Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits (except [Ergogen](https://ergogen.xyz/)/[A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) use duplex serial, so TRS (3-pin) cable is enough.
+* A: FUCK NO. Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits use duplex serial, so TRS (3-pin) cable is enough.
 
 Unless firmware forces i2c communication (which is NEVER), we only need pins 2,3 and 4 - DATA, GND and VCC.
 
-The pinout is counterintuitive, so here is a picture:
+The pinout is counterintuitive, so here is a picture (note [Ergogen](https://ergogen.xyz/)/[A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux) use fucked up footprint so you'd need TRRS there):
 
 ![trrs-update](https://github.com/user-attachments/assets/c70acabe-60c5-46eb-a779-83d3c0f8d53b)
 
