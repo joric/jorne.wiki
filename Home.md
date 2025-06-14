@@ -330,9 +330,21 @@ Moved to [[Archive]].
 
 Moved to [[Cases]].
 
+## Legs
+
+Moved to [[Legs]].
+
+## Pads
+
+Moved to [[Pads]].
+
 ## Keycaps
 
 Moved to [[Keycaps]].
+
+## Tracking
+
+Moved to [[Tracking]].
 
 ## Memes
 
