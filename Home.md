@@ -135,7 +135,7 @@ Note that on some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cep
 
 ![trrs-update](https://github.com/user-attachments/assets/c70acabe-60c5-46eb-a779-83d3c0f8d53b)
 
-TRS connectors short together DATA and I2C, but it doesn't affect data transfer because I2C pins are normally floating on Corne (unless you solder I2C resistors to use I2C firmware). Soldering I2C resistors also means losing OLED.
+TRS connectors short together DATA and I2C, but it doesn't affect data transfer because I2C pins are normally floating on Corne (unless you solder I2C resistors to use I2C firmware, which also means losing OLED).
 
 Note that TRS/TRRS don't support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
 
