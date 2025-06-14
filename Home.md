@@ -131,7 +131,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 * A: FUCK NO. Unless firmware forces i2c communication (which is NEVER), we only need 3 pins - DATA, GND and VCC.
 
 Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits use duplex serial, so 3-pin cable is enough.
-Note that on some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) the narrow (symmetric) footprint shorts Sleeve and Tip so we need TRRS there, see issue [#15](https://github.com/tapioki/cephalopoda/issues/15). The pinout is counterintuitive, so here is a picture (we need pins 2, 3, 4 - DATA, GND, VCC or B, C, D, respectively):
+Note that on some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) the narrow (symmetric) footprint shorts Sleeve and Tip so we need TRRS there, see issue [#15](https://github.com/tapioki/cephalopoda/issues/15). The pinout is counterintuitive, so here is a picture (we need pins 2, 3, 4 - DATA, GND, VCC):
 
 ![trrs-update](https://github.com/user-attachments/assets/c70acabe-60c5-46eb-a779-83d3c0f8d53b)
 
