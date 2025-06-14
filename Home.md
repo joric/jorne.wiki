@@ -130,7 +130,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 * Q: Do I need TRRS (4-pin) cable?
 * A: FUCK NO. Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits (except [Ergogen](https://ergogen.xyz/)/[A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) use duplex serial, so TRS (3-pin) cable is enough.
 
-Unless firmware and a keyboard forces i2c communication (which is NEVER), we only need pins 2,3 and 4 - namely DATA, GND and VCC.
+Unless firmware and a keyboard forces i2c communication (which is NEVER), we only need pins 2,3 and 4 - DATA, GND and VCC.
 
 MJ-4PP-9 (TRRS socket, I use PJ-320A as a substitute) pinout is counterintuitive, so here is a picture:
 
