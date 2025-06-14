@@ -135,8 +135,7 @@ On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/t
 
 ![trrs-update](https://github.com/user-attachments/assets/c70acabe-60c5-46eb-a779-83d3c0f8d53b)
 
-QMK uses single-wire duplex serial since Helix so you can use TRS (3-wire stereo cables) and don't need to solder i2c resistors and lose OLED.
-TRS connectors short together DATA (RX) pad and I2C (floating) pad, but it doesn't affect data transfer.
+TRS connectors short together DATA (RX) pad and I2C (floating) pad, but it doesn't affect data transfer. Using i2c also means losing OLED.
 
 Note that TRS/TRRS don't support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
 
