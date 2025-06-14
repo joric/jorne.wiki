@@ -132,7 +132,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 Unless firmware forces i2c communication (which is NEVER), we only need 3 pins - DATA, GND and VCC.
 
-On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) footprint used there already shorts Sleeve and Tip so on TRS we only get 2 pins total. See issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
+On some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) TRS cables short VCC and GND together, there's no fix because the narrow (symmetric) footprint used there shorts Sleeve and Tip so on TRS we only get 2 pins total. See issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
 The pinout is counterintuitive, so here is a picture:
 
