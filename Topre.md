@@ -1,3 +1,8 @@
+Topre is an analog switch. There are also HE (Hall Effect) and Optical switches-based open-source projects:
+
+* https://github.com/geoffder/dometyl-keyboard (HE)
+* https://github.com/Dachtire/fercus (Optical)
+
 ## Corne EC Revival
 
 New! There's an open-source Corne version made in KiCad:
