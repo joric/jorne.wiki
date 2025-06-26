@@ -1,5 +1,6 @@
 Topre is an analog switch. There are also HE (Hall Effect) and Optical switches-based open-source projects:
 
+* https://github.com/Maka8295/Lucca-58HE (HE)
 * https://github.com/geoffder/dometyl-keyboard (HE)
 * https://github.com/Dachtire/fercus (Optical)
 
