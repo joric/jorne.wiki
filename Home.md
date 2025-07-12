@@ -134,7 +134,7 @@ Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (
 
 ![trrs-update](https://github.com/user-attachments/assets/c70acabe-60c5-46eb-a779-83d3c0f8d53b)
 
-Note that on some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) the narrow (symmetric) footprint shorts Sleeve and Tip so we need TRRS there, see issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
+Note that on some Ergogen keyboards (e.g. [A.Dux](https://github.com/tapioki/cephalopoda/tree/main/Architeuthis%20dux)) the narrow ("Symmetrical" TRRS) footprint shorts Sleeve and Tip so we need TRRS there, see issue [#15](https://github.com/tapioki/cephalopoda/issues/15).
 
 TRS connectors short together DATA and I2C, but it doesn't affect data transfer because I2C pins are normally floating on Corne (unless you solder I2C resistors to use I2C firmware, which also means losing OLED).
 
