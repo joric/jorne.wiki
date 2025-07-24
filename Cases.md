@@ -1,6 +1,6 @@
-## Acrylic
+I would not really recommend acrylic case, it's VERY fragile. Go for PCB, carbon, metal or soft plastic.
 
-I would not really recommend acrylic case, it's VERY fragile.
+## Acrylic
 
 ### Elecrow
 
