@@ -1,6 +1,6 @@
-I would not really recommend acrylic case, it looks nice but it's VERY fragile. Go for FR4, carbon, metal or soft plastic.
-
 ## Acrylic
+
+I would not really recommend acrylic case, it looks nice but it's VERY fragile. Go for FR4, carbon, metal or soft plastic.
 
 ### Elecrow
 
