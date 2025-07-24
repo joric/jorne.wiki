@@ -305,30 +305,4 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 * https://golem.hu/boards/ Split keyboard database
 * https://github.com/diimdeep/awesome-split-keyboards/ Awesome Split Keyboards
 
-## Archive
-
-Moved to [[Archive]].
-
-## Cases
-
-Moved to [[Cases]].
-
-## Legs
-
-Moved to [[Legs]].
-
-## Pads
-
-Moved to [[Pads]].
-
-## Keycaps
-
-Moved to [[Keycaps]].
-
-## Tracking
-
-Moved to [[Tracking]].
-
-## Memes
-
-Moved to [[Memes]].
+Also see [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Archive]].
