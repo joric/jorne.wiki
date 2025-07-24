@@ -1,10 +1,12 @@
 ## Acrylic
 
+I would not really recommend acrylic case, it's VERY fragile.
+
 ### Elecrow
 
 * https://www.elecrow.com
 
-Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a quote).
+Cuts 3mm black translucent acrylic for cheap (ask techsupport@elecrow.com for a quote). 
 
 You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html (color 502 is opaque black, so add comment about black translucent).
 
