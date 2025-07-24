@@ -37,7 +37,7 @@ Quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne
 
 ## FR4
 
-You can also order FR4 top and bottom plates in the same order as PCBs, it's probably the cheapest way to make a hotswap version (hotswap needs 1.5 mm plate to snap onto). Ambient won't be as bright as with acrylic but still visible.
+FR4 is the PCB material. You can order FR4 top and bottom plates in the same order as PCBs, it's probably the cheapest way to make a hotswap version (hotswap needs 1.5 mm plate to snap onto). Ambient won't be as bright as with acrylic but still visible.
 
 ![](https://i.imgur.com/Tj88tbv.jpg)
 
