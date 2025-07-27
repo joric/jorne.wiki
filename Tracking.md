@@ -430,7 +430,8 @@ An encoder in the shape of a Cherry MX switch. Not Cherry MX compatible, uses po
 
 adapter|front|pins|pinout
 ---|---|---|---
-![encoder_adapter](https://github.com/user-attachments/assets/4405ca08-a693-46ca-9b10-769718c06f2a)|![encoder_front](https://github.com/user-attachments/assets/e4f419a6-d015-4549-a4c2-628b571db874)|![encoder_pins](https://github.com/user-attachments/assets/a2c1e05b-80bc-46de-a111-a873cea3c8dc)|![encoder_pinout](https://github.com/user-attachments/assets/54ab5703-0c9f-4d1c-8b81-83656984fbcd)
+![encoder_adapter](https://github.com/user-attachments/assets/a4f4eccf-97c7-45b5-b60e-8fced4a13a98)|![encoder_front](https://github.com/user-attachments/assets/9221956e-1415-4889-96f4-2d5744ceb7c7)|![encoder_pinout](https://github.com/user-attachments/assets/26333bb3-3f6f-49ec-a480-04821711c72e)|![encoder_pins](https://github.com/user-attachments/assets/fb7d2f5d-a5f3-40c7-b3d1-ced00d4d4054)
+
 
 
 ## References
