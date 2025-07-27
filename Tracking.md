@@ -420,6 +420,19 @@ Bonus keyboard [Rolio46](https://github.com/MickiusMousius/Rolio46Keyboard). Sex
 
 ![photo_2024-07-05_10-50-44](https://github.com/user-attachments/assets/38704344-5576-48ab-84f1-140543855524)
 
+### Skyloong
+
+An encoder in the shape of a Cherry MX switch. Not Cherry MX compatible, uses pogo-pins rather than pins and different footprint.
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/chs82g/designed_a_new_adapter_for_installing_rotary/
+* https://aliexpress.com/item/1005005269711737.html
+* https://aliexpress.com/item/1005005189266585.html
+
+adapter|front|pins|pinout
+---|---|---|---
+![encoder_adapter](https://github.com/user-attachments/assets/4405ca08-a693-46ca-9b10-769718c06f2a)|![encoder_front](https://github.com/user-attachments/assets/e4f419a6-d015-4549-a4c2-628b571db874)|![encoder_pins](https://github.com/user-attachments/assets/a2c1e05b-80bc-46de-a111-a873cea3c8dc)|![encoder_pinout](https://github.com/user-attachments/assets/54ab5703-0c9f-4d1c-8b81-83656984fbcd)
+
+
 ## References
 
 * https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
