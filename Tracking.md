@@ -428,7 +428,7 @@ An encoder in the shape of a Cherry MX switch. Not Cherry MX compatible, uses po
 * https://aliexpress.com/item/1005005269711737.html
 * https://aliexpress.com/item/1005005189266585.html
 
-adapter|front|pins|pinout
+adapter|front|top|pinout
 ---|---|---|---
 ![encoder_adapter](https://github.com/user-attachments/assets/a4f4eccf-97c7-45b5-b60e-8fced4a13a98)|![encoder_front](https://github.com/user-attachments/assets/9221956e-1415-4889-96f4-2d5744ceb7c7)|![encoder_pinout](https://github.com/user-attachments/assets/26333bb3-3f6f-49ec-a480-04821711c72e)|![encoder_pins](https://github.com/user-attachments/assets/fb7d2f5d-a5f3-40c7-b3d1-ced00d4d4054)
 
