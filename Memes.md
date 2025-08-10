@@ -23,22 +23,22 @@
 ### Joric
 
 ![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
-<br>_Твой билд Жорне - билд Жорне от Жорика._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
+<br>_Your Jorne build vs Jorne build from Joric._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
 
 ### Games
 
 ![enZK-jOt7IE](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276881737-da15025b-4e8c-4466-84ee-5bad267f1a29.jpg)
-<br>_Ну что за пиздец! Как на этом в игры играть?_ 
+<br>_What the hell is this! How are you supposed to play games on this?_ 
 
 ### Alice
 
 ![ortho](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277973811-36d4164f-5fb4-46e2-9f50-5a76f9859e88.jpg)
-<br>_Alice keyboard (Ортопедическая поебень), [Geekhack](https://geekhack.org/index.php?topic=95009.msg2587179#msg2587179)_
+<br>_Alice keyboard (Orthopedic bullshit), [Geekhack](https://geekhack.org/index.php?topic=95009.msg2587179#msg2587179)_
 
 ### Approve
 
 ![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
-<br>_На этом можно в игры играть!_
+<br>_You can play games on this!_
 
 ### Silent Hill
 
@@ -103,22 +103,22 @@
 ### Corne
 
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
-<br>_Прогноз из 1967-го года о том, как будет выглядеть рабочее место в 2000-м году. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/))_
+<br>_A 1967 prediction of what the workplace would look like in the year 2000. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/))_
 
 ### Friends
 
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
-<br>_Почему у меня нет друзей ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Клавиатуры и дизайн](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
+<br>_Why don't I have any friends? ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Keyboards and Design](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
 
 ### HHKB
 
 ![hhkb](https://github.com/user-attachments/assets/79bfb90c-fe15-4527-9481-617e0961e987)
-<br>_midjourney, нарисуй 40% hhkb (ххкб без цифр)_
+<br>_midjourney, Draw a 40% HHKB (HHKB without number keys)._
 
 ### Ergodox
 
 [![](https://img.youtube.com/vi/eI4qHdzCdo8/0.jpg)](https://youtu.be/eI4qHdzCdo8)
-<br>_[Почему Ergodox в 2019 - отстой](https://youtu.be/eI4qHdzCdo8) (Video)_
+<br>_[Why Ergodox is trash in 2019](https://youtu.be/eI4qHdzCdo8) (Video)_
 
 ### Ergowarp
 
@@ -173,7 +173,7 @@
 ### Yessenpad
 
 ![ingenar](https://github.com/user-attachments/assets/5b982830-2b78-4486-9360-b9df6edbf1f6)
-<br>_Я проектировщик инженар изобретатель (https://youtu.be/UkNm7UdVzLA)_
+<br>_I am a designer, engineer, and inventor (https://youtu.be/UkNm7UdVzLA)_
 
 ### Legs
 
@@ -188,7 +188,7 @@
 ### Resistor
 
 ![photo_2025-01-13_11-00-55](https://github.com/user-attachments/assets/e604d796-a25a-4579-87be-d08121911882)
-<br>_Не паяй резистор, который держишь своими руками (с) Джейсон Стэтхэм_
+<br>_Don’t solder a resistor you’re holding with your hands (c) Jason Statham._
 
 ### Knife
 
@@ -206,7 +206,7 @@
 ### FDM
 
 ![photo_2025-05-17_15-00-06](https://github.com/user-attachments/assets/fa7f408d-8964-44f0-b7b8-220819012480)
-<br>_Когда мы срём, то превращаемся в 3D-принтер_
+<br>_When we poop, we turn into a 3D printer._
 
 ### Split
 ![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
