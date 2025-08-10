@@ -108,7 +108,7 @@
 ### Friends
 
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
-<br>_Why don't I have any friends? ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Keyboards and Design](https://tonsky.livejournal.com/321097.html), [Паять просто](https://habr.com/ru/articles/455244/))_
+<br>_Why don't I have any friends? ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Keyboards and Design](https://tonsky.livejournal.com/321097.html), [Soldering is simple](https://habr.com/ru/articles/455244/))_
 
 ### HHKB
 
