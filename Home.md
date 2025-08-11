@@ -15,17 +15,9 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (searc
 
 ## Contents
 
-* [[Soldering]]
-* [[Firmware]]
-* [[Cases]]
-* [[Legs]]
-* [[Pads]]
-* [[Keycaps]]
-* [[Displays]]
-* [[Tracking]]
-* [[Topre]]
-* [[Free PCBs]]
-* [[Memes]]
+BOM and soldering instructions moved to [[Soldering]].
+
+Also see [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
 ## References
 
@@ -66,5 +58,3 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (searc
 
 * https://golem.hu/boards/ Split keyboard database
 * https://github.com/diimdeep/awesome-split-keyboards/ Awesome Split Keyboards
-
-Also see [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Archive]].
