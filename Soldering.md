@@ -230,10 +230,6 @@ Since Mar 9 2021 they ocassionally want charge extra $6 for "3 designs", dependi
 
 Don't pay them! Say there's one design, and they need to look once more, it usually helps. They can't charge money if there are common connections between segments.
 
-#### FR4 plates
-
-Moved to [[Cases]].
-
 ### AllPCB
 
 * https://www.allpcb.com/online_pcb_quote_new.html
