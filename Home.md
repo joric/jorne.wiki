@@ -54,7 +54,7 @@ Also see [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]],
 * https://www.40percent.club/2016/07/diodes.html
 * https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
 
-### Split Keyboard Databases
+### Split Keyboards
 
 * https://golem.hu/boards/ Split keyboard database
 * https://github.com/diimdeep/awesome-split-keyboards/ Awesome Split Keyboards
