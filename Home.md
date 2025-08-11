@@ -19,12 +19,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## References
 
-### Pictures
-
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
-
-### Testimonials
-
 * http://xahlee.info/kbd/corne_jorne_keyboard.html
 * https://github.com/BenRoe/awesome-mechanical-keyboard
 * https://habr.com/ru/post/526338/
