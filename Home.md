@@ -8,6 +8,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 [![jorne_keyboard_2019-11-21_9skmn](https://user-images.githubusercontent.com/852547/178308360-b524a0ab-d786-4eb5-a4a7-77a7b2f412fe.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
+## Contents
+
 * Read the [[Soldering]] article about BOM and soldering instructions.
 * Also read: [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
