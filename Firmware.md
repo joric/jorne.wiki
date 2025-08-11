@@ -1,4 +1,5 @@
-Official Jorne firmware
+* Official Jorne Firmware Wiki: https://github.com/joric/qmk/wiki/jorne
 
-* [QMK Jorne Firmware](https://github.com/joric/qmk/wiki/jorne)
-* [ZMK Jorne Firmware](https://github.com/joric/jorne-zmk-config)
+References:
+
+* https://github.com/joric/jorne-zmk-config
