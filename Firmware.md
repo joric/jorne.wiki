@@ -1,2 +1,2 @@
-* [QMK Firmware](https://github.com/joric/qmk/wiki/jorne)
-* [ZMK Firmware](https://github.com/joric/jorne-zmk-config)
+* [QMK Jorne Firmware](https://github.com/joric/qmk/wiki/jorne)
+* [ZMK Jorne Firmware](https://github.com/joric/jorne-zmk-config)
