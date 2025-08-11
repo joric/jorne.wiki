@@ -1,6 +1,3 @@
-
-## Versions
-
 There are 3 versions of Jorne (all versions are 44 keys, RGB, MX spacing):
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, soldering only (no hotswap), Cherry MX or Kailh LP, north-facing. Cheapest.
@@ -12,7 +9,7 @@ The main idea behind Jorne is that it turns into Corne (same schematic/dimension
 * Jorne is a remix of Corne (by [u/foostan](https://www.reddit.com/u/foostan)) and [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (by [u/KgOfHedgehogs](https://reddit.com/u/KgOfHedgehogs)).
 * Corne (Helidox) is a remix of [Minidox](https://github.com/That-Canadian/MiniDox_PCB) (by [u/That-Canadian](https://reddit.com/u/That-Canadian)) and [Helix](https://github.com/MakotoKurauchi/helix) by ([u/pluis9](https://www.reddit.com/u/pluis9/)).
 
-### 2.1 vs 3.0
+## 2.1 vs 3.0
 
 3.0 was added as a courtesy to Foostan just to have an option. I strongly recommend 2.1.
 
