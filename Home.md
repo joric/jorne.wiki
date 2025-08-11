@@ -4,9 +4,8 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 
 ## Contents
 
-BOM and soldering instructions moved to [[Soldering]].
-
-Also see [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
+* BOM and soldering instructions moved to [[Soldering]].
+* Also see [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
 ## TL;DR
 
