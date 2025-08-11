@@ -4,8 +4,8 @@ Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys f
 
 ## Contents
 
-* QMK Firmware: https://github.com/joric/qmk/wiki/jorne
-* ZMK Firmware: https://github.com/joric/jorne-zmk-config
+* [QMK Firmware](https://github.com/joric/qmk/wiki/jorne)
+* [ZMK Firmware](https://github.com/joric/jorne-zmk-config)
 * [[Soldering]]
 * [[Cases]]
 * [[Legs]]
