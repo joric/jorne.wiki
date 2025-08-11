@@ -244,7 +244,6 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ### Guides
 
-* [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd/blob/master/corne-classic/doc/buildguide_en.md) (please read)
-* [Corne build by pcbgogo, with pictures](https://www.pcbgogo.com/Ask/How_to_make_a_construction_process_of_open_source_ergonomic_Keyboard_PCB_project_.html) (could be useful)
+* [Official English Corne build guide by Foostan](https://github.com/foostan/crkbd) (please read)
 * [Corne build manual by temofeev (russian)](https://temofeev.ru/info/articles/mekhanicheskaya-razdelnaya-ortolineynaya-besprovodnaya-klaviatura-corne-build-guide/)
 * [Corne инструкция по сборке раздельной механической клавиатуры by devpew (russian)](https://devpew.com/blog/corne-rus/)
