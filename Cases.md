@@ -282,3 +282,7 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 * https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate
 
 Also see [[Legs]], [[Pads]].
+
+## References
+
+* [Гайд по корпусам для разработчиков электроники](https://formlab.ru/blog-page/199-razrabotke-korpusov) (FORMLAB 2023, Rus, PDF download form below)
