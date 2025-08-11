@@ -1,3 +1,23 @@
+## Versions
+
+There are 3 versions of Jorne (all versions are 44 keys, RGB, MX spacing):
+
+* [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, soldering only (no hotswap), Cherry MX or Kailh LP, north-facing. Cheapest.
+* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap only (needs Cherry MX sockets, no LP support), north-facing.
+* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - non-reversible PCBs (left / right), hotswap only (Cherry MX, no LP support), south-facing.
+
+The main idea behind Jorne is that it turns into Corne (same schematic/dimensions) if you snap the extra keys off.
+
+* Jorne is a remix of Corne (by [u/foostan](https://www.reddit.com/u/foostan)) and [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (by [u/KgOfHedgehogs](https://reddit.com/u/KgOfHedgehogs)).
+* Corne (Helidox) is a remix of [Minidox](https://github.com/That-Canadian/MiniDox_PCB) (by [u/That-Canadian](https://reddit.com/u/That-Canadian)) and [Helix](https://github.com/MakotoKurauchi/helix) by ([u/pluis9](https://www.reddit.com/u/pluis9/)).
+
+### 2.1 vs 3.0
+
+3.0 was added as a courtesy to Foostan just to have an option. I strongly recommend 2.1.
+
+* 3.0 is more expensive, 3.0 PCB is not reversible so you need two different designs, it's about 2x the price.
+* 3.0 needs two LED types which is also more expensive. SK6812MINI-E are easier to solder, but not by much.
+* 3.0 south-facing switches are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps with RGB is dumb (they block 90% of the light). Front-printed RGB caps are pretty rare.
 ## Bill of Materials
 
 Aliexpress Saver shipping is combined with the Standard shipping now, so use Saver where possible to get everyhing at once.
