@@ -28,23 +28,3 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 * http://xahlee.info/kbd/corne_jorne_keyboard.html
 * https://github.com/BenRoe/awesome-mechanical-keyboard
 * https://habr.com/ru/post/526338/
-
-### Keyboard Editors
-
-* http://www.keyboard-layout-editor.com - (KLE) Most popular tool, exports to SVG
-* http://builder.swillkb.com - plate and case builder
-* https://kbfirmware.com - Keyboard Firmware Builder (makes QMK config, helps with handwiring)
-* https://ergogen.cache.works - PCB/plate generator, used for as A.Dux and Sweep
-* https://github.com/soundmonster/samoklava PCB generator in github automation scripts
-* https://keyboardsimulator.xyz - shows KLE layouts in 3d
-
-### Miscellaneous
-
-* https://yushakobo.jp/shop/a01mc-00/ (spring headers)
-* https://www.40percent.club/2016/07/diodes.html
-* https://kbd.news/The-Japanese-duplex-matrix-1391.html (Japanese duplex matrix, not used, but just in case)
-
-### Split Keyboards
-
-* https://golem.hu/boards/ Split keyboard database
-* https://github.com/diimdeep/awesome-split-keyboards/ Awesome Split Keyboards
