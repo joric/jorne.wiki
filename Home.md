@@ -21,7 +21,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ### Pictures
 
-* https://imgur.com/a/T2GXaLw Imgur album (lots of pictures!)
+* https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
 
 ### Testimonials
 
