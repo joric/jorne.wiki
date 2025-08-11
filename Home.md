@@ -2,7 +2,7 @@ Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/jor
 
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
-* BOM and soldering instructions are in the [[Soldering]] article.
+* Read the [[Soldering]] article about BOM and soldering instructions.
 * Also see [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
 ## TL;DR
