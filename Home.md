@@ -15,8 +15,6 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (searc
 
 ## Contents
 
-BOM and soldering instructions moved to [[Soldering]].
-
 * [[Soldering]]
 * [[Firmware]]
 * [[Cases]]
