@@ -2,6 +2,12 @@ Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/jor
 
 Jorne is an extended [Corne](https://github.com/foostan/crkbd) with extra keys for brackets and international layouts (100% original Corne if keys snapped off).
 
+## Contents
+
+BOM and soldering instructions moved to [[Soldering]].
+
+Also see [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
+
 ## TL;DR
 
 Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers here: [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Upload to [JLCPCB](https://jlcpcb.com) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki. Order parts on Aliexpress. Get the mail. You can snap off pinky keys and use Corne case, if needed. You can order PCBs in the sanctioned countries: [NextPCB](https://www.nextpcb.com/) (redirects to [Aliexpress](https://aliexpress.ru/item/1005007581555445.html)), [PCBWave](https://www.pcbwave.com)  (supports MIR), [Telegram](https://t.me/devAlphaSierra/359).
@@ -34,12 +40,6 @@ Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.co
 * 3.0 is more expensive, 3.0 PCB is not reversible so you need two different designs, it's about 2x the price.
 * 3.0 needs two LED types which is also more expensive. SK6812MINI-E are easier to solder, but not by much.
 * 3.0 south-facing switches are questionnable. Most RGB caps have legends on top so they don't work with south facing switches. Using opaque caps with RGB is dumb (they block 90% of the light). Front-printed RGB caps are pretty rare.
-
-## Contents
-
-BOM and soldering instructions moved to [[Soldering]].
-
-Also see [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Keycaps]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
 ## References
 
