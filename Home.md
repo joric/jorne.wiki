@@ -23,3 +23,4 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 * http://xahlee.info/kbd/corne_jorne_keyboard.html
 * https://github.com/BenRoe/awesome-mechanical-keyboard
 * https://habr.com/ru/post/526338/
+* https://github.com/cjshearer/cweep (Solar-powered split keyboard)
