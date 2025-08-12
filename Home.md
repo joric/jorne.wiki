@@ -22,5 +22,5 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
 * http://xahlee.info/kbd/corne_jorne_keyboard.html (Xah Lee site)
 * https://github.com/BenRoe/awesome-mechanical-keyboard (Ben Roe site)
-* https://habr.com/ru/post/526338/ (Jorne testimonial in russian)
+* https://habr.com/ru/post/526338/ (Jorne testimonials in russian)
 * https://github.com/cjshearer/cweep (Solar-powered split keyboard)
