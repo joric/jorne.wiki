@@ -183,6 +183,8 @@ Note that old LEDs with a large chip may light up if there's no data so better b
 
 ## PCB Manufacturers
 
+You can order PCBs in the sanctioned countries: [NextPCB](https://www.nextpcb.com/) (redirects to [Aliexpress](https://aliexpress.ru/item/1005007581555445.html)), [PCBWave](https://www.pcbwave.com)  (supports MIR), [Telegram](https://t.me/devAlphaSierra/359).
+
 ### JLCPCB
 
 * https://jlcpcb.com
