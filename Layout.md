@@ -32,14 +32,13 @@ Also see mini layouts for Ferris/A-Dux (34-key):
 
 ![mriya-keymap](https://github.com/user-attachments/assets/4e3087b7-befc-4b68-9184-69dc34386047)
 
-
-## Profiles
+## Keycap Profiles
 
 TL;DR: the best profile is still OEM (or Cherry, if you want a profile that is little bit lower).
 Though countored profiles for small keyboards (it's just 3 rows) don't matter that much.
 You could easly get away with DSA or XDA, if you really like them.
 
-See [[Home#bill-of-materials]] for the commercially available keycap options.
+See [[Releases#bill-of-materials]] for the commercially available keycap options.
 
 ## Custom Legends
 
