@@ -23,7 +23,7 @@
 ### Watchman
 
 ![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
-<br>_42 keys are enough for everyone (https://github.com/aroum/Watchman-layouts)_
+<br>_42 keys are enough for everybody (https://github.com/aroum/Watchman-layouts)_
 
 ### Joric
 
