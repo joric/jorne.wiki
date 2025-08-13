@@ -1,4 +1,4 @@
-Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://github.com/joric/jorian/wiki) and [QMK](https://github.com/joric/qmk/wiki) wikis. Jorne is officially supported by QMK and ZMK.
+Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://github.com/joric/jorian/wiki) and [QMK](https://github.com/joric/qmk/wiki) wikis. Jorne has official QMK and ZMK support.
 
 * Read the [[Releases]] article about Jorne versions, BOM and soldering instructions.
 * Also read: [[Layout]], [[Cases]], [[Legs]], [[Pads]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
