@@ -112,11 +112,11 @@ They are NOT REVERSIBLE so you'd have to order left and right plates separately 
 
 ![](https://i.imgur.com/iHIoq3L.jpg)
 
-## Equipment
+## Soldering
 
-See https://github.com/joric/nrfmicro/wiki/Soldering
+See https://github.com/joric/nrfmicro/wiki/Soldering for the soldering equipment
 
-## Side View
+### Side View
 
 PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
 
@@ -127,7 +127,7 @@ PLEASE REFER TO THIS PICTURE BEFORE ASKING QUESTIONS, GRID IS 1x1 mm.
 
 See https://github.com/joric/nrfmicro/wiki/Sockets
 
-## Build guide
+### Build guides
 
 See Corne (Helidox) build guides (the PCB is the same, except pinky key that can be snapped off).
 
