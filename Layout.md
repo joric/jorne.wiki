@@ -15,8 +15,6 @@ I recommend ZMK firmware with [SuperMini](https://github.com/joric/nrfmicro/wiki
 
 There's super cool jian-like layout for crkbd by Absolute Watchman, you can use it for the original Corne.
 
-![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
-
 * https://github.com/aroum/Watchman-layouts
 
 ![](https://i.imgur.com/lEEkaxx.png)
