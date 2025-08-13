@@ -51,6 +51,67 @@ Note you cannot hotswap Chocs (Kailh LP) switches on Jorne, there's no PCB for C
 
 If you want Space Invaders switches, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total ([GH](https://deskthority.net/viewtopic.php?f=2&t=25763)), join discord here: https://discord.gg/9FTQhfV7uq
 
+## PCB Manufacturers
+
+You can order PCBs in the sanctioned countries: [NextPCB](https://www.nextpcb.com/) (redirects to [Aliexpress](https://aliexpress.ru/item/1005007581555445.html)), [PCBWave](https://www.pcbwave.com)  (supports MIR), [Telegram](https://t.me/devAlphaSierra/359).
+
+### JLCPCB
+
+* https://jlcpcb.com
+
+Upload the selected gerber file, 5 pcs, black mask, default settings for the rest (FR4, 1.6 mm, 1 oz).
+
+* [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Jorne Classic PCBs (non-hotswap)
+
+Costed $13.15 total for 5 pcs ($4.00 PCB + $4.80 fee + $8.73 shipping - $5 coupon) in late 2019 ($9.88 in early 2019).
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-classic-2.1.png)
+
+* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) Jorne Cherry PCBs (hotswap)
+
+Costed $13.96 total for 5 pcs ($4.00 PCB + $4.70 fee + $10.26 shipping - $5 coupon) in late 2019.
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-2.1.png)
+
+* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) double sided v3, more expensive
+
+Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask for extra money: "The order info shows that there is one design, but actually, there are 2 different designs in your file". Note you will need reverse mount MINI-E LEDs for this one (and WS2812B for backlighting).
+
+![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-3.0.png)
+
+You may select panel by customer, 2 designs so you will be charged extra $4 automatically without emailing back and forth (Feb 2021):
+
+![](https://i.imgur.com/am01i5A.png)
+
+10 reversible PCBs (2.1) cost $15.10 (Feb 2021):
+
+![](https://i.imgur.com/95nBuWA.png)
+
+5 reversible PCBs cost just $9:
+
+![](https://i.imgur.com/2BXaK5M.png)
+
+#### Issues
+
+Since Mar 9 2021 they ocassionally want charge extra $6 for "3 designs", depending of the reviewer:
+
+![](https://i.imgur.com/6TNvPf8.jpg)
+
+Don't pay them! Say there's one design, and they need to look once more, it usually helps. They can't charge money if there are common connections between segments.
+
+### AllPCB
+
+* https://www.allpcb.com/online_pcb_quote_new.html
+
+Makes aluminum plates for cheap ($1.7 a pcs plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
+
+**New!** You can now order aliminum plates on [JLCPCB](https://jlcpcb.com)!
+
+It's [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
+They are NOT REVERSIBLE so you'd have to order left and right plates separately (they are 1.5mm raw aluminum on one side and 0.1mm dielectric layer with copper and mask on the other side). I only have design files for the FR4 substrate so you'd have to do the aluminum version yourself.
+
+![](https://i.imgur.com/iHIoq3L.jpg)
+
 ## Equipment
 
 See https://github.com/joric/nrfmicro/wiki/Soldering
@@ -179,68 +240,6 @@ Use brackets on the PCB to determine the LED key position:
 Note that old LEDs with a large chip may light up if there's no data so better buy new ones (video):
 
 [![](https://img.youtube.com/vi/tOkUNVnuroQ/maxresdefault.jpg)](https://youtu.be/tOkUNVnuroQ)
-
-
-## PCB Manufacturers
-
-You can order PCBs in the sanctioned countries: [NextPCB](https://www.nextpcb.com/) (redirects to [Aliexpress](https://aliexpress.ru/item/1005007581555445.html)), [PCBWave](https://www.pcbwave.com)  (supports MIR), [Telegram](https://t.me/devAlphaSierra/359).
-
-### JLCPCB
-
-* https://jlcpcb.com
-
-Upload the selected gerber file, 5 pcs, black mask, default settings for the rest (FR4, 1.6 mm, 1 oz).
-
-* [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) Jorne Classic PCBs (non-hotswap)
-
-Costed $13.15 total for 5 pcs ($4.00 PCB + $4.80 fee + $8.73 shipping - $5 coupon) in late 2019 ($9.88 in early 2019).
-
-![](https://github.com/joric/jorne/raw/jorne/images/jorne-classic-2.1.png)
-
-* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) Jorne Cherry PCBs (hotswap)
-
-Costed $13.96 total for 5 pcs ($4.00 PCB + $4.70 fee + $10.26 shipping - $5 coupon) in late 2019.
-
-![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-2.1.png)
-
-* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) double sided v3, more expensive
-
-Costs 13.50 + $14.98 for shipping for 5 pcs. Also they ask for extra money: "The order info shows that there is one design, but actually, there are 2 different designs in your file". Note you will need reverse mount MINI-E LEDs for this one (and WS2812B for backlighting).
-
-![](https://github.com/joric/jorne/raw/jorne/images/jorne-cherry-3.0.png)
-
-You may select panel by customer, 2 designs so you will be charged extra $4 automatically without emailing back and forth (Feb 2021):
-
-![](https://i.imgur.com/am01i5A.png)
-
-10 reversible PCBs (2.1) cost $15.10 (Feb 2021):
-
-![](https://i.imgur.com/95nBuWA.png)
-
-5 reversible PCBs cost just $9:
-
-![](https://i.imgur.com/2BXaK5M.png)
-
-#### Issues
-
-Since Mar 9 2021 they ocassionally want charge extra $6 for "3 designs", depending of the reviewer:
-
-![](https://i.imgur.com/6TNvPf8.jpg)
-
-Don't pay them! Say there's one design, and they need to look once more, it usually helps. They can't charge money if there are common connections between segments.
-
-### AllPCB
-
-* https://www.allpcb.com/online_pcb_quote_new.html
-
-Makes aluminum plates for cheap ($1.7 a pcs plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
-
-**New!** You can now order aliminum plates on [JLCPCB](https://jlcpcb.com)!
-
-It's [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
-They are NOT REVERSIBLE so you'd have to order left and right plates separately (they are 1.5mm raw aluminum on one side and 0.1mm dielectric layer with copper and mask on the other side). I only have design files for the FR4 substrate so you'd have to do the aluminum version yourself.
-
-![](https://i.imgur.com/iHIoq3L.jpg)
 
 ## References
 
