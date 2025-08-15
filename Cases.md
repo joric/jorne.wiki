@@ -1,6 +1,6 @@
 ## Acrylic
 
-I would NOT recommend acrylic case, it more fragile than a newborn baby with osteoporosis. Go FR4, carbon, metal or soft plastic.
+I do NOT recommend acrylic, it more fragile than a newborn baby with osteoporosis. Go FR4, carbon, metal or soft plastic.
 
 ### Elecrow
 
