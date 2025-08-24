@@ -14,9 +14,6 @@ The fundamental difference between trackpoints and joystics is that trackpoints 
 
 Besides trackpoints and trackpads, there are blackberry trackballs and (PSP) joysticks. Most of them are not suitable as mouse replacement, as they either reqiure too much space or not precise enough. Miniature blackberry trackballs are the worst, they were made for navigating a grid.
 
-@Germ|gboards.ca: _Yeah, the other thing is that due to how the rollers are set up, diagonal motion is a bad time. (Remember this thing was for navigating a grid.)_ ([MechKeys discord](https://discord.com/channels/190327149696253952/279347443361906689/631363216190210069))
-
-
 * https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
 * https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
