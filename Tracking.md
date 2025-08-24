@@ -12,7 +12,7 @@ Video:
 
 The fundamental difference between trackpoints and joystics is that trackpoints are not physically moving, they react to pressure, that puts much less stress on your fingers. They need a solid base (tilted Corne is especially prone to caving in).
 
-Besides trackpoints and trackpads, there are blackberry trackballs and (PSP) joysticks. Most of them are not suitable as mouse replacement, as they either reqiure too much space or not precise enough. Miniature blackberry trackballs are the worst, they were made for navigating a grid. Trackpoints are the most tested ones.
+Besides trackpoints and trackpads, there are blackberry trackballs and (PSP) joysticks. Most of them are not suitable as mouse replacement, as they either reqiure too much space or not precise enough. Miniature blackberry trackballs are the worst, they were made for navigating a grid. Trackpoints are the most popular ones.
 
 ![](https://i.imgur.com/yVH0Zcf.jpg)
 
