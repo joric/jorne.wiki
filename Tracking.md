@@ -14,11 +14,6 @@ The fundamental difference between trackpoints and joystics is that trackpoints 
 
 Besides trackpoints and trackpads, there are blackberry trackballs and (PSP) joysticks. Most of them are not suitable as mouse replacement, as they either reqiure too much space or not precise enough. Miniature blackberry trackballs are the worst, they were made for navigating a grid.
 
-* https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
-* https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
-* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
-* https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
-
 ![](https://i.imgur.com/yVH0Zcf.jpg)
 
 ## Trackpoints
@@ -436,6 +431,10 @@ adapter|front|top|pinout
 
 ## References
 
+* https://github.com/germ/gergo-trackball, https://youtu.be/Q4Fka2BuQ8c (Blackberry trackball)
+* https://github.com/vlukash/corne-trackpad, https://youtu.be/eY_9cieYMEQ (Blackberry trackpad)
+* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
+* https://github.com/ploopyco/mouse (3d printed trackball, uses [PMW3360DM-T2QU](https://www.aliexpress.com/wholesale?catId=0&SearchText=PMW3360DM-T2QU) sensor)
 * https://github.com/alonswartz/trackpoint lenovo trackpoint with labret cheek piercing as a stick
 * https://deskthority.net/wiki/TrackPoint_Hardware
 * https://martin-prochnow.de/projects/thinkpad_keyboard (Lenovo Thinkpad T420)
