@@ -208,10 +208,10 @@
 ![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
 <br>_I made it with my bum_
 
-### FDM
+### Good solder
 
-![photo_2025-05-17_15-00-06](https://github.com/user-attachments/assets/fa7f408d-8964-44f0-b7b8-220819012480)
-<br>_When we poop, we turn into a 3D printer._
+![photo_2025-08-26_00-10-44](https://github.com/user-attachments/assets/afd13248-b632-4093-bdb8-2ea5ee4da3cf)
+<br>_Is this a good solder?_
 
 ### Split
 ![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
