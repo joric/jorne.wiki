@@ -18,11 +18,6 @@
 ![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
 <br>_Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve)_
 
-### Watchman
-
-![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
-<br>_42 keys are enough for everybody (https://github.com/aroum/Watchman-layouts)_
-
 ### Joric
 
 ![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
