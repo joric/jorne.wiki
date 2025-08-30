@@ -17,6 +17,9 @@ There's super cool jian-like layout for crkbd by Absolute Watchman, you can use 
 
 * https://github.com/aroum/Watchman-layouts
 
+![42Хватит всем](https://github.com/joric/jorne/assets/852547/5af7bc5a-8bb4-459a-ad60-2f818cfab9a8)
+<br>_42 keys are enough for everybody (https://github.com/aroum/Watchman-layouts)_
+
 ![](https://i.imgur.com/lEEkaxx.png)
 
 Also see mini layouts for Ferris/A-Dux (34-key):
