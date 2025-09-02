@@ -18,6 +18,11 @@
 ![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
 <br>_Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve)_
 
+### Panic Right
+
+![HB2GRqn](https://github.com/user-attachments/assets/f285f08f-3741-41a0-a556-311d0bd39773)
+<br>_Panic Right ([Imgur](https://imgur.com/a/pmk-grab-bag-jun-7-2017-5Qgkt))_
+
 ### Joric
 
 ![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
