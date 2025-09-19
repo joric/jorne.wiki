@@ -23,7 +23,7 @@ Please buy Jian from its author, [/u/KgOfHedgehogs](http://reddit.com/u/KgOfHedg
 ## References
 
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
-* http://xahlee.info/kbd/corne_jorne_keyboard.html (Xah Lee's site)
-* https://habr.com/ru/post/526338/ «Как жить без стрелок» или не так страшен сплит…
-* https://habr.com/ru/companies/selectel/articles/948408/ Как я докатился до ортосплита и почему 42 клавиши — это все, что нужно
+* http://xahlee.info/kbd/corne_jorne_keyboard.html Jorne Keyboard (Xah Lee)
+* [«Как жить без стрелок» или не так страшен сплит…](https://habr.com/ru/post/526338/)
+* [Как я докатился до ортосплита и почему 42 клавиши — это все, что нужно](https://habr.com/ru/companies/selectel/articles/948408/)
 * https://github.com/cjshearer/cweep (Solar-powered split keyboard)
