@@ -86,3 +86,7 @@ Display | Keyboard
 
 Moved to https://github.com/joric/nrfmicro/wiki/Alternatives#dongles
 
+## References
+
+* https://github.com/cjshearer/cweep (Solar-powered split keyboard)
+
