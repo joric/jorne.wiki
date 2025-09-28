@@ -3,6 +3,8 @@ This article is about free FR4/Aluminum PCBs. If you need cheep acrylic cutting 
 * **New!** Use `ERGOGEN` code on [PCBWay](https://pcbway.com) for 5% off (500 uses, granted by Absolem, [discord](https://discord.com/channels/714176584269168732/847753414229491733/1074627800201433148)).
 * **No more free PCBs on ALLPCB**. ALLPCB stopped free PCBs in Jan 2022 (see [#15](https://github.com/joric/jorne/issues/15), https://redd.it/rmsh8b).
 
+Free PCBs (completely free, shipping to) are very common, especially if you order 100x100 boards (normally they cost about $2 + shipping, $10 overall).
+
 ## ALLPCB
 
 **Up to 100x150mm, 5 pcs allowed (enough for 5 Сorne v2 PCBs). It's totally free, with FREE SHIPPING. You pay nothing!**
