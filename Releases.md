@@ -56,7 +56,6 @@ If you want Space Invaders switches, someone discovered 2408 new old stock NMB k
 You can order PCBs in the sanctioned countries:
 
 * NextPCB: https://www.nextpcb.com (redirects to Aliexpress on order)
-* Aliexpress: https://aliexpress.ru/item/1005007581555445.html
 * PCBWave: https://www.pcbwave.com (supports MIR)
 * Telegram: https://t.me/devAlphaSierra/359
 
