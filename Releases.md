@@ -57,7 +57,7 @@ You can order PCBs in the sanctioned countries:
 
 * NextPCB: https://www.nextpcb.com (redirects to Aliexpress on order)
 * PCBWave: https://www.pcbwave.com (supports MIR)
-* Telegram: https://t.me/devAlphaSierra/359
+* Telegram: https://t.me/devAlphaSierra/359 (a collection of links)
 
 ### JLCPCB
 
