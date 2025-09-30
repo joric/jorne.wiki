@@ -71,7 +71,7 @@
 ### Corne
 
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
-<br>_A 1967 prediction of what the workplace would look like in the year 2000. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/))_
+<br>_A 1967 prediction of what the workplace would look like in the year 2000. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/)) (The left screen is a note holder.)_
 
 ### HHKB
 
