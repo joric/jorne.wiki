@@ -1,13 +1,3 @@
-### Split
-
-![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
-<br>_The birth of a split_
-
-### 3D printing 
-
-![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
-<br>_I made it with my bum_
-
 ### Size Mismatch
 
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
@@ -207,3 +197,13 @@
 
 ![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
 <br>_Why don't I have any friends? ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Keyboards and Design](https://tonsky.livejournal.com/321097.html), [Soldering is simple](https://habr.com/ru/articles/455244/))_
+
+### 3D printing 
+
+![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
+<br>_I made it with my bum_
+
+### Split
+
+![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
+<br>_The birth of a split_
