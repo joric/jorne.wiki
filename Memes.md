@@ -1,3 +1,13 @@
+### Split
+
+![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
+<br>_The birth of a split_
+
+### 3D printing 
+
+![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
+<br>_I made it with my bum_
+
 ### Size Mismatch
 
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
@@ -23,26 +33,6 @@
 ![HB2GRqn](https://github.com/user-attachments/assets/f285f08f-3741-41a0-a556-311d0bd39773)
 <br>_Panic Right ([Imgur](https://imgur.com/a/pmk-grab-bag-jun-7-2017-5Qgkt))_
 
-### Joric
-
-![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
-<br>_Your Jorne build vs Jorne build from Joric._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
-
-### Games
-
-![enZK-jOt7IE](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276881737-da15025b-4e8c-4466-84ee-5bad267f1a29.jpg)
-<br>_What the hell is this! How are you supposed to play games on this?_ 
-
-### Alice
-
-![ortho](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277973811-36d4164f-5fb4-46e2-9f50-5a76f9859e88.jpg)
-<br>_Alice keyboard (Orthopedic bullshit), [Geekhack](https://geekhack.org/index.php?topic=95009.msg2587179#msg2587179)_
-
-### Approve
-
-![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
-<br>_You can play games on this!_
-
 ### Silent Hill
 
 ![photo_2020-07-15_06-36-09](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170904-3c8acdc1-c224-4675-87e4-fc8790a45892.jpg)
@@ -62,21 +52,6 @@
 
 ![photo_2020-06-13_16-15-17](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171368-d03d60a4-b634-4a17-8744-a36d33c887fb.jpg)
 <br>_Look how they massacred my boy_
-
-### Clay
-
-![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
-<br>_Dumang DK6 vs Klavaorg_
-
-### Sticks
-
-![photo_2024-04-29_17-12-35](https://github.com/joric/jorne/assets/852547/4220cf77-bb43-44c7-9e29-8586a64f655e)
-<br>_Ice-cream-stick keyboards (from https://t.me/klavaorgwork/90128)_
-
-### As Seen By
-
-![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
-<br>_As seen by Klavaorg_
 
 ### Matias
 
@@ -194,13 +169,42 @@
 <br>_I'm with my favorite knife, the Spyderco Harpy. It's really convenient for getting pickles out of the jar._
 
 ### Couch
+
 ![RDvKg](https://github.com/user-attachments/assets/c54c4c7c-cf0e-4fae-8757-82c65bcb960c)
 <br>_I hate pull-out couches ([Reddit](https://www.reddit.com/r/pics/comments/f8h50/i_hate_pullout_couches/))_
 
-### 3D printing 
-![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
-<br>_I made it with my bum_
+### Sticks
 
-### Split
-![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
-<br>_The birth of a split_
+![photo_2024-04-29_17-12-35](https://github.com/joric/jorne/assets/852547/4220cf77-bb43-44c7-9e29-8586a64f655e)
+<br>_Ice-cream-stick keyboards (from https://t.me/klavaorgwork/90128)_
+
+### Clay
+
+![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
+<br>_Dumang DK6 vs Klavaorg_
+
+### As Seen By
+
+![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
+<br>_As seen by Klavaorg_
+
+### Joric
+
+![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
+<br>_Your Jorne build vs Jorne build from Joric._ (https://goo.gl/maps/G7M4n6TmQcnbDfieA)
+
+### Games
+
+![enZK-jOt7IE](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276881737-da15025b-4e8c-4466-84ee-5bad267f1a29.jpg)
+<br>_What the hell is this! How are you supposed to play games on this?_ 
+
+### Alice
+
+![ortho](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277973811-36d4164f-5fb4-46e2-9f50-5a76f9859e88.jpg)
+<br>_Alice keyboard (Orthopedic bullshit), [Geekhack](https://geekhack.org/index.php?topic=95009.msg2587179#msg2587179)_
+
+### Approve
+
+![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
+<br>_You can play games on this!_
+
