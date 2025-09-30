@@ -56,7 +56,7 @@
 ### Manuform
 
 ![photo_2023-11-01_00-49-27](https://github.com/joric/jorne/assets/852547/77c29380-a003-4aa2-bbad-04d972813825)
-<br>_[Manuform](https://geekhack.org/index.php?topic=46015.0) with a wheel dial_
+<br>_[Manuform](https://geekhack.org/index.php?topic=46015.0) with a rotary dial_
 
 ### Unprofessional
 
