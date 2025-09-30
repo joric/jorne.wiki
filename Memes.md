@@ -83,11 +83,6 @@
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
 <br>_A 1967 prediction of what the workplace would look like in the year 2000. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/))_
 
-### Friends
-
-![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
-<br>_Why don't I have any friends? ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Keyboards and Design](https://tonsky.livejournal.com/321097.html), [Soldering is simple](https://habr.com/ru/articles/455244/))_
-
 ### HHKB
 
 ![hhkb](https://github.com/user-attachments/assets/79bfb90c-fe15-4527-9481-617e0961e987)
@@ -208,3 +203,7 @@
 ![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
 <br>_You can play games on this!_
 
+### Friends
+
+![photo_2020-10-20_15-53-51](https://github.com/joric/jorne/assets/852547/a76a39a1-b1ac-43b2-b54b-ee219de5240a)
+<br>_Why don't I have any friends? ([nRFMicro soldering](https://github.com/joric/nrfmicro/wiki/Soldering#irons), [Keyboards and Design](https://tonsky.livejournal.com/321097.html), [Soldering is simple](https://habr.com/ru/articles/455244/))_
