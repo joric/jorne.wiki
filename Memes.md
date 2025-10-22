@@ -153,6 +153,15 @@
 ![RDvKg](https://github.com/user-attachments/assets/c54c4c7c-cf0e-4fae-8757-82c65bcb960c)
 <br>_I hate pull-out couches ([Reddit](https://www.reddit.com/r/pics/comments/f8h50/i_hate_pullout_couches/))_
 
+### Literally Me
+
+![UWFhY3x](https://github.com/user-attachments/assets/9dd7fd2c-cbc0-40c8-9462-266e54848644)
+
+### Also Me
+
+![rGBtsaF](https://github.com/user-attachments/assets/1880b821-0ba1-4547-be4c-67ceb18096aa)
+
+
 ### Yessenpad
 
 ![ingenar](https://github.com/user-attachments/assets/5b982830-2b78-4486-9360-b9df6edbf1f6)
