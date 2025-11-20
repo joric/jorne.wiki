@@ -98,7 +98,7 @@
 ![g8cqayvhopva1](https://github.com/user-attachments/assets/efda8802-65ba-4584-83b4-45f7c6be2e0e)
 <br>_[Anyone tried the ErgoWarp?](https://www.reddit.com/r/ErgoMechKeyboards/comments/12wbog1/anyone_tried_the_ergowarp/) (Reddit)_
 
-### Ugliest
+### Ugliest Keyboard
 
 ![photo_2025-11-20_16-13-38](https://github.com/user-attachments/assets/05ee71d9-8836-4908-8e72-143b7053251e)
 <br>_[Aula Evil Spirit Mad Scorpion Series Wired USB Mechanical Gaming Keyboard (Reddit)](https://www.reddit.com/r/MechanicalKeyboards/comments/44dzpt/asus_enters_another_contender_for_worlds_ugliest/)_
