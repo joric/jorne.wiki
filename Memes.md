@@ -101,7 +101,6 @@
 ### Ugliest
 
 ![photo_2025-11-20_16-13-38](https://github.com/user-attachments/assets/05ee71d9-8836-4908-8e72-143b7053251e)
-
 <br>_[Aula Evil Spirit Mad Scorpion Series Wired USB Mechanical Gaming Keyboard (Reddit)](https://www.reddit.com/r/MechanicalKeyboards/comments/44dzpt/asus_enters_another_contender_for_worlds_ugliest/)_
 
 ### Chav
