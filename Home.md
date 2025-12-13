@@ -1,13 +1,13 @@
 Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://github.com/joric/jorian/wiki) and [QMK](https://github.com/joric/qmk/wiki) wikis (Jorne also officially supports [ZMK](https://zmk.dev/docs/hardware)).
 
-* Read the [[Releases]] article about Jorne versions, BOM and soldering instructions.
+* Read the [[Hardware]] article about Jorne versions, BOM and soldering instructions.
 * Also read: [[Layout]], [[Cases]], [[Legs]], [[Pads]], [[Displays]], [[Tracking]], [[Topre]], [[Free PCBs]], and [[Memes]].
 
 Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [Corne-UL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 PME](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one) ([XIAO](https://github.com/joric/nrfmicro/wiki/alternatives#xiao)), [PNCATEHO](https://github.com/aroum/PNCATEHO), [Lapka](https://github.com/braindefender/lapka), and [Mriya](https://github.com/themaxbang/MRIYA).
 
 ## TL;DR
 
-Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers from [[Releases]]. Upload to [PCB factory](https://github.com/joric/jorne/wiki/Releases#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki (buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840)). Order other [[parts|Releases#bill-of-materials]] on Aliexpress. Get the mail. Snap off pinky keys for the original Corne.
+Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers from [[Hardware]]. Upload to [PCB factory](https://github.com/joric/jorne/wiki/Releases#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki (buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840)). Order other [[parts|Releases#bill-of-materials]] on Aliexpress. Get the mail. Snap off pinky keys for the original Corne.
 
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
