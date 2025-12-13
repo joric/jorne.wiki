@@ -1,1 +1,1 @@
-test
+See [QMK](https://github.com/joric/qmk/wiki) wiki (Jorne also officially supports [ZMK](https://zmk.dev/docs/hardware)).
