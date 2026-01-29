@@ -1,3 +1,5 @@
+These are Jorne-compatible switches. Version 2.1 supports both Cherry MX and Choc, hotswap versions only support MX.
+
 Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instructions | Need | Store
 --|--|:-:|:-:
 ![](https://ae01.alicdn.com/kf/H32b193a9eb6c409ab0be47bd271cf264L/Outemu-SMD-RGB-3-pin-MX-Switch-Brown-Blue-Red-Silent-White-Gray-OTM-For-GK61.jpg)|Cheapest silent 3-pin switches (I only use silent ones) by Outemu (180 CNY ~ $27 for 200 pcs ~ 13 cents a switch on Taobao, $45/200 ~ 22 cents a switch on Aliexpress). Silent grey is tactile, silent white is linear (recommended). |44|[Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/g2eq8f/switch_review_outemu_silent_white) [Taobao](https://item.taobao.com/item.htm?id=613203033621) [Aliexpress](https://www.aliexpress.com/item/4000778436304.html) [Aliexpress (cheaper)](https://www.aliexpress.com/item/4000903885289.html)
