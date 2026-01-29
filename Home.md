@@ -7,7 +7,7 @@ Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.co
 
 ## TL;DR
 
-Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers from [[Hardware]]. Upload to [PCB factory](https://github.com/joric/jorne/wiki/Releases#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki (buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840)). Order other [[parts|Hardware#bill-of-materials]] on Aliexpress. Get the mail. Snap pinky keys off for the original Corne. Jorne 2.1 PCB supports both Cherry MX and Choc switches.
+Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers from [[Hardware]]. Jorne 2.1 PCB supports both Cherry MX and Choc switches. Upload to [PCB factory](https://github.com/joric/jorne/wiki/Releases#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki (buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840)). Order other [[parts|Hardware#bill-of-materials]] on Aliexpress. Get the mail. Snap pinky keys off for the original Corne.
 
 Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an extra key for brackets and international layouts.
 
