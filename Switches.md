@@ -7,8 +7,6 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 ![](https://cdn.shopify.com/s/files/1/2711/4238/products/kailhlowprofile-1_600x.jpg?v=1617001047)|Cheap Kailh LP (Choc, CPG1350) switches. I like red ones (yellows are too heavy, browns are too scratchy considering reduced travel). They costed $0.35 back in 2018, now the price is $0.55-0.75. They need 1.2 mm top plate to snap onto (or no plate).|44|[Aliexpress](https://www.aliexpress.com/item/32838369089.html) [KPRepublic](https://kprepublic.com/search?type=product&q=low+profile+switches) [MKUltra](https://mkultra.click/choc-switches) [Aliexpress (superlight)](https://www.aliexpress.com/item/4000907409650.html)
 ![Kailh](https://ae01.alicdn.com/kf/HTB1a_ycXzfguuRjSspaq6yXVXXa6/Kailh-hot-swapping-pcb-sockets-for-mx-cherry-gateron-outemu-kailh-switches-for-xd75-series-smd.jpg)|Kailh hotswap sockets for the hotswap version. Optional, Cherry (hotswap) versions only. Jorne doesn't support Choc sockets, only MX ones. Cost $0.10 a pcs.|44|[Aliexpress (black)](https://www.aliexpress.com/item/32903471019.html) [Aliexpress (white)](https://www.aliexpress.com/item/1005003166749340.html)|Optional
 
-Note you cannot hotswap Chocs (Kailh LP) switches on Jorne, there's no PCB for Choc sockets, so soldering only.
-
 If you want Space Invaders switches, someone discovered 2408 new old stock NMB keyboards in Germany, bought out the lot for 2408 eur. All keyboards except ~2% use Hi-Tek 725 Space Invaders (2 and 3 generation). Shipping space invaders keeb to europe starts from 30 EUR + 20 EUR for the keeb ~ 50 EUR total ([GH](https://deskthority.net/viewtopic.php?f=2&t=25763)), join discord here: https://discord.gg/9FTQhfV7uq
 
 Also see [[Keycaps]].
