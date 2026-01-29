@@ -1,4 +1,4 @@
-These are Jorne-compatible switches. Version 2.1 supports both Cherry MX and Choc, hotswap versions only support MX.
+Jorne version 2.1 supports both Cherry MX and Choc (and, possibly, Alps), hotswap versions only support MX.
 
 Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instructions | Need | Store
 --|--|:-:|:-:
