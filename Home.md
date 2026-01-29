@@ -1,4 +1,4 @@
-Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://github.com/joric/jorian/wiki) and [QMK](https://github.com/joric/qmk/wiki) wikis (Jorne also supports [ZMK](https://zmk.dev/docs/hardware), recommended).
+Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://github.com/joric/jorian/wiki) and [QMK](https://github.com/joric/qmk/wiki) wikis (Jorne also supports [ZMK](https://zmk.dev/docs/hardware) officially).
 
 * Read the [[Hardware]] article about Jorne PCBs, BOM and soldering instructions (you can snap pinky keys off for Corne).
 * Also read: [[Firmware]], [[Cases]], [[Legs]], [[Pads]], [[Displays]], [[Topre]], [[Free PCBs]], [[Tracking]] (trackpoints, trackpads, etc.), and [[Memes]].
