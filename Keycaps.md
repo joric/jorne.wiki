@@ -1,10 +1,12 @@
+## Keycap Profiles
+
 TL;DR: the best profile is still OEM (or Cherry, if you want a profile that is little bit lower).
 Though countored profiles for small keyboards (it's just 3 rows) don't matter that much.
 You could easly get away with DSA or XDA, if you really like them.
 
-### Custom Legends
+## Custom Legends
 
-#### WASD
+### WASD
 
 Custom Cherry MX keycaps can be ordered on WASD website:
 
@@ -14,7 +16,7 @@ Custom Cherry MX keycaps can be ordered on WASD website:
 ![atreus-keys](https://github.com/joric/jorne/assets/852547/5ea5ae71-c039-4138-b1b3-11e79917f762)
 ![atreus-revisited](https://github.com/joric/jorne/assets/852547/5218eaa9-e18b-47f0-ad79-ddc5a906c551)
 
-#### FKCaps
+### FKCaps
 
 Rolio46 keyboard uses custom MBK keycaps (choc profile) with backlighting:
 
@@ -25,7 +27,7 @@ Rolio46 keyboard uses custom MBK keycaps (choc profile) with backlighting:
 
 ![photo_2024-04-04_00-47-22](https://github.com/joric/jorne/assets/852547/aee6b879-7bff-4f9a-97ca-e4753f6eb6c9)
 
-#### DIY legends
+### DIY legends
 
 You can do your own dye-sublimation using dye-sublimation toner and curling flat iron (video):
 
