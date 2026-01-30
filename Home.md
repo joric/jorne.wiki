@@ -20,6 +20,13 @@ Jorne is essentially [Corne keyboard](https://github.com/foostan/crkbd) with an 
 The keyboard layout is derived from [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (just visually, there was no actual copying involved).
 Please buy Jian from its author, [/u/KgOfHedgehogs](http://reddit.com/u/KgOfHedgehogs), he's running a high quality commercial batch.
 
+Kudos to foostan for Corne, see his work here:
+
+* https://github.com/foostan/crkbd (github)
+* https://fstn.hateblo.jp/ (blog)
+* https://speakerdeck.com/foostan/crafting-the-endgame-keyboard (presentation)
+* https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Book in Japanese)
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
