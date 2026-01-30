@@ -22,8 +22,9 @@ Please buy Jian from its author, [/u/KgOfHedgehogs](http://reddit.com/u/KgOfHedg
 
 Kudos to foostan for Corne, see his work here:
 
-* https://github.com/foostan/crkbd (github)
 * https://fstn.hateblo.jp/ (blog)
+* https://github.com/foostan/crkbd (github)
+* https://github.com/foostan/keyboard-design-book
 * https://speakerdeck.com/foostan/crafting-the-endgame-keyboard (Presentation in English)
 * https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Book in Japanese)
 
