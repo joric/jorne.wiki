@@ -24,7 +24,7 @@ Kudos to foostan for Corne, see his work here:
 
 * https://github.com/foostan/crkbd (github)
 * https://fstn.hateblo.jp/ (blog)
-* https://speakerdeck.com/foostan/crafting-the-endgame-keyboard (presentation)
+* https://speakerdeck.com/foostan/crafting-the-endgame-keyboard (Presentation in English)
 * https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Book in Japanese)
 
 ## References
