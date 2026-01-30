@@ -7,7 +7,7 @@ Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.co
 
 ## TL;DR
 
-Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?SearchText=corne+keyboard) first (search for Corne Keyboard). As of mid-2024 there are plenty (even wireless). Or, download PCB gerbers from the [[Hardware]] article, upload to [PCB factory](https://github.com/joric/jorne/wiki/Releases#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something to get them made. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki, buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) controllers. Order other [[parts|Hardware#bill-of-materials]] on Aliexpress. Get the mail. 
+Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?SearchText=corne+keyboard) first (search for Corne Keyboard), there are plenty. Or, download PCB gerbers from the [[Hardware]] article, upload to [PCB factory](https://github.com/joric/jorne/wiki/Releases#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something to get them made. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki, buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) controllers. Order other [[parts|Hardware#bill-of-materials]] on Aliexpress. Read this wiki for 2 weeks. Get the mail. 
 
 ## Disclaimer
 
