@@ -25,7 +25,7 @@ Kudos to foostan for Corne, check out these links:
 * https://fstn.hateblo.jp/entry/2018/12/20/070000 (The story of Corne Keyboard, Japanese)
 * https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Book, Japanese)
 
-The keyboard layout is derived from [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (just visually, there was no actual copying involved). You could've bought Jian from its author, [/u/KgOfHedgehogs](http://reddit.com/u/KgOfHedgehogs), he ran a high quality commercial batch.
+The keyboard layout is derived from [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (just visually, there was no actual copying involved). You could've bought [Jian](https://github.com/KGOH/Jian-Info) from its author, [/u/KgOfHedgehogs](http://reddit.com/u/KgOfHedgehogs), he ran a high quality commercial batch.
 
 ## References
 
