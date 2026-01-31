@@ -17,6 +17,8 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 [![jorne_keyboard_2019-11-21_9skmn](https://user-images.githubusercontent.com/852547/178308360-b524a0ab-d786-4eb5-a4a7-77a7b2f412fe.jpg)](http://xahlee.info/kbd/corne_jorne_keyboard.html)
 
+The keyboard layout is derived from [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (just visually, there was no actual copying involved). You could've bought [Jian](https://github.com/KGOH/Jian-Info) from its author, [/u/KgOfHedgehogs](http://reddit.com/u/KgOfHedgehogs), he ran a high quality commercial batch.
+
 You can snap pinky keys off Jorne to get the 100% original Corne (same schematic and size).
 
 * Corne (Helidox) is a remix of [Minidox](https://github.com/That-Canadian/MiniDox_PCB) (by [u/That-Canadian](https://www.reddit.com/r/MechanicalKeyboards/comments/6e7yya/gb_minidox_pcb_group_buy_now_open/)) and [Helix](https://github.com/MakotoKurauchi/helix) by ([u/pluis9](https://www.reddit.com/r/MechanicalKeyboards/comments/6jzolm/photos_i_made_the_original_split_keyboard_40/)).
@@ -26,8 +28,6 @@ Kudos to foostan for Corne, check out these links:
 
 * https://fstn.hateblo.jp/entry/2018/12/20/070000 (The story of Corne Keyboard, Japanese, 50 Corne sold in 30 minutes)
 * https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Book, Japanese)
-
-The keyboard layout is derived from [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (just visually, there was no actual copying involved). You could've bought [Jian](https://github.com/KGOH/Jian-Info) from its author, [/u/KgOfHedgehogs](http://reddit.com/u/KgOfHedgehogs), he ran a high quality commercial batch.
 
 ## References
 
