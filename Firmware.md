@@ -3,7 +3,7 @@ Jorne is officially suppored by ZMK, see https://zmk.dev/docs/hardware. I recomm
 * ZMK firmware wiki: https://github.com/joric/nrfmicro/wiki/Firmware
 * QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
-This is the latest ZMK config for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
+This is the official config for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
 
 * https://github.com/joric/jorne-zmk-config
 
