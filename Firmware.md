@@ -7,10 +7,6 @@ This is the official config for Jorne (clone the repo to rebuild and download ar
 
 * https://github.com/joric/jorne-zmk-config
 
-Keymap editor (fork the repository above and use it on your fork):
-
-* https://nickcoutsos.github.io/keymap-editor
-
 **Upd.** Jorne firmware is a part of ZMK now, newest firmware is here: https://zmk.dev/docs/hardware
 
 ## Layouts
