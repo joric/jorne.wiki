@@ -108,8 +108,6 @@ It's been confirmed a few times that it works with JLCPCB. You'd still have to b
 
 Download Jorne firmware for nRFMicro 1.3 [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the USB drive.
 
-**Upd.** Jorne firmware is a part of ZMK now, newest firmware is here: https://zmk.dev/docs/hardware
-
 #### Jorne Config
 
 This is the latest ZMK for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
