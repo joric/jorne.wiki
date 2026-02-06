@@ -103,3 +103,52 @@ It's been confirmed a few times that it works with JLCPCB. You'd still have to b
 **Upd**. It doesn't work anymore. They want slots to be 6 mm max, it's 13 mm. They don't even want to charge extra.
 
 ![](https://i.imgur.com/k9D6qiE.jpg)
+
+## Jorne Firmware
+
+Download Jorne firmware for nRFMicro 1.3 [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the USB drive.
+
+**Upd.** Jorne firmware is a part of ZMK now, newest firmware is here: https://zmk.dev/docs/hardware
+
+#### Jorne Config
+
+This is the latest ZMK for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
+
+* https://github.com/joric/jorne-zmk-config
+
+Keymap editor (fork the repository above and use it on your fork):
+
+* https://nickcoutsos.github.io/keymap-editor
+
+#### Jorne branch
+
+This is really outdated and includes patches that are already in the mainstream ZMK but you can peek RGB configuration here.
+
+Direct links to the latest release with RGB sync (this is for nRFMicro 1.3+, double press reset and upload .uf2 to disk as usual):
+
+* [jorne_left_nrfmicro_13_rgb.uf2](https://github.com/joric/zmk/releases/latest/download/jorne_left_nrfmicro_13_rgb.uf2) (left half, central)
+* [jorne_right_nrfmicro_13_rgb.uf2](https://github.com/joric/zmk/releases/latest/download/jorne_right_nrfmicro_13_rgb.uf2) (right half, peripheral, won't work without central)
+
+You may also need erasing the flash to reset bonds if nothing else helps:
+
+* [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2)
+
+Direct link to the releases section:
+
+* https://github.com/joric/zmk/releases (sorry I'm not maintaining it too actively)
+
+This firmware supports OLED screens, per-key RGB leds and VCC power saving.
+
+* https://github.com/joric/zmk/tree/jorne (my base repository)
+
+#### Jorne Patches
+
+I had to merge a few patches into my base repository, some are already merged to upstream (follow zmk github)
+
+* https://github.com/zmkfirmware/zmk/pull/675 adds delayed init after wakeup, fixes OLED and other issues (closed) 
+* https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (closed)
+* https://github.com/zmkfirmware/zmk/pull/547 RGB is sometimes out of sync, this patch fixes that (merged locally)
+* https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
+* https://github.com/zmkfirmware/zmk/pull/669 sets RGB min, max and start brightness
+
+
