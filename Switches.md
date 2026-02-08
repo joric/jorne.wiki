@@ -1,5 +1,7 @@
 Jorne version 2.1 supports both Cherry MX and Choc (and, possibly, ALPS), hotswap versions only support MX.
 
+There are 3-pin and 5-pin switches. Only 2 pins are soldered, the rest are the plastic side pins and the center shaft.
+
 Also see [[Keycaps]].
 
 Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instructions | Need | Store
