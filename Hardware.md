@@ -157,7 +157,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 ### TRRS
 
-* Q: Do I need a TRRS (4-pin) cable?
+* Q: Do I need to search for a 4-pin (TRRS) cable?
 * A: FUCK NO. Unless firmware forces i2c communication (which is NEVER), we only need 3 pins - DATA, GND and VCC.
 
 Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits use duplex serial, so 3-pin cable is enough. The pinout is counterintuitive, so here is a picture (we need pins 2, 3 and 4 - DATA, GND and VCC):
