@@ -170,7 +170,7 @@ TRS connectors short together DATA and I2C, but it doesn't affect data transfer 
 
 Note that TRS/TRRS don't support hotplug, there's no safe way to reorder the pins so just power off the keyboard beforehand.
 
-USB-C cables is generally a better choice for hotplug (and they are more common now), e.g. see [Dabao](https://github.com/justinmklam/dabao).
+USB-C cables are generally a better choice for hot-plugging (and they are more common now), e.g. see [Dabao](https://github.com/justinmklam/dabao).
 
 ### RGB LEDs
 
