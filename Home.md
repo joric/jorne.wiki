@@ -26,7 +26,7 @@ You can snap pinky keys off Jorne to get the 100% original Corne (same schematic
 
 Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links:
 
-* https://fstn.hateblo.jp/entry/2018/12/20/070000 The story of Corne Keyboard, 50 sets sold in 30 minutes (Japanese)
+* https://fstn.hateblo.jp/entry/2018/12/20/070000 The story of Corne Keyboard (50 sets sold in 30 minutes, Japanese)
 * https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Japanese)
 
 ## FAQ
