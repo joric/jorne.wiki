@@ -32,7 +32,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 ## FAQ
 
 * Q: **Is Jorne essentially a 100% original Corne, if you snap the pinky keys off?**
-* A: Yes
+* A: Yes.
 * Q: **There are a lot of versions, what version should I use?**
 * A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I hate 3.0+ (asymmetric) versions, they cost about 2x.
 * Q: **Why there's no capacitors in the keyboard RGB circuit? All RGB strips have capacitors.**
