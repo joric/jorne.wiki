@@ -222,6 +222,11 @@
 ![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
 <br>_I made it with my bum_
 
+### SLA
+
+![photo_2024-06-12_16-48-13](https://github.com/user-attachments/assets/fffcd46e-eed9-492d-be22-d700c7530d61)
+<br>Horrible SLA (https://t.me/klavaorgwork/715504?single)
+
 ### Split
 
 ![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
