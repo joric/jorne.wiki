@@ -42,7 +42,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard?**
 * A: No, you need 1.5 mm to snap on and thin acrylic is more fragile than a newborn baby with osteoporosis.
 * Q: **Does it look good with an FDM case?**
-* A: No.
+* A: No. FDM is for doghouses and lawn chairs, not for the consumer electronics.
 
 ## References
 
