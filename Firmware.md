@@ -22,9 +22,10 @@ RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). T
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>~</kbd> Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> Reset Bluetooth bonds
 
-See full keymap here:
+See full keymaps here:
 
 * https://github.com/zmkfirmware/zmk/blob/main/app/boards/shields/jorne/jorne.keymap
+* https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
 ### Jian
 
