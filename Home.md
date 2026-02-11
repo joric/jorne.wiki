@@ -31,7 +31,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 
 ## FAQ
 
-* Q: **Is Jorne in fact a 100% original Corne (same schematics/firmware), if you snap the pinky keys off?**
+* Q: **Is Jorne in fact a 100% original Corne (same schematic/firmware), if you snap the pinky keys off?**
 * A: Yes.
 * Q: **There are a lot of versions, what version should I use?**
 * A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I hate 3.0+ (asymmetric) versions, they cost about 2x.
