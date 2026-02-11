@@ -31,7 +31,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 
 ## FAQ
 
-* Q: **Is Jorne essentially a Corne, if you snap the pinky keys off?**
+* Q: **Does Jorne essentially become Corne, after you snap the pinky keys off?**
 * A: Yes. That would be 100% original Corne (same schematic/firmware).
 * Q: **There are a lot of versions, what version should I use?**
 * A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I dislike 3.0+ (asymmetric) split PCBs, they cost about 2x.
