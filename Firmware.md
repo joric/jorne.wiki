@@ -24,7 +24,7 @@ RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). T
 
 See full keymap here:
 
-* https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
+* https://github.com/zmkfirmware/zmk/blob/main/app/boards/shields/jorne/jorne.keymap
 
 ### Jian
 
