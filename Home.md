@@ -34,7 +34,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **Is Jorne in fact a 100% original Corne (same schematic/firmware), if you snap the pinky keys off?**
 * A: Yes.
 * Q: **There are a lot of versions, what version should I use?**
-* A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I hate 3.0+ (asymmetric) PCBs, they cost about 2x.
+* A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I hate 3.0+ (asymmetric) split PCBs, they cost about 2x.
 * Q: **Why there's no capacitors in the keyboard RGB circuit? All RGB strips have capacitors.**
 * A: A keyboard power rail is a fat grid, not a strip, so there was no need in handling inrush current since Helix (2020).
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard?**
