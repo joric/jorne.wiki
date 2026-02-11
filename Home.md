@@ -40,7 +40,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **I love those acrylic cases, should I order an acrylic plate for the hotswap version?**
 * A: No, you need 1.5 mm to snap on and thin acrylic is more fragile than a newborn child with osteoporosis.
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard?**
-* A: No. All splits use duplex serial now so 3-pin (TRS) cable is enough, unless firmware forces i2c (which is NEVER). 
+* A: No. All splits use duplex serial now so 3-pin (TRS) cable is enough, unless firmware uses i2c (which is NEVER). 
 
 ## References
 
