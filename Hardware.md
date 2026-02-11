@@ -157,8 +157,7 @@ Remember, desoldering is much harder than soldering, so think twice before you s
 
 ### TRRS
 
-* Q: Do I need a 4-pin (TRRS) cable?
-* A: FUCK NO. You need a 3-pin (TRS) cable, unless firmware forces i2c communication (which is NEVER). Since [Helix](https://github.com/qmk/qmk_firmware/tree/master/keyboards/helix) (2020) all splits use duplex serial, so 3-pin cable is enough.
+You only need a 3-pin audio cable (TRS), all latest firmware uses duplex serial, so 3-pin cable is enough.
 
 The PCB pinout is counterintuitive, so here is a picture (we need pins 2, 3 and 4 - DATA, GND and VCC):
 
