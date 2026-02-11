@@ -29,6 +29,15 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * https://fstn.hateblo.jp/entry/2018/12/20/070000 The story of Corne Keyboard, 50 sets sold in 30 minutes (Japanese)
 * https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Japanese)
 
+## FAQ
+
+* Q: **Is it a 100% original Corne, if you snap the pinky keys off?
+* A: Yes
+* Q: There are a lot of versions, what version should I use?
+* A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. 3.0+ (asymmetric) versions cost about 2x.
+* Q: Why there's no capacitors in the keyboard RGB circuit? All RGB strips have capacitors.
+* A: A keyboard VCC rail is a grid, not a strip, so there's no need in handling inrush current.
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
