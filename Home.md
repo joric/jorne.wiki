@@ -34,7 +34,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **Is it a 100% original Corne, if you snap the pinky keys off?**
 * A: Yes
 * Q: **There are a lot of versions, what version should I use?**
-* A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. 3.0+ (asymmetric) versions cost about 2x.
+* A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I hate 3.0+ (asymmetric) versions, they cost about 2x.
 * Q: **Why there's no capacitors in the keyboard RGB circuit? All RGB strips have capacitors.**
 * A: A keyboard VCC rail is a grid, not a strip, so there's no need in handling inrush current of a strip.
 * Q: **I love those acrylic cases, should I order an acrylic top for the hotswap version?**
