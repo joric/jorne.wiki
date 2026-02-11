@@ -38,7 +38,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **Why there's no capacitors in the keyboard RGB circuit? All RGB strips have capacitors.**
 * A: A keyboard power rail is a fat grid, not a strip, so there was no need in handling inrush current since Helix (2020).
 * Q: **I love those acrylic cases, should I order an acrylic top for the hotswap version?**
-* A: No, you need 1.5 mm to snap onto and thin acrylic is more fragile than a newborn child with osteoporosis.
+* A: No, you need 1.5 mm to snap on and thin acrylic is more fragile than a newborn child with osteoporosis. Use FR4.
 
 ## References
 
