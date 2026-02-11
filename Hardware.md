@@ -2,7 +2,7 @@ There are 3 versions of Jorne (all versions are 44 keys, RGB, MX spacing):
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) - reversible PCB, soldering only (no hotswap), Cherry MX or Choc, north-facing. Cheapest.
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) - reversible PCB, hotswap only (needs Cherry MX sockets, no Choc support), north-facing.
-* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - 2 non-reversible PCBs (left/right), hotswap only (Cherry MX, no Choc support), south-facing.h
+* [jorne-cherry-3.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-3.0-gerbers.zip) - 2 non-reversible PCBs (left/right), hotswap only (Cherry MX, no Choc support), south-facing.
 
 The main idea behind Jorne is that it turns into Corne (same schematic/dimensions) if you snap the extra keys off.
 
