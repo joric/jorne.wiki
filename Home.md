@@ -37,6 +37,8 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. 3.0+ (asymmetric) versions cost about 2x.
 * Q: **Why there's no capacitors in the keyboard RGB circuit? All RGB strips have capacitors.**
 * A: A keyboard VCC rail is a grid, not a strip, so there's no need in handling inrush current.
+* Q: **I love those acrylic cases, should I order an acrylic top for the hotswap version?**
+* A: No, you need 1.5 mm to snap onto and thin acrylic is more fragile than a newborn child with osteoporosis.
 
 ## References
 
