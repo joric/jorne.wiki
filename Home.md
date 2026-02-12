@@ -35,7 +35,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * A: Yes. A 100% stock Corne (same size/schematic/firmware).
 * Q: **There are a lot of versions, what version should I use?**
 * A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I dislike 3.0+ (asymmetric) split PCBs, they cost about 2x.
-* Q: **Why there's no capacitors in the keyboard RGB circuit? All RGB strips have decoupling capacitors.**
+* Q: **Why aren't there capacitors in the keyboard RGB circuit? All RGB strips have decoupling capacitors.**
 * A: A keyboard power rail is a grid, not a strip, so there is no inrush current. It's been like that since Helix (2020).
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard to connect the halves?**
 * A: No. All splits use duplex serial now so 3-pin (TRS) audio cable is enough, unless firmware uses i2c (which is never).
