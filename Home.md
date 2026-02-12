@@ -28,7 +28,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, read more about it he
 
 ## TL;DR
 
-Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?SearchText=corne+keyboard) first (search for Corne Keyboard), there are plenty. Or, download PCB gerbers from the [[Hardware]] article, upload to [PCB factory](https://github.com/joric/jorne/wiki/Hardware#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something to get them made. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki, buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) controllers. Order other [[parts|Hardware#bill-of-materials]] on Aliexpress. Read this wiki for 2 weeks, get the mail.
+Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?SearchText=corne+keyboard) first (search for Corne Keyboard), there are plenty. Or, download PCB gerbers from the [[Hardware]] article, upload to [PCB factory](https://github.com/joric/jorne/wiki/Hardware#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something to get them made. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki, buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) controllers. Order other [[parts|Hardware#bill-of-materials]] on Aliexpress. Read this wiki for 2 weeks.
 
 ## FAQ
 
