@@ -24,14 +24,14 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 
 ![jorne-tenting](https://github.com/joric/jorne/assets/852547/91871075-f9e7-482e-ad6f-bfb3705063dc)
 
+You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
+
+![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
+
 * [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
 
-
-You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
-
-![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
 
 ### Ponoko
 
