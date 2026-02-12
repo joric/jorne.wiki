@@ -40,7 +40,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard to connect the halves?**
 * A: No. All splits use duplex serial now so 3-pin (TRS) audio cable is enough, unless firmware uses i2c (which is never).
 * Q: **Is it optimized for wireless controllers, such as Supermini?**
-* A: It is optimized for Pro Micro drop-in substitutes. Removing TRRS, adding battery pads and physical switches is stupid.
+* A: It is optimized for Pro Micro drop-in substitutes. Removing TRRS and adding redundant parts is stupid.
 * Q: **I love those acrylic cases, should I order an acrylic plate for the hotswap version?**
 * A: No, you need 1.5 mm to snap switches on and thin acrylic is more fragile than a newborn baby with osteoporosis.
 * Q: **I am a 3D printing enthusiast. Does Jorne look good in an FDM case?**
