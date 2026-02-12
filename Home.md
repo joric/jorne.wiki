@@ -46,6 +46,10 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **I am a 3D printing enthusiast. Wouldn't Jorne look just great in an FDM case?**
 * A: No. FDM is for doghouses and lawn chairs. Use FR4/CNC/whatever, not FDM.
 
+## Videos
+
+[![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
+
 ## References
 
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
