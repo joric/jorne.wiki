@@ -22,6 +22,14 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-tilted.png)
 
+I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
+
+* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (M5, 2 x 30mm and 2 x 16mm)
+* [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
+* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
+
+3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
+
 ![jorne-tenting](https://github.com/joric/jorne/assets/852547/91871075-f9e7-482e-ad6f-bfb3705063dc)
 
 You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic case 3 mm):
@@ -31,7 +39,6 @@ You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic ca
 * [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
-
 
 ### Ponoko
 
@@ -293,14 +300,6 @@ Also I'd like to endorse a few very nice 3d-printed keyboards that use wireless 
 What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/360019770320-What-are-tenting-and-tilting-):
 
 ![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
-
-I do NOT recommend tiliting/tinting acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
-
-* [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (M5, 2 x 30mm and 2 x 16mm)
-* [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
-* [Chicago screws](https://www.aliexpress.com/item/4000014718800.html) (M5x10mm), used as plugs if you're not using tilting/tenting.
-
-3mm acrylic case, M2 countersink screws and 6mm standoffs, tenting made of M5 screws (2x30mm and 2x16mm).
 
 There are a few solutions aside from tilted/tenting case:
 
