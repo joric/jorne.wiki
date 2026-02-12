@@ -20,9 +20,9 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 
 * [jorne-tilted.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf)
 
-![jorne-tenting](https://github.com/joric/jorne/assets/852547/91871075-f9e7-482e-ad6f-bfb3705063dc)
-
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-tilted.png)
+
+![jorne-tenting](https://github.com/joric/jorne/assets/852547/91871075-f9e7-482e-ad6f-bfb3705063dc)
 
 * [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
 
