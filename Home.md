@@ -40,7 +40,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard to connect the halves?**
 * A: No. All splits use duplex serial now so 3-pin (TRS) audio cable is enough, unless firmware uses i2c (which is never).
 * Q: **Is it optimized for Pro Micro drop-in wireless substitutes, such as nRFMicro?**
-* A: Yes, Jorne is a Pro Micro shield. There's no need for redundant parts and removing TRRS only breaks compatibility.
+* A: Yes, Jorne is a Pro Micro shield. There's no need for redundant parts and removing TRRS breaks compatibility.
 * Q: **I love those acrylic cases, should I order an acrylic plate for the hotswap version?**
 * A: No, you need 1.5 mm to snap switches on and thin acrylic is more fragile than a newborn baby with osteoporosis.
 * Q: **I am a 3D printing enthusiast. Does Jorne look good in an FDM case?**
