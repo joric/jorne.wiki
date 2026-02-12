@@ -1,6 +1,6 @@
 Jorne version 2.1 supports both Cherry MX and Choc (and, possibly, ALPS), hotswap versions only support MX.
 
-There are 3-pin and 5-pin switches. Only 2 pins are real, the rest are the plastic side pins and the plastic center.
+There are 3-pin and 5-pin switches. Only 2 pins are the real ones, the rest are the plastic side pins and the plastic center.
 
 Also see [[Keycaps]].
 
