@@ -43,7 +43,7 @@ Kudos to [foostan](https://github.com/foostan/) for Corne, check out these links
 * A: Yes, Jorne is a Pro Micro shield. Wireless parts belong to the controller, and removing TRRS breaks compatibility.
 * Q: **I love those acrylic cases, should I order an acrylic plate for the hotswap version?**
 * A: No, you need 1.5 mm to snap switches on and thin acrylic is more fragile than a newborn baby with osteoporosis.
-* Q: **I am a 3D printing enthusiast. Would Jorne look just great in an FDM case?**
+* Q: **I am a 3D printing enthusiast. Wouldn't Jorne look just great in an FDM case?**
 * A: No. FDM is for doghouses and lawn chairs. Use FR4/CNC/whatever, not FDM.
 
 ## References
