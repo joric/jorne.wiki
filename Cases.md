@@ -22,7 +22,7 @@ You can use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-servic
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-tilted.png)
 
-I generally do NOT recommend acrylic cases, they are prone to cracking. If you want to try them you'll need more screws:
+I generally do NOT recommend acrylic cases, they are prone to cracking. If you want to try tenting you'll need more screws:
 
 * [M2 and M5 hexagon screws](https://aliexpress.ru/item/32970872802.html) (M5, 2 x 30mm and 2 x 16mm)
 * [M5 hexagonal anti-loose nuts for tilting/tenting](https://aliexpress.ru/item/4000076297379.html)
