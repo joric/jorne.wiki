@@ -35,7 +35,7 @@ Picture | Component&nbsp;name,&nbsp;description&nbsp;and&nbsp;buying&nbsp;instru
 ![WS2812B](https://ae04.alicdn.com/kf/H64c779e3bc7042578683efabefbe92f89/Individually-Addressable-SK6812-Mini-3535-5050-SMD-RGB-LED-Chip-Digital-Pixels-White-Black-as-WS2812B.jpg)|Jorne V3 only. Large 5x5mm WS2812B 5050 LEDs (planar SK6812MINI-E like pinout). Ambient only (need 12).|12|[Aliexpress ($3.45/50)](https://www.aliexpress.com/item/32623583544.html)
 ![Kailh](https://ae01.alicdn.com/kf/HTB1a_ycXzfguuRjSspaq6yXVXXa6/Kailh-hot-swapping-pcb-sockets-for-mx-cherry-gateron-outemu-kailh-switches-for-xd75-series-smd.jpg)|Kailh Cherry MX-compatible hotswap sockets for the hotswap versions. Optional, Cherry (hotswap) versions only. Jorne doesn't support Choc sockets, only MX ones. Cost $0.10 a pcs.|44|[Aliexpress (black)](https://www.aliexpress.com/item/32903471019.html) [Aliexpress (white)](https://www.aliexpress.com/item/1005003166749340.html)|Optional
 
-Also see [[Switches]], [[Keycaps]].
+Also see [[Switches]], [[Keycaps]], [[Cases]].
 
 ## PCB Manufacturers
 
