@@ -33,7 +33,7 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 ## FAQ
 
 * Q: **If I snap the pinky columns off a Jorne, does it become a Corne?**
-* A: Yes. A 100% stock Corne (same size/schematic/firmware).
+* A: Yes. A 100% stock Corne (same dimensions/schematic/firmware).
 * Q: **There are a lot of versions, what version should I use?**
 * A: I recommend Cherry 2.1 (no hotswap), it's the cheapest. I dislike 3.0+ (asymmetric) split PCBs, they cost about 2x.
 * Q: **Why aren't there capacitors in the keyboard RGB circuit? All RGB strips have decoupling capacitors.**
