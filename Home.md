@@ -36,7 +36,7 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 * A: Absolutely, Jorne is a Pro Micro split, hence TRRS. Wireless parts belong to the controller, not to the keyboard.
 * Q: **I love those acrylic cases, should I order an acrylic plate for the hotswap version?**
 * A: No, switches need 1.5 mm to snap onto and 1.5 mm acrylic is brittler than a newborn baby with osteoporosis.
-* Q: **I am a 3D printing enthusiast. Can I print a FDM case for Jorne?**
+* Q: **I am a 3D printing enthusiast. May I print a FDM case for Jorne?**
 * A: No. FDM is for doghouses and lawn chairs. Use FR4/CNC/whatever, not FDM.
 
 ## Videos
