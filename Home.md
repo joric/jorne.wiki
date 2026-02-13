@@ -45,9 +45,9 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 
 ## References
 
+* https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
 * https://fstn.hateblo.jp/entry/2018/12/20/070000 The story of Corne Keyboard (50 sets sold in 30 minutes, Japanese)
 * https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Japanese)
-* https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
 * http://xahlee.info/kbd/corne_jorne_keyboard.html Jorne Keyboard (Xah Lee)
 * https://habr.com/ru/companies/selectel/articles/948408/ Как я докатился до ортосплита (Russian)
 * https://habr.com/ru/post/526338/ Как жить без стрелок (Russian)
