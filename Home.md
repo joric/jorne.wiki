@@ -18,12 +18,6 @@ The keyboard layout is derived from [Jian layout](http://www.keyboard-layout-edi
 * Corne (Helidox) is a remix of [Minidox](https://github.com/That-Canadian/MiniDox_PCB) (by [u/That-Canadian](https://www.reddit.com/r/MechanicalKeyboards/comments/6e7yya/gb_minidox_pcb_group_buy_now_open/)) and [Helix](https://github.com/MakotoKurauchi/helix) by ([u/pluis9](https://www.reddit.com/r/MechanicalKeyboards/comments/6jzolm/photos_i_made_the_original_split_keyboard_40/)).
 * Jorne is a remix of Corne (by [u/foostan](https://www.reddit.com/u/foostan)) and [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f) (by [u/KgOfHedgehogs](https://reddit.com/u/KgOfHedgehogs)).
 
-Kudos to [foostan](https://github.com/foostan/) for Corne, read more about it here:
-
-* https://fstn.hateblo.jp/entry/2018/12/20/070000 The story of Corne Keyboard (50 sets sold in 30 minutes, Japanese)
-* https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Japanese)
-
-
 ## TL;DR
 
 Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?SearchText=corne+keyboard) first (search for Corne Keyboard), there are plenty. Or, download PCB gerbers from the [[Hardware]] article, upload to [PCB factory](https://github.com/joric/jorne/wiki/Hardware#pcb-manufacturers) (default settings, 1.6mm 2-layer PCB, 5 or 10 pcs), pay something to get them made. Read [nRFMicro](https://github.com/joric/nrfmicro/wiki) wiki, buy [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) controllers. Order other [[parts|Hardware#bill-of-materials]] on Aliexpress. Read this wiki for 2 weeks.
@@ -51,6 +45,8 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 
 ## References
 
+* https://fstn.hateblo.jp/entry/2018/12/20/070000 The story of Corne Keyboard (50 sets sold in 30 minutes, Japanese)
+* https://booth.pm/ja/items/1315935 Introduction to Custom Keyboard Design 2 (Japanese)
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
 * http://xahlee.info/kbd/corne_jorne_keyboard.html Jorne Keyboard (Xah Lee)
 * https://habr.com/ru/post/526338/ Как жить без стрелок (Russian)
