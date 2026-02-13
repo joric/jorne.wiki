@@ -27,7 +27,7 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 * Q: **If I snap the pinky columns off a Jorne, does it become a Corne?**
 * A: Yes. A 100% stock Corne (same dimensions/schematic/firmware).
 * Q: **There are a lot of versions, what version should I use?**
-* A: I recommend classic 2.1 (no hotswap), it's the cheapest. I dislike asymmetric PCBs, they are expensive and lame.
+* A: I recommend Classic 2.1 (no hotswap), it's the cheapest. I dislike asymmetric PCBs, they are expensive and lame.
 * Q: **Why aren't there capacitors in the keyboard RGB circuit? All RGB strips have decoupling capacitors.**
 * A: A keyboard power rail is a grid, not a strip, so there is no inrush current to handle. Proven since Helix (2020).
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard to connect the halves?**
