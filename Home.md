@@ -45,7 +45,7 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 * Q: **I love those acrylic cases, should I order an acrylic plate for the hotswap version?**
 * A: No, you need 1.5 mm to snap onto and thin acrylic is brittler than a newborn baby with osteoporosis.
 * Q: **I am a 3D printing enthusiast. Can I print a FDM case for Jorne?**
-* A: No. FDM is for doghouses and lawn chairs. Try FR4/CNC/whatever, not FDM.
+* A: No. FDM is for doghouses and lawn chairs. Use FR4/CNC/whatever, not FDM.
 
 ## Videos
 
