@@ -29,7 +29,7 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 * Q: **There are a lot of PCB versions, which ones should I use?**
 * A: I recommend Classic 2.1 (no hotswap) PCBs, they are the cheapest. Asymmetric (3.0) PCBs are expensive and lame.
 * Q: **Why aren't there capacitors in the keyboard RGB circuit? All RGB strips have decoupling capacitors.**
-* A: A keyboard power rail is a grid, not a strip, so there's no inductance to suppress. Proven since Helix (2020).
+* A: A keyboard power rail is a low-ESR grid, not a strip, so there's no inductance to suppress. Proven since Helix (2020).
 * Q: **Do I need a 4-pin (TRRS) cable for the wired keyboard to connect the halves?**
 * A: No. Splits use 1-wire serial now, so 3-pin (TRS) audio cable is enough, unless firmware uses i2c (which is never).
 * Q: **Is Jorne optimized for Pro Micro drop-in wireless substitutes, such as nRFMicro?**
