@@ -303,7 +303,7 @@ What is tilting/tenting (from https://docs.splitkb.com/hc/en-us/articles/3600197
 
 ![tilting-tenting](https://user-images.githubusercontent.com/852547/166423378-fba3ec24-da62-4984-a49f-9fae5c9d4382.png)
 
-There are a few solutions aside from tilted/tenting case:
+There are a few solutions besides the stock tilted/tenting Jorne case with screws.
 
 ### Ergodox-EZ Legs
 
