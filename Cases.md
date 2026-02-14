@@ -36,6 +36,8 @@ You may use Chicago screws to lay the case flat (screws are M5x10 mm, acrylic ca
 
 ![Chicago](https://user-images.githubusercontent.com/852547/163886670-f06d07c8-b502-4599-8871-847d2157ee86.jpg)
 
+You can also use a plain case without tenting:
+
 * [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf)
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
