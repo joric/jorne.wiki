@@ -43,8 +43,6 @@ Consider a prebuilt Corne from [Aliexpress](https://aliexpress.com/wholesale?Sea
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
-[![](http://img.youtube.com/vi/IVRFgFwTAo8/hqdefault.jpg)](https://youtu.be/IVRFgFwTAo8)
-
 ## References
 
 * https://imgur.com/a/T2GXaLw Jorne Imgur album (lots of pictures!)
