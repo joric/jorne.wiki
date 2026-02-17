@@ -42,6 +42,8 @@ You can also use a plain case without tenting:
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-simple.png)
 
+![jorne-plain](https://github.com/user-attachments/assets/990c3ad8-f159-4e39-8e71-d9e08cfa0e4d)
+
 ### Ponoko
 
 * https://make.ponoko.com
