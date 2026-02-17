@@ -29,18 +29,6 @@ Front | Back
 
 E-ink and LCD screens consume virtually nothing, less than 0.1mA on refresh.
 
-### E-ink
-
-Corne-ish Zen uses E-ink (Sharp GDEW0102T4). Nice!view uses LCD (Sharp LS011B7DH03), see [discord](https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110) (_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_).
-
-* https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
-* https://github.com/Nicell/epaper-102 Nicell open sourced 1.02" display module PCB to use with ZMK ([discord](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831))
-* https://www.waveshare.com/wiki/1.02inch_e-paper_Module 1.02" displays used by Corne-ish Zen
-* https://www.aliexpress.com/item/4000504958641.html Cheapest 1.02" e-ink display on Aliexpress (GDEW0102T4)
-
-![image](https://github.com/user-attachments/assets/154e808e-aae8-40ef-83b8-e69410e483fc)
-
-
 ### LCD
 
 * https://nicekeyboards.com/docs/nice-view/pinout-schematic (note Niceview PCB is 1 mm tall)
@@ -67,6 +55,17 @@ Nice!view | Karnadii
 * https://sl.aliexpress.ru/p?key=vAmdGEA
 * https://sl.aliexpress.ru/p?key=tTmdG3p
 * https://sl.aliexpress.ru/p?key=qTmdGZt
+
+### E-ink
+
+Corne-ish Zen uses E-ink (Sharp GDEW0102T4). Nice!view uses LCD (Sharp LS011B7DH03), see [discord](https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110) (_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_).
+
+* https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
+* https://github.com/Nicell/epaper-102 Nicell open sourced 1.02" display module PCB to use with ZMK ([discord](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831))
+* https://www.waveshare.com/wiki/1.02inch_e-paper_Module 1.02" displays used by Corne-ish Zen
+* https://www.aliexpress.com/item/4000504958641.html Cheapest 1.02" e-ink display on Aliexpress (GDEW0102T4)
+
+![image](https://github.com/user-attachments/assets/154e808e-aae8-40ef-83b8-e69410e483fc)
 
 ### Halcyon
 
