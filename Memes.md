@@ -163,10 +163,10 @@
 ![RDvKg](https://github.com/user-attachments/assets/c54c4c7c-cf0e-4fae-8757-82c65bcb960c)
 <br>_I hate pull-out couches ([Reddit](https://www.reddit.com/r/pics/comments/f8h50/i_hate_pullout_couches/))_
 
-### Big Fat Guy
+### Gelendzhik
 
 ![fD_zfXQqXO0](https://github.com/user-attachments/assets/14a821ea-8c9a-4c56-9032-5b5ab928b171)
-<br>_https://www.reddit.com/r/bigfatguys/comments/1bn07h2/big_fat_guy/_
+<br>_Just a random big fat guy, https://www.reddit.com/r/bigfatguys/comments/1bn07h2/big_fat_guy/_
 
 ### Literally Me
 
