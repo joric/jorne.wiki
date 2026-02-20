@@ -226,7 +226,7 @@
 
 <img width="589" height="961" alt="average_familiarity_2x" src="https://github.com/user-attachments/assets/96535f1d-a595-49c7-9445-392d7b85abf6" />
 
-<br>_Split keyboards are second nature to us Ergo Mech enthusiasts, so it's easy to forget that the average person probably only knows the ZSA Moonlander. And the Ergo Dox, of course, of course. (https://xkcd.com/2501/) via [Telegram](https://t.me/klavaorgwork/898893)_
+<br>_Split keyboards are second nature to us Ergo Mech enthusiasts, so it's easy to forget that the average person probably only knows the ZSA Moonlander. And the Ergo Dox, of course, of course. (https://xkcd.com/2501/) via [Telegram](https://t.me/klavaorgwork/898893) and [xkcd 2501 generator](https://foone.github.io/xkcd2501-generator/)_
 
 ### 3D printing 
 
