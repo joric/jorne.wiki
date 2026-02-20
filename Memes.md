@@ -231,3 +231,8 @@
 
 ![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
 <br>_The birth of a split_
+
+### Average Familiarity
+
+![photo_2026-02-20_08-11-28](https://github.com/user-attachments/assets/70583611-ec39-4d20-8538-95b97cbaa1ae)
+<br>_Average Familiarity (https://xkcd.com/2501/)_
