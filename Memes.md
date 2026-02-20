@@ -224,7 +224,8 @@
 
 ### Average Familiarity
 
-![photo_2026-02-20_08-11-28](https://github.com/user-attachments/assets/70583611-ec39-4d20-8538-95b97cbaa1ae)
+<img width="589" height="961" alt="average_familiarity_2x" src="https://github.com/user-attachments/assets/afd73db4-9fed-4f81-bbb8-fddcbee84a2f" />
+
 <br>_Split keyboards are second nature to us Ergo Mech enthusiasts, so it's easy to forget that the average person probably only knows the ZSA Moonlander. And the Ergo Dox, of course, of course. (https://xkcd.com/2501/) via [Telegram](https://t.me/klavaorgwork/898893)_
 
 ### 3D printing 
