@@ -75,7 +75,7 @@ To fix that, they suggest attaching a note **"please process my order with the c
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-bottom-plate.png)
 
-Note you also can order 1.5 aluminum using FR4 gerbers (same proccess as FR4 and cost about the same). Recommended!
+JLCPCB also makes 1.5 aluminum using FR4 gerbers (same proccess as FR4 and cost about the same). Recommended!
 
 See https://github.com/joric/jorne/wiki/Free-PCBs#aluminum-pcbs
 
