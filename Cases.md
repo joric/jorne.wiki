@@ -75,6 +75,12 @@ To fix that, they suggest attaching a note **"please process my order with the c
 
 ![](https://github.com/joric/jorne/raw/jorne/images/jorne-bottom-plate.png)
 
+Note you also can order Aluminum substrate, using FR4 gerbers, they cost about the same as FR4.
+
+See https://github.com/joric/jorne/wiki/Free-PCBs#aluminum-pcbs
+
+![](https://user-images.githubusercontent.com/852547/145657874-e5640646-b447-4158-b02c-ebf068a0c33d.jpg)
+
 ## Carbon
 
 ### GDCTECH
