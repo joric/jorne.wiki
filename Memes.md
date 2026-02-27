@@ -71,7 +71,7 @@
 ### Atreus
 
 ![atreus](https://github.com/joric/jorne/assets/852547/2ec1f57e-1dc5-40b2-b205-850244059b48)
-<br>_Atreus vs thumbs_
+<br>_Atreus vs thumbs (from my album, https://imgur.com/a/e09LH)_
 
 ### Corne
 
