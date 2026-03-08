@@ -166,7 +166,7 @@
 ### Gelendzhik
 
 ![fD_zfXQqXO0](https://github.com/user-attachments/assets/14a821ea-8c9a-4c56-9032-5b5ab928b171)
-<br>_Just a random big fat guy, https://www.reddit.com/r/bigfatguys/comments/1bn07h2/big_fat_guy/_
+<br>_A big fat guy, https://www.reddit.com/r/bigfatguys/comments/1bn07h2/big_fat_guy/_
 
 ### Literally Me
 
