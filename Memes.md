@@ -78,7 +78,7 @@
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
 <br>_A 1967 prediction of what the workplace would look like in the year 2000. ([Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/17s01iq/german_ergonomic_workstation_concept_from_1969/)) (The left screen is actually a note holder.)_
 
-### HHKB
+### HHKB Mini
 
 ![hhkb](https://github.com/user-attachments/assets/79bfb90c-fe15-4527-9481-617e0961e987)
 <br>_midjourney, Draw a 40% HHKB (HHKB without number keys)._
