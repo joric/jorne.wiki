@@ -1,6 +1,6 @@
 Jorne is officially suppored by ZMK, see https://zmk.dev/docs/hardware. I recommend [SuperMini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) as a wireless controller.
 
-* ZMK firmware wiki: https://github.com/joric/nrfmicro/wiki/Firmware
+* ZMK firmware wiki: https://github.com/joric/nrfmicro/wiki/Software
 * QMK firmware wiki: https://github.com/joric/qmk/wiki/jorne
 
 There is the official config for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
