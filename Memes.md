@@ -212,6 +212,11 @@
 ![ortho](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277973811-36d4164f-5fb4-46e2-9f50-5a76f9859e88.jpg)
 <br>_Alice keyboard (Orthopedic bullshit), [Geekhack](https://geekhack.org/index.php?topic=95009.msg2587179#msg2587179)_
 
+### Membrane
+
+![photo_2024-04-13_10-22-08](https://github.com/user-attachments/assets/8b9e2e8a-d4f8-45cf-96f1-23e122b5614a)
+<br>_Мембрана не мембрана, купола не купола_
+
 ### Approve
 
 ![photo_2020-03-16_16-53-56](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287170801-4e0d584f-9d25-462c-a189-107c9f636165.jpg)
