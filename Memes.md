@@ -246,4 +246,4 @@
 ## References
 
 * https://imgur.com/a/DBIYo TopoR, Macros and Stock Photos
-* https://github.com/joric/nrfmicro/wiki/Soldering
+* https://github.com/joric/nrfmicro/wiki/Soldering nRFMicro Soldering
