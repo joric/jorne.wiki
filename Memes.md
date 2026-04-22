@@ -21,7 +21,7 @@
 ### Moonlander
 
 ![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
-<br>_Cursed 40% jorne-moonlander from @nevenkitasuno (this one is actually pretty cool, I approve)_
+<br>_Cursed 40% jorne-moonlander from [@nevenkitasuno](https://t.me/c/1147531807/810368) (this one is actually pretty cool, I approve)_
 
 ### Panic Right
 
