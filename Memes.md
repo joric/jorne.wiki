@@ -246,6 +246,4 @@
 ## References
 
 * https://imgur.com/a/DBIYo TopoR, Macros and Stock Photos
-* https://imgur.com/a/S5DiU Tronxy P802MHS
-* https://imgur.com/a/lightcycle-dactyl-s1zO2 Example print
 * https://github.com/joric/nrfmicro/wiki/Soldering nRFMicro Soldering
