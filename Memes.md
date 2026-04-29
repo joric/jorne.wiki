@@ -247,5 +247,5 @@
 
 * https://imgur.com/a/DBIYo TopoR, Macros and Stock Photos
 * https://imgur.com/a/S5DiU Tronxy P802MHS
-* https://imgur.com/a/lightcycle-dactyl-s1zO2 Dactyl
+* https://imgur.com/a/lightcycle-dactyl-s1zO2 Lightcycle Dactyl
 * https://github.com/joric/nrfmicro/wiki/Soldering nRFMicro Soldering
