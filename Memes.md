@@ -238,15 +238,15 @@
 
 <br>_Split keyboards are second nature to us Ergo Mech enthusiasts, so it's easy to forget that the average person probably only knows the ZSA Moonlander. And the Ergo Dox, of course. Of course. (https://xkcd.com/2501/ remix, [Telegram](https://t.me/klavaorgwork/898893) / [xkcd 2501 generator](https://foone.github.io/xkcd2501-generator/))_
 
-### 3D printing 
-
-![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
-<br>_I made it with my bum_
-
 ### Split
 
 ![photo_2024-10-07_03-32-58](https://github.com/user-attachments/assets/c9ef2f11-2cca-4ca4-8ee4-3589abc54b81)
 <br>_The birth of a split_
+
+### 3D printing 
+
+![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
+<br>_I made it with my bum_
 
 ## References
 
