@@ -21,7 +21,7 @@
 ### FDM
 
 ![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
-<br>_FDM is the technology fo the future! (from [imgur](https://imgur.com/a/S5DiU))_
+<br>_FDM keycaps are the best! (from [imgur](https://imgur.com/a/S5DiU))_
 
 ### Moonlander
 
