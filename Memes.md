@@ -18,6 +18,11 @@
 ![photo_2024-06-12_16-48-13](https://github.com/user-attachments/assets/fffcd46e-eed9-492d-be22-d700c7530d61)
 <br>Horrible SLA (https://t.me/klavaorgwork/715504?single)
 
+### FDM
+
+![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
+<br>_FDM is the technology fo the future! (from [imgur](https://imgur.com/a/S5DiU))_
+
 ### Moonlander
 
 ![cursed-moonlander](https://user-images.githubusercontent.com/852547/148458366-fe832893-8c88-426f-89c5-a4c47001a100.JPG)
@@ -237,11 +242,6 @@
 
 ![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
 <br>_I made it with my bum_
-
-### Keycap
-
-![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
-<br>_3D printed keycaps are the best! (from [imgur](https://imgur.com/a/S5DiU))_
 
 ### Split
 
