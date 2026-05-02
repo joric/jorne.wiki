@@ -181,6 +181,11 @@
 ![fD_zfXQqXO0](https://github.com/user-attachments/assets/14a821ea-8c9a-4c56-9032-5b5ab928b171)
 <br>_A big fat guy, https://www.reddit.com/r/bigfatguys/comments/1bn07h2/big_fat_guy/_
 
+### Audiophile
+
+![Audiophile](https://github.com/user-attachments/assets/b62c84a9-3796-43ee-aa98-a87845656db7)
+<br>_From [futurico](https://cdn.jpg.wtf/futurico/fb/73/1469697712-fb7397e48ab00a17af068941707a00af.jpeg)_
+
 ### Yessenpad
 
 ![ingenar](https://github.com/user-attachments/assets/5b982830-2b78-4486-9360-b9df6edbf1f6)
