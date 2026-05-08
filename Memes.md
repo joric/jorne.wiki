@@ -133,6 +133,11 @@
 ![zoomer](https://github.com/user-attachments/assets/4b3a2ba6-3289-4628-be8a-f266de73b4a5)
 <br>_Boomer + zoomer ([Deskthority](https://deskthority.net/viewtopic.php?p=456948#p456948))_
 
+### Selling Keyboards
+
+![](https://github.com/user-attachments/assets/bf28519d-e79b-4306-b962-1074d9a3a285)
+<br>_Selling my keyboards, because I am broke and I need money for food (from [imgur](https://imgur.com/a/KxBSR))_
+
 ### Cygnus
 
 ![j6mrve8ohhrc1](https://github.com/user-attachments/assets/efcdf48d-1813-427e-8009-a3f1b2bef330)
