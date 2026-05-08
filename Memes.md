@@ -136,7 +136,7 @@
 ### Selling Keyboards
 
 ![](https://github.com/user-attachments/assets/bf28519d-e79b-4306-b962-1074d9a3a285)
-<br>_Selling my keyboards, because I am broke and I need money for food (from [imgur](https://imgur.com/a/KxBSR))_
+<br>_I am selling my keyboards, because I am broke and I need money for food (from [imgur](https://imgur.com/a/KxBSR))_
 
 ### Cygnus
 
