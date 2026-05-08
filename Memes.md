@@ -135,8 +135,13 @@
 
 ### Selling Keyboards
 
-![](https://github.com/user-attachments/assets/bf28519d-e79b-4306-b962-1074d9a3a285)
+![selling-keyboards](https://github.com/user-attachments/assets/bf28519d-e79b-4306-b962-1074d9a3a285)
 <br>_I am selling my keyboards, because I am broke and I need money for food (from [imgur](https://imgur.com/a/KxBSR))_
+
+### Most Ergonomic Posture
+
+![most-ergonomic-posture](https://github.com/user-attachments/assets/1d8182e5-42bc-44f1-9ade-12ac38328110)
+<br>_Most ergonomic posture ever_
 
 ### Cygnus
 
