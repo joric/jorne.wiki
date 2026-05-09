@@ -194,7 +194,7 @@
 ### Audiophile
 
 ![Audiophile](https://github.com/user-attachments/assets/b62c84a9-3796-43ee-aa98-a87845656db7)
-<br>_Source: [futurico](https://cdn.jpg.wtf/futurico/fb/73/1469697712-fb7397e48ab00a17af068941707a00af.jpeg)_
+<br>_Original photo: https://cdn.jpg.wtf/futurico/fb/73/1469697712-fb7397e48ab00a17af068941707a00af.jpeg_
 
 ### Yessenpad
 
