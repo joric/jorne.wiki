@@ -1,6 +1,6 @@
 ### Bluetooth
 
-![Bluetooth](68747470733a2f2f692e696d6775722e636f6d2f506177723768392e706e67" src="https://github.com/user-attachments/assets/6175c592-5736-4985-b51d-972d33e8b7b7)
+![Bluetooth](https://github.com/user-attachments/assets/6175c592-5736-4985-b51d-972d33e8b7b7)
 <br>_Get that dirty bullshit out of my face_
 
 ### Size Mismatch
