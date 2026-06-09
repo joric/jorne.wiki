@@ -216,6 +216,11 @@
 ![photo_2020-12-02_19-09-20](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/287171781-662b2c1b-ab37-47d5-84da-14748440411e.jpg)
 <br>_Dumang DK6 vs Klavaorg_
 
+### As Seen By
+
+![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
+<br>_As seen by Klavaorg_
+
 ### Joric
 
 ![photo_2021-11-24_10-42-34](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/250399113-f4f9935f-7454-4f51-8b73-1d7ef86b672b.jpg)
@@ -261,16 +266,6 @@
 
 ![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
 <br>_I made it with my bum_
-
-### Sticks
-
-![](https://github.com/user-attachments/assets/629f53a7-af5c-4293-8072-29df4eae9bc3)
-<br>_keyboards made from popsicle sticks (from [Telegram](https://t.me/klavaorgwork/90128))_
-
-### As Seen By
-
-![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
-<br>_As seen by Klavaorg_
 
 ## References
 
