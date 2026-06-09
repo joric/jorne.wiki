@@ -1,3 +1,8 @@
+### FDM
+
+![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
+<br>_FDM keycaps are the best! (from [imgur](https://imgur.com/a/S5DiU))_
+
 ### Bluetooth
 
 ![Bluetooth](https://github.com/user-attachments/assets/eec94642-f920-48e6-ab8d-7d5b3432977c)
@@ -22,11 +27,6 @@
 
 ![photo_2024-06-12_16-48-13](https://github.com/user-attachments/assets/fffcd46e-eed9-492d-be22-d700c7530d61)
 <br>Horrible SLA (https://t.me/klavaorgwork/715504?single)
-
-### FDM
-
-![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
-<br>_FDM keycaps are the best! (from [imgur](https://imgur.com/a/S5DiU))_
 
 ### Moonlander
 
