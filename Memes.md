@@ -1,13 +1,3 @@
-### Sticks
-
-![](https://github.com/user-attachments/assets/629f53a7-af5c-4293-8072-29df4eae9bc3)
-<br>_keyboards made from popsicle sticks (from [Telegram](https://t.me/klavaorgwork/90128))_
-
-### As Seen By
-
-![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
-<br>_As seen by Klavaorg_
-
 ### FDM
 
 ![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
@@ -271,6 +261,16 @@
 
 ![152059405-c264b8f1-2bb4-42be-a918-2c1d551910d1](https://github.com/user-attachments/assets/076a08d3-36b4-4c16-8955-14d916c0e668)
 <br>_I made it with my bum_
+
+### Sticks
+
+![](https://github.com/user-attachments/assets/629f53a7-af5c-4293-8072-29df4eae9bc3)
+<br>_keyboards made from popsicle sticks (from [Telegram](https://t.me/klavaorgwork/90128))_
+
+### As Seen By
+
+![photo_2023-11-13_22-48-20](https://github.com/joric/jorne/assets/852547/fa85f91a-2a89-448b-9628-7a2ce15cf46c)
+<br>_As seen by Klavaorg_
 
 ## References
 
