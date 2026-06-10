@@ -26,7 +26,7 @@
 ### SLA
 
 ![photo_2024-06-12_16-48-13](https://github.com/user-attachments/assets/fffcd46e-eed9-492d-be22-d700c7530d61)
-<br>Horrible SLA (https://t.me/klavaorgwork/715504?single)
+<br>Horrible SLA (https://t.me/klavaorgwork/715504)
 
 ### Moonlander
 
