@@ -3,6 +3,11 @@
 ![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
 <br>_FDM keycaps are the best! (from [imgur](https://imgur.com/a/S5DiU))_
 
+### Boiling
+
+![](https://github.com/user-attachments/assets/35677d0b-8b2a-4546-8b11-223614d3a390)
+<br>_[TIFU by tipping my keys into boiling water to clean them](https://www.reddit.com/r/MechanicalKeyboards/comments/2mlqhi/tifu_by_tipping_my_keys_into_boiling_water_to/)_
+
 ### Bluetooth
 
 ![Bluetooth](https://github.com/user-attachments/assets/eec94642-f920-48e6-ab8d-7d5b3432977c)
