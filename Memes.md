@@ -201,6 +201,11 @@
 ![fD_zfXQqXO0](https://github.com/user-attachments/assets/14a821ea-8c9a-4c56-9032-5b5ab928b171)
 <br>_A big fat guy, https://www.reddit.com/r/bigfatguys/comments/1bn07h2/big_fat_guy/_
 
+### Holey socks
+![](https://github.com/user-attachments/assets/c4bed2db-e9e6-4c34-a448-5ea382068dd6)
+<br>_from [Couch potato stock image](https://www.dreamstime.com/royalty-free-stock-photography-couch-potato-image563097)_
+
+
 ### Audiophile
 
 ![Audiophile](https://github.com/user-attachments/assets/b62c84a9-3796-43ee-aa98-a87845656db7)
