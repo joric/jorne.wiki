@@ -1,7 +1,7 @@
 Welcome to the Jorne keyboard wiki! Also see my [nRFMicro](http://github.com/joric/nrfmicro/wiki), [Jorian](https://github.com/joric/jorian/wiki) and [QMK](https://github.com/joric/qmk/wiki) wikis (Jorne also officially supports [ZMK](https://zmk.dev/docs/hardware)).
 
 * Read the [[Hardware]] article about Jorne PCBs, BOM and soldering instructions, [[Software]] article about software.
-* Other notable articles: [[Cases]], [[Switches]], [[Keycaps]], [[Displays]], [[Topre]], [[Free PCBs]], [[Tracking]] (trackpoints/trackpads), [[Memes]].
+* Other notable articles: [[Cases]], [[Switches]], [[Keycaps]], [[Displays]], [[Topre]], [[Free PCBs]], [[Tracking]] (trackpoints/trackpads), and [[Memes]].
 * Databases: https://github.com/diimdeep/awesome-split-keyboards, https://yal-tools.github.io/ergo-keyboards
 
 Also see [Dark Matter](https://youtu.be/ZPc1X_WpiRA), [Nijuni](https://github.com/krikun98/nijuni), [Chokofi](https://github.com/krikun98/chocofi), [Khonsu](https://github.com/snark013/khonsu), [Corne-UL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Corne v4 PME](https://github.com/klouderone/cornev4promicroedition), [Ergonaut One](https://github.com/ergonautkb/one) ([XIAO](https://github.com/joric/nrfmicro/wiki/alternatives#xiao)), [PNCATEHO](https://github.com/aroum/PNCATEHO), [Lapka](https://github.com/braindefender/lapka), and [Mriya](https://github.com/themaxbang/MRIYA).
