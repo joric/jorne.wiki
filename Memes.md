@@ -8,6 +8,11 @@
 ![photo_2024-06-12_16-48-13](https://github.com/user-attachments/assets/fffcd46e-eed9-492d-be22-d700c7530d61)
 <br>Horrible SLA (https://t.me/klavaorgwork/715504)
 
+### Useful
+
+![](https://github.com/user-attachments/assets/0debfb9e-c7b0-4e94-8361-b6a219f51733")
+<br>A comprehensive collection of useful 3D prints for 10 years
+
 ### Boiling
 
 ![](https://github.com/user-attachments/assets/35677d0b-8b2a-4546-8b11-223614d3a390)
