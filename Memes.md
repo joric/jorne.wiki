@@ -18,11 +18,6 @@
 ![](https://github.com/user-attachments/assets/35677d0b-8b2a-4546-8b11-223614d3a390)
 <br>_[TIFU by tipping my keys into boiling water to clean them](https://www.reddit.com/r/MechanicalKeyboards/comments/2mlqhi/tifu_by_tipping_my_keys_into_boiling_water_to/)_
 
-### Bluetooth
-
-![Bluetooth](https://github.com/user-attachments/assets/eec94642-f920-48e6-ab8d-7d5b3432977c)
-<br>_Get that dirty bullshit out of my face_
-
 ### Size Mismatch
 
 ![larger-corne](https://i.imgur.com/fxcWiB4.jpg)
@@ -271,6 +266,11 @@
 <img width="589" height="961" alt="average_familiarity_2x" src="https://github.com/user-attachments/assets/96535f1d-a595-49c7-9445-392d7b85abf6" />
 
 <br>_Split keyboards are second nature to us Ergo Mech enthusiasts, so it's easy to forget that the average person probably only knows the ZSA Moonlander. And the Ergo Dox, of course. Of course. (https://xkcd.com/2501/ remix, [Telegram](https://t.me/klavaorgwork/898893) / [xkcd 2501 generator](https://foone.github.io/xkcd2501-generator/))_
+
+### Bluetooth
+
+![Bluetooth](https://github.com/user-attachments/assets/eec94642-f920-48e6-ab8d-7d5b3432977c)
+<br>_Get that dirty bullshit out of my face_
 
 ### Split
 
