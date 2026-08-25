@@ -3,6 +3,11 @@
 ![](https://github.com/user-attachments/assets/10fa9bd1-c235-4e41-8e56-9740bacfd5cf)
 <br>_FDM keycaps are the best! (from [imgur](https://imgur.com/a/S5DiU))_
 
+### SLA
+
+![photo_2024-06-12_16-48-13](https://github.com/user-attachments/assets/fffcd46e-eed9-492d-be22-d700c7530d61)
+<br>Horrible SLA (https://t.me/klavaorgwork/715504)
+
 ### Boiling
 
 ![](https://github.com/user-attachments/assets/35677d0b-8b2a-4546-8b11-223614d3a390)
@@ -27,11 +32,6 @@
 
 ![no-cutouts](https://user-images.githubusercontent.com/852547/181705172-11c45d1f-cb28-46e9-93f0-d51413d7e851.jpg)
 <br>_Look, ma, no cutouts! (By ALLPCB, see https://github.com/joric/jorne/wiki/Free-PCBs)_
-
-### SLA
-
-![photo_2024-06-12_16-48-13](https://github.com/user-attachments/assets/fffcd46e-eed9-492d-be22-d700c7530d61)
-<br>Horrible SLA (https://t.me/klavaorgwork/715504)
 
 ### Moonlander
 
