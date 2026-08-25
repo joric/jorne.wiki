@@ -10,7 +10,7 @@
 
 ### Useful
 
-![](https://github.com/user-attachments/assets/0debfb9e-c7b0-4e94-8361-b6a219f51733")
+![](https://github.com/user-attachments/assets/0debfb9e-c7b0-4e94-8361-b6a219f51733)
 <br>A comprehensive collection of useful 3D prints made in 10 years
 
 ### Boiling
