@@ -88,6 +88,11 @@
 ![atreus](https://github.com/joric/jorne/assets/852547/2ec1f57e-1dc5-40b2-b205-850244059b48)
 <br>_Atreus vs thumbs (from my album, https://imgur.com/a/e09LH)_
 
+### Unigo 66
+
+![unigo-66](https://github.com/user-attachments/assets/795f7f88-bd9f-4556-b764-be05e124191c)
+<br>_from geekhack: https://geekhack.org/index.php?topic=97565_
+
 ### Corne
 
 ![photo_2024-03-11_15-39-26](https://github.com/joric/jorne/assets/852547/1f10ae1f-71fb-466a-9de1-9b7a542e17ef)
